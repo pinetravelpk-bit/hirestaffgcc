@@ -1,0 +1,9 @@
+{
+  "name": "hirestaffgcc-profiles",
+  "private": true,
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "start": "node index.mjs" },
+  "dependencies": { "busboy": "^1.6.0" },
+  "engines": { "node": ">=22.13" }
+}
