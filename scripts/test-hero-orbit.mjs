@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {heroOrbitLights} from '../lib/hero-orbit.mjs';
+import {home} from '../lib/render.mjs';
+const markup=heroOrbitLights(),html=home(),css=readFileSync('public/theme.css','utf8'),app=readFileSync('app/globals.css','utf8');
+assert.equal((markup.match(/pathLength="1000"/g)||[]).length,12);
+assert.equal((markup.match(/class="gcc-orbit-track /g)||[]).length,4);
+assert(markup.includes('viewBox="0 0 1534 887"')&&markup.includes('aria-hidden="true"'));
+assert(html.indexOf('class="hero-orbit-lights"')<html.indexOf('class="hero-map-slider"'));
+assert(css.includes('animation:gcc-orbit-flow var(--orbit-duration,6s) linear var(--orbit-delay,0s) infinite'));
+assert(css.includes('@keyframes gcc-orbit-flow')&&css.includes(' - 1000px'));
+assert(css.includes('.hero-orbit-lights{position:absolute;')&&css.includes('pointer-events:none'));
+assert(css.includes('prefers-reduced-motion:reduce')&&css.includes('.gcc-orbit-trail{animation:none!important'));
+assert.equal(css,app);
+assert(!readFileSync('public/expanded.js','utf8').includes('gcc-orbit'));
+assert(!/<video(?:\s|>)/i.test(html));
+console.log('Four continuously repeating light paths, 12 glow/core trails; original hero and responsive independent animation layer verified.');

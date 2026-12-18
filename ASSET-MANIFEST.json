@@ -1,0 +1,569 @@
+{
+  "hero-art": {
+    "pixels": [
+      1534,
+      887
+    ],
+    "source": "Native standalone hero cropped without resizing"
+  },
+  "hero-skyline": {
+    "pixels": [
+      1100,
+      430
+    ],
+    "source": "New AI-generated hero, original crop 642\u00d7252, resized to fit"
+  },
+  "service-0": {
+    "pixels": [
+      600,
+      670
+    ],
+    "source": "Individual isolated subject from standalone hero; original crop 295\u00d7357, composited on clean backdrop"
+  },
+  "service-1": {
+    "pixels": [
+      480,
+      540
+    ],
+    "source": "New AI-generated hero, original crop 237\u00d7300, resized to fit"
+  },
+  "service-2": {
+    "pixels": [
+      600,
+      670
+    ],
+    "source": "Individual isolated subject from standalone hero; original crop 167\u00d7300, composited on clean backdrop"
+  },
+  "service-3": {
+    "pixels": [
+      600,
+      670
+    ],
+    "source": "Individual isolated subject from standalone hero; original crop 203\u00d7338, composited on clean backdrop"
+  },
+  "service-4": {
+    "pixels": [
+      600,
+      670
+    ],
+    "source": "Individual isolated subject from standalone hero; original crop 174\u00d7285, composited on clean backdrop"
+  },
+  "service-5": {
+    "pixels": [
+      480,
+      540
+    ],
+    "source": "Care-specific illustrative crop from generated concept artwork; native 107\u00d784, upscaled"
+  },
+  "service-6": {
+    "pixels": [
+      600,
+      670
+    ],
+    "source": "Individual isolated subject from standalone hero; original crop 224\u00d7303, composited on clean backdrop"
+  },
+  "service-7": {
+    "pixels": [
+      600,
+      670
+    ],
+    "source": "Individual isolated subject from standalone hero; original crop 210\u00d7329, composited on clean backdrop"
+  },
+  "candidate-0": {
+    "pixels": [
+      600,
+      400
+    ],
+    "source": "Illustrative portrait derived from isolated generated subject, upscaled"
+  },
+  "candidate-1": {
+    "pixels": [
+      540,
+      360
+    ],
+    "source": "New AI-generated hero, original crop 249\u00d7166, resized to fit"
+  },
+  "candidate-2": {
+    "pixels": [
+      600,
+      400
+    ],
+    "source": "Illustrative portrait derived from isolated generated subject, upscaled"
+  },
+  "candidate-3": {
+    "pixels": [
+      600,
+      400
+    ],
+    "source": "Illustrative portrait derived from isolated generated subject, upscaled"
+  },
+  "candidate-4": {
+    "pixels": [
+      600,
+      400
+    ],
+    "source": "Illustrative portrait derived from isolated generated subject, upscaled"
+  },
+  "candidate-5": {
+    "pixels": [
+      540,
+      360
+    ],
+    "source": "Care-specific illustrative crop from generated concept artwork; native 65\u00d767, upscaled"
+  },
+  "employer": {
+    "pixels": [
+      640,
+      650
+    ],
+    "source": "New AI-generated hero, original crop 299\u00d7361, resized to fit"
+  },
+  "jobseeker": {
+    "pixels": [
+      580,
+      650
+    ],
+    "source": "New AI-generated hero, original crop 271\u00d7358, resized to fit"
+  },
+  "icon-shield": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-cycle": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-bolt": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-globe": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-scale": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-headset": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-home": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-people": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-car": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-chef": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-clean": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-heart": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-case": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-calendar": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-pin": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-clipboard": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-handshake": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-search": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-question": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-user": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-chat": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-bell": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-office": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "icon-cross": {
+    "pixels": [
+      256,
+      256
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "benefit-0": {
+    "pixels": [
+      336,
+      336
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "benefit-1": {
+    "pixels": [
+      336,
+      336
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "benefit-2": {
+    "pixels": [
+      336,
+      336
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "benefit-3": {
+    "pixels": [
+      336,
+      336
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "benefit-4": {
+    "pixels": [
+      336,
+      336
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "benefit-5": {
+    "pixels": [
+      336,
+      336
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "faq-art": {
+    "pixels": [
+      336,
+      336
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "logo": {
+    "pixels": [
+      820,
+      184
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "country-0": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "country-1": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "country-2": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "country-3": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "country-4": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "country-5": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "industry-0": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "industry-1": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "industry-2": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "industry-3": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "industry-4": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "industry-5": {
+    "pixels": [
+      1200,
+      640
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "review-0": {
+    "pixels": [
+      440,
+      520
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "review-1": {
+    "pixels": [
+      440,
+      520
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "review-2": {
+    "pixels": [
+      440,
+      520
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "side-left": {
+    "pixels": [
+      220,
+      960
+    ],
+    "source": "Original skyline illustration crop"
+  },
+  "side-right": {
+    "pixels": [
+      220,
+      960
+    ],
+    "source": "Original skyline illustration crop"
+  },
+  "ai-art": {
+    "pixels": [
+      2000,
+      720
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "contact-phone": {
+    "pixels": [
+      650,
+      596
+    ],
+    "source": "Original scalable vector graphic, SVG source included"
+  },
+  "contact-art": {
+    "pixels": [
+      1600,
+      600
+    ],
+    "source": "New generated skyline crop and original high-resolution 3D vector phone composition"
+  },
+  "hero-original": {
+    "pixels": [
+      1774,
+      887
+    ],
+    "source": "Original newly generated standalone hero"
+  },
+  "hero-art-mapless": {
+    "pixels": [
+      1534,
+      887
+    ],
+    "source": "ImageGen edit of original hero artwork: removed golden peninsula and gold reflections, reconstructed water and cyan rings. Original upper artwork remains layered in website."
+  },
+  "hero-3d-uae": {
+    "pixels": [
+      586,
+      496
+    ],
+    "source": "User-supplied video; one independent, alpha-masked 3D artwork still",
+    "sourceFrame": 16,
+    "format": "WebP alpha"
+  },
+  "hero-3d-dubai": {
+    "pixels": [
+      371,
+      505
+    ],
+    "source": "User-supplied video; one independent, alpha-masked 3D artwork still",
+    "sourceFrame": 48,
+    "format": "WebP alpha"
+  },
+  "hero-3d-saudi-arabia": {
+    "pixels": [
+      672,
+      479
+    ],
+    "source": "User-supplied video; one independent, alpha-masked 3D artwork still",
+    "sourceFrame": 81,
+    "format": "WebP alpha"
+  },
+  "hero-3d-qatar": {
+    "pixels": [
+      400,
+      499
+    ],
+    "source": "User-supplied video; one independent, alpha-masked 3D artwork still",
+    "sourceFrame": 115,
+    "format": "WebP alpha"
+  },
+  "hero-3d-oman": {
+    "pixels": [
+      423,
+      505
+    ],
+    "source": "User-supplied video; one independent, alpha-masked 3D artwork still",
+    "sourceFrame": 152,
+    "format": "WebP alpha"
+  },
+  "hero-3d-kuwait": {
+    "pixels": [
+      510,
+      483
+    ],
+    "source": "User-supplied video; one independent, alpha-masked 3D artwork still",
+    "sourceFrame": 193,
+    "format": "WebP alpha"
+  },
+  "hero-3d-bahrain": {
+    "pixels": [
+      404,
+      497
+    ],
+    "source": "User-supplied video; one independent, alpha-masked 3D artwork still",
+    "sourceFrame": 231,
+    "format": "WebP alpha"
+  }
+}

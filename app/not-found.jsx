@@ -1,0 +1,1 @@
+export default function NotFound(){return <main style={{background:'#e7f5fc',padding:'4rem',minHeight:'100vh'}}><h1>Page not found</h1><p>This page does not exist.</p><a href="/">Return to HireStaff GCC</a></main>}

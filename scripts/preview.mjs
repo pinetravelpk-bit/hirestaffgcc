@@ -1,0 +1,13 @@
+import {readFileSync,writeFileSync,readdirSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {enhanceHome,expandFooter} from '../lib/expanded.mjs';
+import {home} from '../lib/render.mjs';
+import {jsonConfig} from '../lib/config.mjs';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const files=readdirSync(resolve(root,'public/assets')).filter(s=>/\.(webp|svg)$/.test(s)).sort((a,b)=>Number(a.endsWith('.svg'))-Number(b.endsWith('.svg')));
+const assets=Object.fromEntries(files.map(f=>[f.replace(/\.(webp|svg)$/,''),'data:image/'+(f.endsWith('.svg')?'svg+xml':'webp')+';base64,'+readFileSync(resolve(root,'public/assets',f)).toString('base64')]));
+const replace=s=>s.replace(/\/assets\/([a-z0-9-]+)\.(?:webp|svg)/g,(m,n)=>assets[n]||m);
+const css=replace(readFileSync(resolve(root,'public/theme.css'),'utf8'));const js=readFileSync(resolve(root,'public/interactions.js'),'utf8')+'\n'+readFileSync(resolve(root,'public/expanded.js'),'utf8');
+const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>HireStaff GCC — Interactive Theme Preview</title><style>${css}</style></head><body>${replace(expandFooter(enhanceHome(home())))}<script>window.HIRESTAFF_PREVIEW=true;window.HIRESTAFF_DATA=${jsonConfig()};window.HIRESTAFF_ASSETS=${JSON.stringify(assets)};</script><script>${js}</script></body></html>`;
+const dest=process.argv[2]||resolve(root,'preview.html');writeFileSync(dest,html);console.log(dest);
