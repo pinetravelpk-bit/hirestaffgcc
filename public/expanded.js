@@ -89,3 +89,16 @@
 })();
 ;(function(){var g=document.querySelector('.services .service-grid');if(!g||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var first=true;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(e.target.classList.contains('svc-wait'))e.target.classList.add('is-in');io.unobserve(e.target)}else if(first){e.target.classList.add('svc-wait')}});first=false},{threshold:.12});g.querySelectorAll('.svc-v8').forEach(function(c){io.observe(c)})})();
 ;(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var els=document.querySelectorAll('.candidates .cand-v8,.aud-v8 .aud-card');if(!els.length)return;var first=true;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(e.target.classList.contains('reveal-wait'))e.target.classList.add('is-in');io.unobserve(e.target)}else if(first){e.target.classList.add('reveal-wait')}});first=false},{threshold:.12});els.forEach(function(c){io.observe(c)})})();
+;(function(){
+document.documentElement.classList.add('cl-js');
+function reveal(){var els=document.querySelectorAll('.cl-reveal:not(.cl-in)');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('cl-in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('cl-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});els.forEach(function(e){io.observe(e)})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',reveal);else reveal();setTimeout(function(){document.querySelectorAll('.cl-reveal').forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('cl-in')})},1200);
+document.addEventListener('submit',function(e){var f=e.target;if(!f.matches||!f.matches('.cl-form'))return;e.preventDefault();
+var note=f.querySelector('.cl-form-note');var data=new FormData(f);var cfg=window.HIRESTAFF_DATA||{};var wa=String(cfg.whatsapp||'').replace(/\D/g,'');
+var labels={name:'Name',company:'Organisation',phone:'Phone',email:'Email',country:'Country',service:'Staff needed',headcount:'Number of staff',role:'Job wanted',experience:'Experience (years)',message:'Details'};
+var lines=['HireStaff GCC enquiry ('+(f.dataset.lead||'')+')','Page: '+location.origin+(f.dataset.page||location.pathname)];data.forEach(function(v,k){if(String(v).trim())lines.push((labels[k]||k)+': '+v)});
+if(/^\d{8,15}$/.test(wa)){window.open('https://wa.me/'+wa+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener,noreferrer');note.textContent='Opening WhatsApp with your details. Send the message to complete your request.';}
+else{note.textContent='Thank you. Online enquiries are not connected yet, so these details were not sent.';}
+});
+})();
