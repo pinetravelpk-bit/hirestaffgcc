@@ -297,3 +297,20 @@ html:not(.cl-js) .cl-reveal,html:not(.cl-js) .cl-process li{opacity:1;transform:
 @media(max-width:1180px){.cl-process li::after{display:none}}@media(max-width:960px){.cl-layout{grid-template-columns:1fr}.cl-aside{position:static;order:-1}}
 @media(max-width:760px){.has-copy .sub-hero p{max-width:100%}.has-copy .sub-hero img{width:100%;opacity:.25}.cl-process ol{grid-template-columns:1fr}.cl-hero-ctas .btn{flex:1 1 100%}.cl-band{padding:22px}.cl-band-actions .btn{flex:1}}
 @media(prefers-reduced-motion:reduce){.cl-reveal,.cl-process li{opacity:1!important;transform:none!important}.has-copy .sub-hero img,.cl-band,.cl-band::after,.cl-lead::before{animation:none}}
+/* Compact sticky lead form: no empty gap, fits one screen */
+.cl-aside{top:16px}
+.cl-lead{padding:18px 18px 16px;border-radius:18px;max-height:calc(100vh - 32px);overflow:auto;scrollbar-width:thin}
+.cl-lead h2{font-size:21px;margin:0 0 2px}
+.cl-lead>p{font-size:12.5px;margin:0 0 10px}
+.cl-form{grid-template-columns:1fr 1fr;gap:8px 10px}
+.cl-form label{font-size:11.5px;gap:3px}
+.cl-form input,.cl-form select,.cl-form textarea{padding:8px 10px;font-size:13.5px;border-radius:8px;min-height:0}
+.cl-form textarea{resize:vertical;min-height:52px}
+.cl-form label:has(textarea),.cl-form label:has(select[name=service]),.cl-form label:has(input[name=role]),.cl-form label:has(input[name=company]),.cl-form .btn,.cl-form-note{grid-column:1/-1}
+.cl-form .btn{padding:11px;font-size:14.5px;margin-top:2px}
+.cl-form-note:empty{display:none}
+.cl-lead-alt{margin-top:10px;padding-top:10px;gap:6px}
+.cl-lead-alt .btn{padding:6px 10px;font-size:12.5px}
+.cl-lead-points{display:none}
+@media(max-width:960px){.cl-lead{max-height:none;overflow:visible}}
+@media(max-width:420px){.cl-form{grid-template-columns:1fr}}
