@@ -93,3 +93,30 @@
 @keyframes gcc-orbit-flow{from{stroke-dashoffset:var(--orbit-offset,0px)}to{stroke-dashoffset:calc(var(--orbit-offset,0px) - 1000px)}}
 @media(max-width:760px){.hero-orbit-lights{opacity:.95}.gcc-orbit-main .gcc-orbit-halo{stroke-width:18}.gcc-orbit-main .gcc-orbit-core{stroke-width:3.8}}
 @media(prefers-reduced-motion:reduce){.gcc-orbit-trail{animation:none!important;opacity:0}.gcc-orbit-core{opacity:.45}}
+
+/* ===== V8: Staffing service cards — full photo cards with animation ===== */
+.services .service-grid{gap:18px}
+.services .service-card.svc-v8{display:block;position:relative;aspect-ratio:4/3.5;min-height:0;max-height:none;padding:0;overflow:hidden;isolation:isolate;border:1px solid #ffffff73;border-radius:18px;background:#0b2c3f;box-shadow:0 10px 24px #0f3b5c33;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.services .svc-v8>img{position:absolute;inset:0;width:100%!important;height:100%;object-fit:cover;object-position:center 30%!important;mask-image:none!important;-webkit-mask-image:none!important;transform:scale(1.02);transition:transform 1.4s cubic-bezier(.2,.8,.2,1),filter .6s}
+.services .svc-v8::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#04213400 30%,#042134a6 62%,#031a2bf5 100%);transition:background .5s}
+.services .svc-v8 .service-label{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;text-align:left;gap:5px;padding:16px 58px 16px 18px;font-size:1em;line-height:1.2;text-shadow:0 1px 3px #001a2ecc}
+.services .svc-v8 .gold-icon{margin:0 0 4px;display:grid;place-items:center;width:44px;height:44px;font-size:24px;grid-row:auto;border-radius:13px;background:#ffffff26;border:1px solid #ffffff4d;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 12px #0004;filter:none}
+.services .svc-v8 .service-label b{font-size:18px;font-weight:800;letter-spacing:.01em;color:#fff}
+.services .svc-v8 .service-label small{font-size:12.5px;line-height:1.4;color:#d6edf6;font-weight:500}
+.services .svc-v8 .card-arrow{z-index:3;right:16px;bottom:18px;width:36px;height:36px;font-size:15px;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.services .svc-shine{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(115deg,transparent 38%,#ffffff47 50%,transparent 62%);transform:translateX(-130%)}
+.services .svc-v8:hover,.services .svc-v8:focus-visible{transform:translateY(-8px);box-shadow:0 18px 36px #0f3b5c4d,0 0 0 2px #54e5dd,0 0 26px #54e5dd66}
+.services .svc-v8:hover>img,.services .svc-v8:focus-visible>img{transform:scale(1.1);filter:saturate(1.12)}
+.services .svc-v8:hover::after{background:linear-gradient(180deg,#04213410 20%,#042134b8 58%,#031a2bfa 100%)}
+.services .svc-v8:hover .svc-shine{transform:translateX(130%);transition:transform 1s ease}
+.services .svc-v8:hover .card-arrow,.services .svc-v8:focus-visible .card-arrow{transform:translateX(4px) scale(1.12);box-shadow:0 0 0 6px #ffd76b40,0 4px 10px #0006}
+@media(hover:hover){.services .svc-v8 .service-label small{max-height:0;opacity:0;transform:translateY(8px);transition:max-height .5s ease,opacity .4s ease,transform .5s ease}.services .svc-v8:hover .service-label small,.services .svc-v8:focus-visible .service-label small{max-height:4em;opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+  .services .svc-v8 .gold-icon{animation:svc-float 3.2s ease-in-out infinite alternate;animation-delay:calc(var(--i,0) * -.8s)}
+  .services .svc-v8.svc-wait:not(.is-in){opacity:0}
+  .services .svc-v8.svc-wait.is-in{animation:svc-in .85s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 110ms)}
+}
+@keyframes svc-in{from{opacity:0;transform:translateY(46px) scale(.95)}to{opacity:1;transform:none}}
+@keyframes svc-float{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+@media(max-width:1000px){.services .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.services .service-grid{gap:10px}.services .service-card.svc-v8{aspect-ratio:3/3.7;border-radius:14px}.services .svc-v8 .service-label{padding:10px 40px 12px 12px;gap:3px}.services .svc-v8 .service-label b{font-size:14px}.services .svc-v8 .service-label small{display:none}.services .svc-v8 .gold-icon{width:34px;height:34px;font-size:18px;border-radius:10px}.services .svc-v8 .card-arrow{width:28px;height:28px;right:10px;bottom:12px;font-size:12px}}

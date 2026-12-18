@@ -87,3 +87,4 @@
   if('IntersectionObserver' in window)new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;updateTimer();},{threshold:.08}).observe(root);
   controls.hidden=false;render();updateTimer();
 })();
+;(function(){var g=document.querySelector('.services .service-grid');if(!g||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var first=true;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(e.target.classList.contains('svc-wait'))e.target.classList.add('is-in');io.unobserve(e.target)}else if(first){e.target.classList.add('svc-wait')}});first=false},{threshold:.12});g.querySelectorAll('.svc-v8').forEach(function(c){io.observe(c)})})();
