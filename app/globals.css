@@ -314,3 +314,13 @@ html:not(.cl-js) .cl-reveal,html:not(.cl-js) .cl-process li{opacity:1;transform:
 .cl-lead-points{display:none}
 @media(max-width:960px){.cl-lead{max-height:none;overflow:visible}}
 @media(max-width:420px){.cl-form{grid-template-columns:1fr}}
+/* Fix sideways overflow in the lead form */
+.cl-aside,.cl-lead,.cl-form,.cl-form label{min-width:0}
+.cl-lead{overflow-x:hidden;overflow-y:auto}
+.cl-lead *{box-sizing:border-box}
+.cl-form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.cl-form input,.cl-form select,.cl-form textarea{min-width:0;max-width:100%;width:100%}
+.cl-form textarea{resize:vertical}
+.cl-lead-alt .btn{flex:1 1 auto}
+.cl-lead .btn.wa{color:#fff}
+@media(max-width:420px){.cl-form{grid-template-columns:minmax(0,1fr)}}
