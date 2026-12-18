@@ -203,3 +203,22 @@
 .aud-v8 .aud-chip{white-space:nowrap}
 .aud-v8 .jobseeker .aud-media>img{object-position:center 20%}
 @media(max-width:1100px){.audience-grid.aud-v8{grid-template-columns:1fr}.aud-v8 .audience.aud-card{min-height:300px}}
+/* Long-form page copy (content/pages) */
+.page-copy{max-width:980px;margin:0 auto 10px;color:#112c46;font-size:17px;line-height:1.7}
+.page-copy .copy-section h3{color:#0b4f78}
+.page-copy a{color:#075f93;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.page-copy ul,.page-copy ol{padding-left:22px}
+.answer-box{background:#e7f6ef;border-left:5px solid #12866a;border-radius:12px;padding:14px 18px;margin:6px 0 16px;font-size:17.5px}
+.answer-box p{margin:0!important}
+.copy-table{overflow-x:auto;margin:14px 0;border-radius:12px;border:1px solid #c9dce8;background:#fff}
+.copy-table table{border-collapse:collapse;width:100%;min-width:520px;font-size:15.5px;line-height:1.5}
+.copy-table th,.copy-table td{padding:10px 12px;border-bottom:1px solid #e1ebf2;text-align:left;vertical-align:top}
+.copy-table thead th{background:#0e3a5b;color:#fff;font-weight:700}
+.copy-table tbody th{background:#f3f8fb;font-weight:700;color:#0e3a5b}
+.copy-toc{background:#fff;border:1px solid #c9dce8;border-radius:14px;padding:14px 20px;margin:0 0 22px;font-size:15.5px}
+.copy-toc ol{columns:2;column-gap:28px;margin:8px 0 0;padding-left:20px}
+.copy-toc li{margin:4px 0;break-inside:avoid}
+.copy-faq details{border-bottom:1px solid #d6e5ee;padding:10px 0}
+.copy-faq summary{cursor:pointer;font-weight:700;color:#0e3a5b;font-size:17px}
+.home-copy{padding-top:40px;padding-bottom:20px}
+@media(max-width:640px){.copy-toc ol{columns:1}.page-copy{font-size:16px}}
