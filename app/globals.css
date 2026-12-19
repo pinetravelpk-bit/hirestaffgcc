@@ -477,3 +477,5 @@ body:has(.jb-page) .mobile-actions{display:none!important}.jb-pills{scrollbar-wi
 .ar-page .cl-form input[dir=ltr]{text-align:right}
 .ar-page #request{scroll-margin-top:90px}
 .ar-page .copy-table table{width:calc(100% - 1px)}
+/* Cards slide in from the side; keep that from widening the page. */
+.why{overflow-x:clip}
