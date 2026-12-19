@@ -97,7 +97,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 document.addEventListener('submit',function(e){var f=e.target;if(!f.matches||!f.matches('.cl-form'))return;e.preventDefault();
 var note=f.querySelector('.cl-form-note'),btn=f.querySelector('[type=submit]');var body=Object.fromEntries(new FormData(f));
 body.type=f.dataset.lead==='partner'?'partnership':f.dataset.lead==='candidate'?'job seeker':'staff request';body.page=f.dataset.page||location.pathname;
-btn.disabled=true;note.textContent='Sending…';
-fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(r){if(!r.ok)throw new Error(r.error||'');f.reset();note.textContent='Thank you. We have received your request and will contact you soon.'}).catch(function(x){note.textContent=(x instanceof SyntaxError||x instanceof TypeError||!x.message)?'Sorry, this could not be sent. Please try again in a moment.':x.message}).finally(function(){btn.disabled=false});
+btn.disabled=true;var say=f.dataset;note.textContent=say.sending||'Sending…';
+fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(r){if(!r.ok)throw new Error(r.error||'');f.reset();note.textContent=say.done||'Thank you. We have received your request and will contact you soon.'}).catch(function(x){note.textContent=say.failed||((x instanceof SyntaxError||x instanceof TypeError||!x.message)?'Sorry, this could not be sent. Please try again in a moment.':x.message)}).finally(function(){btn.disabled=false});
 });
 })();

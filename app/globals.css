@@ -460,3 +460,20 @@ html:not(.cl-js) .cl-reveal,html:not(.cl-js) .cl-process li{opacity:1;transform:
 @media(max-width:760px){.jb-host .cl-chips,.jb-host .cl-hero-ctas .btn:not(.gold){display:none}.jb-host .sub-hero{padding:1.6em 0}}
 body:has(.jb-page) .mobile-actions{display:none!important}.jb-pills{scrollbar-width:none}.jb-pills::-webkit-scrollbar{display:none}
 .cl-updated{font-size:.82em;color:#456;margin:0 0 .9em}.cl-sources li{margin:.35em 0}.cl-sources a{color:#00566a;text-decoration:underline}
+/* Arabic pages */
+.ar-page{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;line-height:1.75}
+.ar-page *{letter-spacing:0!important}
+.ar-page h1,.ar-page h2,.ar-page h3{line-height:1.4}
+.ar-page .site-header,.ar-page .topbar{direction:rtl}
+.ar-page .ar-nav a[aria-current]{color:#ffd76b}
+.ar-page .nav-actions{margin-left:0;margin-right:auto}
+.ar-page .sub-hero img{right:auto;left:0;mask-image:linear-gradient(90deg,#000 60%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 60%,transparent)}
+.ar-page .page-copy ul,.ar-page .page-copy ol{padding-left:0;padding-right:24px}
+.ar-page .copy-toc ol{padding-left:0;padding-right:20px}
+.ar-page .copy-table th,.ar-page .copy-table td{text-align:right}
+.ar-page .answer-box{border-left:0;border-right:5px solid #12866a}
+.ar-page .cl-process li:not(:last-child)::after{left:-10px;right:66px}
+.ar-page .cl-step-icon b{right:auto;left:-8px}
+.ar-page .cl-form input[dir=ltr]{text-align:right}
+.ar-page #request{scroll-margin-top:90px}
+.ar-page .copy-table table{width:calc(100% - 1px)}

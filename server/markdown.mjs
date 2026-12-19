@@ -7,7 +7,7 @@ const inline = s => esc(s)
   .replace(/!\[([^\]]*)\]\(((?:https:\/\/|\/)[^)\s]+)\)/g, (_, t, u) => `<img class="copy-img" src="${u}" alt="${t}" loading="lazy" decoding="async">`)
   .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, t, u) => !/^(\/|#|https?:|mailto:|tel:)/i.test(u) ? t : `<a href="${u}"${/^https?:/.test(u) ? ' rel="noopener" target="_blank"' : ''}>${t}</a>`);
 const plain = s => s.replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(.+?)\*/g, '$1').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
-const slug = s => plain(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slug = s => plain(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
 
 export function convertBody(src) {
   const lines = String(src).replace(/\r/g, '').split('\n');
@@ -26,7 +26,7 @@ export function convertBody(src) {
       const t = line.slice(3).trim();
       const id = slug(t);
       toc.push([id, plain(t)]);
-      inFaq = /frequently asked questions|faqs?$/i.test(t);
+      inFaq = /frequently asked questions|faqs?$|^الأسئلة الشائعة$/i.test(t);
       out.push(`<section class="deep-panel copy-section${inFaq ? ' copy-faq' : ''}" id="${id}"><h2>${inline(t)}</h2>${inFaq ? '<div class="deep-faq">' : ''}`);
       open = true; continue;
     }
@@ -40,8 +40,9 @@ export function convertBody(src) {
   }
   closeSection();
   const text = out.join(' ').replace(/<[^>]+>/g, ' ');
-  const words = text.split(/\s+/).filter(w => /[A-Za-z0-9]/.test(w)).length;
-  const nav = toc.length > 3 ? `<nav class="copy-toc" aria-label="On this page"><strong>On this page</strong><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></nav>` : '';
+  const words = text.split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
+  const label = toc.some(([, t]) => /[\u0600-\u06ff]/.test(t)) ? 'في هذه الصفحة' : 'On this page';
+  const nav = toc.length > 3 ? `<nav class="copy-toc" aria-label="${label}"><strong>${label}</strong><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></nav>` : '';
   return { html: `<div class="page-copy">${nav}${out.join('')}</div>`, faqs, words };
 }
 
