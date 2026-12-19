@@ -1,0 +1,8 @@
+[Unit]
+Description=Publish HireStaff GCC website content
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/hirestaffgcc-publish
+TimeoutStartSec=25min
+Nice=5

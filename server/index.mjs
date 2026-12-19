@@ -1,6 +1,7 @@
-// HireStaff GCC candidate-profile service.
+// HireStaff GCC backend: candidate profiles, enquiries and the website admin.
 // POST /api/profile  public, multipart form from /register/
-// /admin/...         profile admin, behind the login in auth.mjs
+// POST /api/lead     public, JSON from the enquiry forms
+// /admin/...         admin, behind the login in auth.mjs
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,6 +11,8 @@ import Busboy from 'busboy';
 import { SECTIONS, FIELDS, FILES, sniff, MIME } from './fields.mjs';
 import { adminRoutes } from './admin.mjs';
 import { createAuth } from './auth.mjs';
+import { createLeads } from './leads.mjs';
+import { createCms } from './cms.mjs';
 
 const PORT = Number(process.env.PORT || 3130);
 const DATA = path.resolve(process.env.DATA_DIR || new URL('./data', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
@@ -154,7 +157,9 @@ function handleSubmit(req, res) {
   req.pipe(bb);
 }
 
-const admin = adminRoutes({ auth: createAuth({ db }), clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME });
+const leads = createLeads({ db, clientIp });
+const cms = createCms({ db, DATA });
+const admin = adminRoutes({ auth: createAuth({ db }), leads, cms, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME });
 
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x');
@@ -164,6 +169,11 @@ const server = http.createServer((req, res) => {
     if (req.method === 'OPTIONS') { res.writeHead(204, { 'Access-Control-Allow-Methods': 'POST', 'Access-Control-Allow-Headers': 'Content-Type' }); return res.end(); }
     if (req.method === 'POST') return handleSubmit(req, res);
     return json(res, 405, { ok: false });
+  }
+  if (url.pathname === '/api/lead') {
+    if (req.method !== 'POST') return json(res, 405, { ok: false });
+    if (!originAllowed(req)) return json(res, 403, { ok: false, error: 'Requests are accepted from hirestaffgcc.com only.' });
+    return leads.submit(req, res, json).catch(e => { console.error(e); if (!res.headersSent) json(res, 500, { ok: false, error: 'Sorry, something went wrong. Please try again.' }); });
   }
   if (url.pathname === '/api/health') return json(res, 200, { ok: true });
   if (url.pathname === '/admin' || url.pathname.startsWith('/admin/')) return admin(req, res, url);

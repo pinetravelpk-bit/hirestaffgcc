@@ -407,3 +407,10 @@ html:not(.cl-js) .cl-reveal,html:not(.cl-js) .cl-process li{opacity:1;transform:
 @media(max-width:1000px){.rg-layout{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.rg-form{padding:16px;border-radius:16px}.rg-steps li:not(:last-child)::after{left:calc(50% + 17px);right:calc(-50% + 17px)}}
 .rg-page [hidden]{display:none!important}@media(max-width:640px){.rg-actions{flex-wrap:wrap}.rg-actions .btn{flex:1 1 auto}}
+
+/* Content managed in the admin */
+.copy-img{display:block;max-width:100%;height:auto;border-radius:14px;margin:14px 0}
+.jobs-board{margin:0 0 28px}.jobs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}.job-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0}.job-card h3,.job-card p{margin:0}.job-card .btn{margin-top:auto}.job-meta{font-weight:700;color:#00677b}
+.contact-details a{display:block;margin:6px 0}
+.footer .social a{display:inline-grid;place-items:center;text-decoration:none}
+.form-error{color:#b3261e;font-weight:700;margin:0}.form-error:empty{display:none}

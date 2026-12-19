@@ -95,10 +95,9 @@ function reveal(){var els=document.querySelectorAll('.cl-reveal:not(.cl-in)');if
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('cl-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});els.forEach(function(e){io.observe(e)})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',reveal);else reveal();setTimeout(function(){document.querySelectorAll('.cl-reveal').forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('cl-in')})},1200);
 document.addEventListener('submit',function(e){var f=e.target;if(!f.matches||!f.matches('.cl-form'))return;e.preventDefault();
-var note=f.querySelector('.cl-form-note');var data=new FormData(f);var cfg=window.HIRESTAFF_DATA||{};var wa=String(cfg.whatsapp||'').replace(/\D/g,'');
-var labels={name:'Name',company:'Organisation',phone:'Phone',email:'Email',country:'Country',service:'Staff needed',headcount:'Number of staff',role:'Job wanted',experience:'Experience (years)',message:'Details'};
-var lines=['HireStaff GCC enquiry ('+(f.dataset.lead||'')+')','Page: '+location.origin+(f.dataset.page||location.pathname)];data.forEach(function(v,k){if(String(v).trim())lines.push((labels[k]||k)+': '+v)});
-if(/^\d{8,15}$/.test(wa)){window.open('https://wa.me/'+wa+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener,noreferrer');note.textContent='Opening WhatsApp with your details. Send the message to complete your request.';}
-else{note.textContent='Thank you. Online enquiries are not connected yet, so these details were not sent.';}
+var note=f.querySelector('.cl-form-note'),btn=f.querySelector('[type=submit]');var body=Object.fromEntries(new FormData(f));
+body.type=f.dataset.lead==='partner'?'partnership':f.dataset.lead==='candidate'?'job seeker':'staff request';body.page=f.dataset.page||location.pathname;
+btn.disabled=true;note.textContent='Sending…';
+fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(r){if(!r.ok)throw new Error(r.error||'');f.reset();note.textContent='Thank you. We have received your request and will contact you soon.'}).catch(function(x){note.textContent=(x instanceof SyntaxError||x instanceof TypeError||!x.message)?'Sorry, this could not be sent. Please try again in a moment.':x.message}).finally(function(){btn.disabled=false});
 });
 })();

@@ -5,3 +5,5 @@ out/
 .env.local
 .claude/
 server/data/
+server/site-defaults.json
+public/uploads/

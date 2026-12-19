@@ -1,0 +1,33 @@
+#!/bin/bash
+# Rebuild hirestaffgcc.com from GitHub (main) plus the content saved in the admin, and swap it in.
+# Usage: deploy-hirestaffgcc [content.json]   (default: the admin content that is live now)
+set -euo pipefail
+BASE=/var/www/hirestaffgcc; DATA=$BASE/data
+CONTENT=${1:-$DATA/publish/live.json}
+run() { sudo -u hirestaffgcc -H "$@"; }
+exec 9>/run/hirestaffgcc-deploy.lock; flock 9
+rm -rf "$BASE/release"
+run git clone --quiet --depth 1 https://github.com/pinetravelpk-bit/hirestaffgcc.git "$BASE/release"
+cd "$BASE/release"
+# Reuse the installed packages when nothing changed in package-lock.json
+if [ -d "$BASE/current/node_modules" ] && cmp -s package-lock.json "$BASE/current/package-lock.json"; then run cp -al "$BASE/current/node_modules" node_modules; else run npm install --no-audit --no-fund; fi
+run node scripts/build-defaults.mjs
+if run test -f "$CONTENT"; then
+  run cp "$CONTENT" applied-content.json
+  run node scripts/apply-content.mjs applied-content.json
+fi
+run mkdir -p public/uploads
+if run test -d "$DATA/media"; then run cp -a "$DATA/media/." public/uploads/; fi
+run env NEXT_TELEMETRY_DISABLED=1 npx next build
+PAGES=$(find out -name index.html | wc -l)
+[ -s out/index.html ] && [ "$PAGES" -gt 1000 ] || { echo "Build looks incomplete ($PAGES pages), keeping the live site"; exit 1; }
+rm -rf "$BASE/previous"; [ -d "$BASE/current" ] && mv "$BASE/current" "$BASE/previous"
+mv "$BASE/release" "$BASE/current"
+if [ -f "$BASE/current/applied-content.json" ]; then run cp "$BASE/current/applied-content.json" "$DATA/publish/live.tmp"; run mv "$DATA/publish/live.tmp" "$DATA/publish/live.json"; fi
+# Restart the backend only when its code changed, so nobody's upload is cut off by a content publish
+if [ -n "$(rsync -rlci --delete --exclude node_modules "$BASE/current/server/" "$BASE/service/")" ]; then
+  chown -R hirestaffgcc:hirestaffgcc "$BASE/service"
+  (cd "$BASE/service" && run npm install --omit=dev --no-audit --no-fund >/dev/null)
+  systemctl restart hirestaffgcc-profiles
+fi
+echo "Deployed: $(run git -C $BASE/current log -1 --oneline) ($PAGES pages)"

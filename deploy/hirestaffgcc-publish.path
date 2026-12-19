@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch for HireStaff GCC publish requests
+
+[Path]
+PathExists=/var/www/hirestaffgcc/data/publish/request
+
+[Install]
+WantedBy=multi-user.target

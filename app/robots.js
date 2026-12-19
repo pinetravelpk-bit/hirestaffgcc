@@ -1,4 +1,4 @@
-// Site is not launched yet: block all crawlers.
-// To open it up later, change `disallow:'/'` back to `allow:'/'` and rebuild.
+// Crawlers stay blocked until "Let Google show this site" is switched on in the admin settings.
+import {indexing} from '../lib/overrides.mjs';
 export const dynamic='force-static';
-export default function robots(){return {rules:[{userAgent:'*',disallow:'/'}]};}
+export default function robots(){return indexing?{rules:[{userAgent:'*',allow:'/',disallow:['/admin','/api/']}],sitemap:'https://hirestaffgcc.com/sitemap.xml'}:{rules:[{userAgent:'*',disallow:'/'}]};}

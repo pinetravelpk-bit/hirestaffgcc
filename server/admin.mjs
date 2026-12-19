@@ -1,12 +1,11 @@
-// Admin pages for candidate profiles. Every page except login/forgot/reset needs a session (auth.mjs).
+// Admin login, dashboard and candidate profiles. Enquiries are in leads.mjs, website content in cms.mjs. Every page except login/forgot/reset needs a session (auth.mjs).
 import fs from 'node:fs';
 import path from 'node:path';
 import { MIN_PASSWORD } from './auth.mjs';
+import { esc, fmtDate, send, redirect, readForm, sameOrigin, createShell } from './ui.mjs';
 
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const STATUSES = ['new', 'reviewed', 'shortlisted', 'placed', 'rejected'];
 const age = dob => { const t = Date.parse(dob); return Number.isFinite(t) ? Math.floor((Date.now() - t) / 31557600000) : ''; };
-const fmtDate = iso => { try { return new Date(iso).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Dubai' }); } catch { return iso; } };
 const mb = n => (n / 1048576).toFixed(1) + ' MB';
 
 const CSS = `*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif;background:#eef4f8;color:#0b2239}
@@ -35,23 +34,21 @@ video{width:100%;max-height:480px;border-radius:12px;background:#000}.side{posit
 @media(max-width:900px){.cv{grid-template-columns:1fr}.side{position:static}dl{grid-template-columns:1fr}.cv-head{flex-direction:column;text-align:center}}
 @media print{header.top,.side,.noprint{display:none!important}body{background:#fff}main{padding:0}.cv{display:block}.paper{border:0}.cv-head{-webkit-print-color-adjust:exact;print-color-adjust:exact}video{display:none}}`;
 
-const page = (title, body) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${esc(title)} · HireStaff GCC admin</title><style>${CSS}</style></head><body><header class="top"><a href="/admin">HireStaff GCC · Candidate profiles</a><span class="sp"></span><a href="/admin/export.csv">Export CSV</a><a href="/admin/password">Change password</a><a href="/" target="_blank">View site</a><form method="post" action="/admin/logout" style="margin:0"><button>Log out</button></form></header><main>${body}</main></body></html>`;
-
 const authPage = (title, body, msg = '', ok = false) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${esc(title)} · HireStaff GCC admin</title><style>${CSS}.auth{max-width:410px;margin:9vh auto;padding:0 16px}.auth .box{padding:26px}.auth form{display:grid;gap:12px}.auth h1{font-size:22px;margin:0 0 14px}.auth label{display:grid;gap:4px;font-weight:600}.msg{padding:10px 12px;border-radius:9px;background:#fbe0dd;color:#8c2318;margin:0 0 12px}.msg.ok{background:#d6f5e3;color:#11683a}</style></head><body><main class="auth"><div class="box"><h1>${esc(title)}</h1>${msg ? `<p class="msg${ok ? ' ok' : ''}" role="alert">${esc(msg)}</p>` : ''}${body}</div></main></body></html>`;
 const pwField = (name, label, ac) => `<label>${label}<input type="password" name="${name}" autocomplete="${ac}" required maxlength="200"${ac === 'new-password' ? ` minlength="${MIN_PASSWORD}"` : ''}></label>`;
 const newPwFields = pwField('password', `New password (at least ${MIN_PASSWORD} characters)`, 'new-password') + pwField('confirm', 'Repeat new password', 'new-password');
 const pwProblem = b => (b.get('password') || '').length < MIN_PASSWORD ? `Use at least ${MIN_PASSWORD} characters.` : b.get('password').length > 200 ? 'That password is too long.' : b.get('password') !== b.get('confirm') ? 'The two passwords do not match.' : '';
 
-export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME }) {
+const CLIENT_JS = fs.readFileSync(new URL('./admin-client.js', import.meta.url));
+const readBody = req => readForm(req, 200000);
+
+export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME, leads, cms }) {
+  const newProfiles = () => db.prepare("SELECT COUNT(*) n FROM profiles WHERE status='new'").get().n;
+  const page = createShell(CSS, () => ({ counts: { profiles: newProfiles(), leads: leads.newCount() }, bar: cms.bar() }));
   const get = id => db.prepare('SELECT * FROM profiles WHERE id=?').get(id);
   const filesOf = p => { try { return JSON.parse(p.files); } catch { return []; } };
   const fileUrl = (p, f) => `/admin/file/${p.id}/${encodeURIComponent(f.name)}`;
 
-  function send(res, code, html, type = 'text/html; charset=utf-8') {
-    res.writeHead(code, { 'Content-Type': type, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'same-origin' });
-    res.end(html);
-  }
-  const redirect = (res, to, cookie) => { res.writeHead(303, { Location: to, 'Cache-Control': 'no-store', ...(cookie && { 'Set-Cookie': cookie }) }); res.end(); };
   const loginForm = `<form method="post" action="/admin/login">${pwField('password', 'Password', 'current-password')}<button>Log in</button></form><p><a href="/admin/forgot">Forgot password?</a></p>`;
 
   // Handles login, logout and password pages. Returns true when the request is finished.
@@ -86,7 +83,7 @@ export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIM
     if (!auth.loggedIn(req)) { redirect(res, '/admin/login'); return true; }
     if (p === '/admin/logout' && post) { redirect(res, '/admin/login', auth.endSession(req)); return true; }
     if (p === '/admin/password') {
-      const form = `<form method="post">${pwField('current', 'Current password', 'current-password')}${newPwFields}<button>Change password</button></form><p><a href="/admin">Back to profiles</a></p>`;
+      const form = `<form method="post">${pwField('current', 'Current password', 'current-password')}${newPwFields}<button>Change password</button></form><p><a href="/admin">Back to the admin</a></p>`;
       if (!post) { send(res, 200, authPage('Change password', form)); return true; }
       const b = await readBody(req);
       if (auth.limited('change:' + ip, 8)) { send(res, 429, authPage('Change password', form, 'Too many attempts. Please wait 15 minutes.')); return true; }
@@ -110,15 +107,44 @@ export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIM
     const counts = Object.fromEntries(db.prepare('SELECT status, COUNT(*) n FROM profiles GROUP BY status').all().map(r => [r.status, r.n]));
     const all = Object.values(counts).reduce((a, b) => a + b, 0);
     const qs = (o) => '?' + new URLSearchParams({ ...(q && { q }), ...(status && { status }), ...o }).toString();
-    const stats = `<div class="stats"><a href="/admin${q ? '?q=' + encodeURIComponent(q) : ''}" class="${status ? '' : 'on'}"><b>${all}</b>All profiles</a>${STATUSES.map(s => `<a class="${status === s ? 'on' : ''}" href="/admin?${new URLSearchParams({ ...(q && { q }), status: s })}"><b>${counts[s] || 0}</b>${s[0].toUpperCase() + s.slice(1)}</a>`).join('')}</div>`;
-    const search = `<form class="search" method="get"><input type="search" name="q" value="${esc(q)}" placeholder="Search name, reference, phone, job, country, skills…">${status ? `<input type="hidden" name="status" value="${status}">` : ''}<button>Search</button>${q ? `<a class="btn ghost" href="/admin${status ? '?status=' + status : ''}">Clear</a>` : ''}</form>`;
+    const stats = `<div class="stats"><a href="/admin/profiles${q ? '?q=' + encodeURIComponent(q) : ''}" class="${status ? '' : 'on'}"><b>${all}</b>All profiles</a>${STATUSES.map(s => `<a class="${status === s ? 'on' : ''}" href="/admin/profiles?${new URLSearchParams({ ...(q && { q }), status: s })}"><b>${counts[s] || 0}</b>${s[0].toUpperCase() + s.slice(1)}</a>`).join('')}</div>`;
+    const search = `<form class="search" method="get"><input type="search" name="q" value="${esc(q)}" placeholder="Search name, reference, phone, job, country, skills…">${status ? `<input type="hidden" name="status" value="${status}">` : ''}<button>Search</button>${q ? `<a class="btn ghost" href="/admin/profiles${status ? '?status=' + status : ''}">Clear</a>` : ''}</form>`;
     const cards = rows.map(p => {
       const d = JSON.parse(p.data); const photo = filesOf(p).find(f => f.field === 'photos');
       return `<a class="card" href="/admin/p/${p.id}">${photo ? `<img src="${fileUrl(p, photo)}" alt="" loading="lazy">` : '<img alt="">'}<div class="b"><span class="badge ${p.status}">${esc(p.status)}</span> <small style="display:inline">${esc(p.ref)}</small><h3>${esc(p.full_name)}</h3><small>${esc(p.job_title)} · ${esc(p.job_category)}</small><small>${esc(p.gender)}${p.dob ? ', ' + age(p.dob) + ' yrs' : ''} · ${esc(p.nationality)}</small><small>Lives in ${esc(p.city)}, ${esc(p.country)}</small><small>Wants: ${esc((d.preferred_countries || []).join(', '))}</small><small>${esc(d.total_experience)} yrs experience${d.visited_gcc === 'Yes' ? ' · has visited GCC' : ''}${filesOf(p).some(f => f.field === 'video') ? ' · 🎥 video' : ''}</small><small>${fmtDate(p.created_at)}</small></div></a>`;
     }).join('');
     const pages = Math.ceil(total / 24);
-    const pager = pages > 1 ? `<div class="pager">${pg > 1 ? `<a class="btn ghost" href="/admin${qs({ page: pg - 1 })}">← Newer</a>` : ''}<span>Page ${pg} of ${pages}</span>${pg < pages ? `<a class="btn ghost" href="/admin${qs({ page: pg + 1 })}">Older →</a>` : ''}</div>` : '';
-    send(res, 200, page('Profiles', `${stats}${search}${rows.length ? `<div class="grid">${cards}</div>` : '<div class="empty">No profiles found.</div>'}${pager}`));
+    const pager = pages > 1 ? `<div class="pager">${pg > 1 ? `<a class="btn ghost" href="/admin/profiles${qs({ page: pg - 1 })}">← Newer</a>` : ''}<span>Page ${pg} of ${pages}</span>${pg < pages ? `<a class="btn ghost" href="/admin/profiles${qs({ page: pg + 1 })}">Older →</a>` : ''}</div>` : '';
+    send(res, 200, page('Candidates', `<h1 class="t">Candidates</h1><p class="lead">People who registered on the website. <a href="/admin/export.csv">Export CSV</a></p>${stats}${search}${rows.length ? `<div class="grid">${cards}</div>` : '<div class="empty">No profiles found.</div>'}${pager}`, '/admin/profiles'));
+  }
+
+  function dashboard(res) {
+    const tile = (href, n, t, sub) => `<a href="${href}"><b>${n}</b><strong>${t}</strong><span>${sub}</span></a>`;
+    const total = db.prepare('SELECT COUNT(*) n FROM profiles').get().n; const recent = leads.recent(6);
+    const people = db.prepare('SELECT * FROM profiles ORDER BY id DESC LIMIT 6').all();
+    send(res, 200, page('Dashboard', `<h1 class="t">Dashboard</h1><p class="lead">Save your changes in any section, then press "Publish changes" at the top to put them on the website.</p><div class="tiles">${tile('/admin/leads?status=new', leads.newCount(), 'New enquiries', 'Staff requests and messages')}${tile('/admin/profiles?status=new', newProfiles(), 'New candidates', total + ' registered in total')}${tile('/admin/list/jobs', cms.jobsOpen(), 'Open jobs', 'Shown on the Job Seekers page')}${tile('/admin/pages', cms.pageCount.toLocaleString('en'), 'Pages', cms.editedPages() + ' edited or added by you')}</div><h2>Latest enquiries</h2>${recent.length ? leads.table(recent) : '<div class="empty">No enquiries yet. Requests from the website forms will appear here.</div>'}<h2>Latest candidates</h2>${people.length ? `<div class="rows"><table><tr><th>Registered</th><th>Name</th><th>Job wanted</th><th>Lives in</th><th>Status</th></tr>${people.map(p => `<tr><td>${fmtDate(p.created_at)}</td><td><a href="/admin/p/${p.id}"><b>${esc(p.full_name)}</b></a></td><td>${esc(p.job_title)}</td><td>${esc([p.city, p.country].filter(Boolean).join(', '))}</td><td><span class="badge ${p.status}">${esc(p.status)}</span></td></tr>`).join('')}</table></div>` : '<div class="empty">No candidates yet.</div>'}`, '/admin'));
+  }
+
+  // Corrects a candidate's details. Work history and languages keep what the candidate entered.
+  async function editProfile(req, res, p) {
+    const d = JSON.parse(p.data); let err = '';
+    if (req.method === 'POST') {
+      const b = await readBody(req);
+      for (const [k, f] of FIELDS) {
+        if (f.type === 'json' || !b.has(k)) continue;
+        const v = b.get(k).replace(/\r\n?/g, '\n').trim().slice(0, f.type === 'long' ? 3000 : 200);
+        if (f.req && !v) err ||= f.label + ' is required.';
+        if (f.type === 'date' && v && !/^\d{4}-\d{2}-\d{2}$/.test(v)) err ||= f.label + ' is not a valid date.';
+        if (f.type === 'url' && v && !/^https?:\/\//i.test(v)) err ||= f.label + ' must start with https://';
+        d[k] = f.type === 'multi' ? v.split(',').map(x => x.trim()).filter(Boolean).slice(0, 12) : v;
+      }
+      if (!err) {
+        db.prepare('UPDATE profiles SET full_name=?,phone=?,email=?,country=?,city=?,nationality=?,job_category=?,job_title=?,gender=?,dob=?,data=? WHERE id=?').run(...['full_name', 'phone', 'email', 'country', 'city', 'nationality', 'job_category', 'job_title', 'gender', 'dob'].map(k => d[k] ?? ''), JSON.stringify(d), p.id);
+        return redirect(res, '/admin/p/' + p.id);
+      }
+    }
+    const input = ([k, label]) => { const f = FIELDS.get(k); const v = Array.isArray(d[k]) ? d[k].join(', ') : d[k] ?? ''; return f.type === 'long' ? `<label class="wide">${esc(label)}<textarea name="${k}" rows="4">${esc(v)}</textarea></label>` : `<label>${esc(label)}${f.type === 'multi' ? ' <small>separate with commas</small>' : ''}<input name="${k}" value="${esc(v)}"${f.type === 'date' ? ' type="date"' : ''}></label>`; };
+    send(res, err ? 400 : 200, page('Edit ' + p.full_name, `<p><a href="/admin/p/${p.id}">← Back to the profile</a></p><h1 class="t">Edit ${esc(p.full_name)}</h1>${err ? `<p class="flash bad" role="alert">${esc(err)}</p>` : ''}<form method="post" class="edit" data-dirty>${SECTIONS.map(([t, fs]) => { const list = fs.filter(([k]) => FIELDS.get(k).type !== 'json'); return list.length ? `<section class="panel item"><h2>${esc(t)}</h2><div class="flds">${list.map(input).join('')}</div></section>` : ''; }).join('')}<div class="savebar"><button>Save details</button></div></form>`, '/admin/profiles'));
   }
 
   function valueHtml(key, v) {
@@ -144,19 +170,7 @@ export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIM
     const head = `<div class="cv-head">${photos[0] ? `<img src="${fileUrl(p, photos[0])}" alt="">` : ''}<div><h1>${esc(p.full_name)}</h1><p><b>${esc(d.job_title)}</b> · ${esc(d.job_category)}</p><p>${esc(d.gender)}${d.dob ? ` · ${age(d.dob)} years (born ${esc(d.dob)})` : ''} · ${esc(d.nationality)}</p><p>📍 ${esc(d.city)}, ${esc(d.country)}</p><p>📞 ${esc(d.phone)}${d.whatsapp ? ' · WhatsApp ' + esc(d.whatsapp) : ''}${d.email ? ' · ✉ ' + esc(d.email) : ''}</p><p class="muted" style="color:#b9d3e0">Ref ${esc(p.ref)} · submitted ${fmtDate(p.created_at)}</p></div></div>`;
     const media = `<section class="sec"><h2>Photos</h2><div class="gallery">${photos.map(f => `<a href="${fileUrl(p, f)}" target="_blank"><img src="${fileUrl(p, f)}" alt="" loading="lazy"></a>`).join('')}</div></section>${video ? `<section class="sec"><h2>Intro video</h2><video controls preload="metadata" src="${fileUrl(p, video)}"></video><p class="muted noprint"><a href="${fileUrl(p, video)}?download=1">Download video</a> (${mb(video.size)})</p></section>` : ''}`;
     const side = `<aside class="side"><div class="box"><h3>Status</h3><form method="post"><input type="hidden" name="action" value="status"><select name="status">${STATUSES.map(s => `<option ${s === p.status ? 'selected' : ''}>${s}</option>`).join('')}</select><button>Update status</button></form></div><div class="box"><h3>Internal notes</h3><form method="post"><input type="hidden" name="action" value="notes"><textarea name="notes" rows="6">${esc(p.notes)}</textarea><button>Save notes</button></form></div><div class="box"><h3>Files</h3><p class="muted">${photos.length} photos${video ? ', 1 video' : ''}${cv ? ', 1 CV' : ''}</p>${cv ? `<p><a class="btn ghost" href="${fileUrl(p, cv)}?download=1">Download uploaded CV</a></p>` : ''}<p><button type="button" class="btn ghost" onclick="print()">Print / save as PDF</button></p>${d.whatsapp || d.phone ? `<p><a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/${esc(String(d.whatsapp || d.phone).replace(/\D/g, ''))}">Open WhatsApp chat</a></p>` : ''}</div><div class="box"><h3>Delete profile</h3><p class="muted">Removes the profile and all its photos, video and CV permanently.</p><form method="post" onsubmit="return confirm('Delete this profile and all its files permanently? This cannot be undone.')"><input type="hidden" name="action" value="delete"><button class="danger">Delete permanently</button></form></div></aside>`;
-    send(res, 200, page(p.full_name, `<p class="noprint"><a href="/admin">← All profiles</a></p><div class="cv"><div class="paper">${head}${media}${secs}</div>${side}</div>`));
-  }
-
-  function readBody(req) {
-    return new Promise((resolve, reject) => {
-      let s = ''; req.on('data', c => { s += c; if (s.length > 100000) { reject(new Error('too large')); req.destroy(); } });
-      req.on('end', () => resolve(new URLSearchParams(s))); req.on('error', reject);
-    });
-  }
-
-  function sameOrigin(req) {
-    const o = req.headers.origin || req.headers.referer;
-    try { return !!o && new URL(o).host === req.headers.host; } catch { return false; }
+    send(res, 200, page(p.full_name, `<p class="noprint"><a href="/admin/profiles">← All candidates</a> · <a href="/admin/p/${p.id}/edit">Edit details</a></p><div class="cv"><div class="paper">${head}${media}${secs}</div>${side}</div>`, '/admin/profiles'));
   }
 
   function serveFile(req, res, p, name, url) {
@@ -192,23 +206,28 @@ export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIM
     const parts = url.pathname.split('/').filter(Boolean); // ['admin', ...]
     try {
       if (await authRoutes(req, res, url)) return;
-      if (parts.length === 1 && req.method === 'GET') return list(res, url);
+      if (parts.length === 1 && req.method === 'GET') return dashboard(res);
+      if (parts[1] === 'app.js') return send(res, 200, CLIENT_JS, 'text/javascript; charset=utf-8');
+      if (parts[1] === 'profiles' && req.method === 'GET') return list(res, url);
+      if (parts[1] === 'leads') return await leads.admin(req, res, url, parts, page);
       if (parts[1] === 'export.csv' && req.method === 'GET') return csv(res);
       if (parts[1] === 'file' && parts.length === 4 && req.method === 'GET') { const p = get(Number(parts[2])); return p ? serveFile(req, res, p, decodeURIComponent(parts[3]), url) : send(res, 404, 'Not found', 'text/plain'); }
-      if (parts[1] === 'p' && parts.length === 3) {
+      if (parts[1] === 'p' && (parts.length === 3 || (parts.length === 4 && parts[3] === 'edit'))) {
         const p = get(Number(parts[2]));
-        if (!p) return send(res, 404, page('Not found', '<div class="empty">Profile not found. <a href="/admin">Back</a></div>'));
+        if (!p) return send(res, 404, page('Not found', '<div class="empty">Profile not found. <a href="/admin/profiles">All candidates</a></div>', '/admin/profiles'));
+        if (parts[3] === 'edit') return await editProfile(req, res, p);
         if (req.method === 'GET') return detail(res, p);
         if (req.method === 'POST') {
           if (!sameOrigin(req)) return send(res, 403, 'Forbidden', 'text/plain');
           const body = await readBody(req); const action = body.get('action');
           if (action === 'status' && STATUSES.includes(body.get('status'))) db.prepare('UPDATE profiles SET status=? WHERE id=?').run(body.get('status'), p.id);
           if (action === 'notes') db.prepare('UPDATE profiles SET notes=? WHERE id=?').run(String(body.get('notes') || '').slice(0, 5000), p.id);
-          if (action === 'delete') { db.prepare('DELETE FROM profiles WHERE id=?').run(p.id); fs.rmSync(path.join(UPLOADS, String(p.id)), { recursive: true, force: true }); return redirect(res, '/admin'); }
+          if (action === 'delete') { db.prepare('DELETE FROM profiles WHERE id=?').run(p.id); fs.rmSync(path.join(UPLOADS, String(p.id)), { recursive: true, force: true }); return redirect(res, '/admin/profiles'); }
           return redirect(res, `/admin/p/${p.id}`);
         }
       }
+      if (await cms.admin(req, res, url, parts, page) !== false) return;
       send(res, 404, page('Not found', '<div class="empty">Not found. <a href="/admin">Back</a></div>'));
-    } catch (e) { console.error(e); send(res, 500, 'Server error', 'text/plain'); }
+    } catch (e) { console.error(e); if (!res.headersSent) send(res, e.code === 413 ? 413 : 500, e.code === 413 ? 'This text is too long to save.' : 'Something went wrong. Please go back and try again.', 'text/plain; charset=utf-8'); }
   };
 }

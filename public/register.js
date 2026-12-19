@@ -296,3 +296,5 @@
 
   loadDraft(); conditions(); renderPhotos(); renderVideo(); renderCv(); show(0);
 })();
+// "Apply now" links pass the vacancy title.
+(function(){var j=new URLSearchParams(location.search).get('job'),i=document.querySelector('input[name="job_title"]');if(j&&i&&!i.value)i.value=j.slice(0,100);})();

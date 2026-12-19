@@ -1,0 +1,8 @@
+#!/bin/bash
+# Started by hirestaffgcc-publish.path when someone presses "Publish changes" in the admin.
+set -uo pipefail
+P=/var/www/hirestaffgcc/data/publish
+status() { printf '{"state":"%s","at":"%s"}' "$1" "$(date -u +%Y-%m-%dT%H:%M:%S.000Z)" | sudo -u hirestaffgcc tee "$P/status.json" >/dev/null; }
+status running
+sudo -u hirestaffgcc rm -f "$P/request"
+if /usr/local/bin/deploy-hirestaffgcc "$P/content.json"; then status ok; else status failed; exit 1; fi
