@@ -1,6 +1,7 @@
-// Admin pages for candidate profiles. Access control is done by nginx (HTTP basic auth on /admin).
+// Admin pages for candidate profiles. Every page except login/forgot/reset needs a session (auth.mjs).
 import fs from 'node:fs';
 import path from 'node:path';
+import { MIN_PASSWORD } from './auth.mjs';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const STATUSES = ['new', 'reviewed', 'shortlisted', 'placed', 'rejected'];
@@ -34,18 +35,67 @@ video{width:100%;max-height:480px;border-radius:12px;background:#000}.side{posit
 @media(max-width:900px){.cv{grid-template-columns:1fr}.side{position:static}dl{grid-template-columns:1fr}.cv-head{flex-direction:column;text-align:center}}
 @media print{header.top,.side,.noprint{display:none!important}body{background:#fff}main{padding:0}.cv{display:block}.paper{border:0}.cv-head{-webkit-print-color-adjust:exact;print-color-adjust:exact}video{display:none}}`;
 
-const page = (title, body) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${esc(title)} · HireStaff GCC admin</title><style>${CSS}</style></head><body><header class="top"><a href="/admin">HireStaff GCC · Candidate profiles</a><span class="sp"></span><a href="/admin/export.csv">Export CSV</a><a href="/" target="_blank">View site</a></header><main>${body}</main></body></html>`;
+const page = (title, body) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${esc(title)} · HireStaff GCC admin</title><style>${CSS}</style></head><body><header class="top"><a href="/admin">HireStaff GCC · Candidate profiles</a><span class="sp"></span><a href="/admin/export.csv">Export CSV</a><a href="/admin/password">Change password</a><a href="/" target="_blank">View site</a><form method="post" action="/admin/logout" style="margin:0"><button>Log out</button></form></header><main>${body}</main></body></html>`;
 
-export function adminRoutes({ db, UPLOADS, SECTIONS, FIELDS, MIME }) {
+const authPage = (title, body, msg = '', ok = false) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${esc(title)} · HireStaff GCC admin</title><style>${CSS}.auth{max-width:410px;margin:9vh auto;padding:0 16px}.auth .box{padding:26px}.auth form{display:grid;gap:12px}.auth h1{font-size:22px;margin:0 0 14px}.auth label{display:grid;gap:4px;font-weight:600}.msg{padding:10px 12px;border-radius:9px;background:#fbe0dd;color:#8c2318;margin:0 0 12px}.msg.ok{background:#d6f5e3;color:#11683a}</style></head><body><main class="auth"><div class="box"><h1>${esc(title)}</h1>${msg ? `<p class="msg${ok ? ' ok' : ''}" role="alert">${esc(msg)}</p>` : ''}${body}</div></main></body></html>`;
+const pwField = (name, label, ac) => `<label>${label}<input type="password" name="${name}" autocomplete="${ac}" required maxlength="200"${ac === 'new-password' ? ` minlength="${MIN_PASSWORD}"` : ''}></label>`;
+const newPwFields = pwField('password', `New password (at least ${MIN_PASSWORD} characters)`, 'new-password') + pwField('confirm', 'Repeat new password', 'new-password');
+const pwProblem = b => (b.get('password') || '').length < MIN_PASSWORD ? `Use at least ${MIN_PASSWORD} characters.` : b.get('password').length > 200 ? 'That password is too long.' : b.get('password') !== b.get('confirm') ? 'The two passwords do not match.' : '';
+
+export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME }) {
   const get = id => db.prepare('SELECT * FROM profiles WHERE id=?').get(id);
   const filesOf = p => { try { return JSON.parse(p.files); } catch { return []; } };
   const fileUrl = (p, f) => `/admin/file/${p.id}/${encodeURIComponent(f.name)}`;
 
   function send(res, code, html, type = 'text/html; charset=utf-8') {
-    res.writeHead(code, { 'Content-Type': type, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer' });
+    res.writeHead(code, { 'Content-Type': type, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'same-origin' });
     res.end(html);
   }
-  const redirect = (res, to) => { res.writeHead(303, { Location: to }); res.end(); };
+  const redirect = (res, to, cookie) => { res.writeHead(303, { Location: to, 'Cache-Control': 'no-store', ...(cookie && { 'Set-Cookie': cookie }) }); res.end(); };
+  const loginForm = `<form method="post" action="/admin/login">${pwField('password', 'Password', 'current-password')}<button>Log in</button></form><p><a href="/admin/forgot">Forgot password?</a></p>`;
+
+  // Handles login, logout and password pages. Returns true when the request is finished.
+  async function authRoutes(req, res, url) {
+    const p = url.pathname.replace(/\/$/, ''); const post = req.method === 'POST'; const ip = clientIp(req);
+    if (post && !sameOrigin(req)) { send(res, 403, 'Forbidden', 'text/plain'); return true; }
+    if (p === '/admin/login') {
+      if (!post) { send(res, 200, authPage('Admin login', loginForm, url.searchParams.has('changed') ? 'Password saved. Please log in.' : '', true)); return true; }
+      const b = await readBody(req);
+      if (auth.limited('login:' + ip, 8)) { send(res, 429, authPage('Admin login', loginForm, 'Too many attempts. Please wait 15 minutes.')); return true; }
+      if (!await auth.verify((b.get('password') || '').slice(0, 200))) { send(res, 401, authPage('Admin login', loginForm, 'Wrong password.')); return true; }
+      auth.clearLimit('login:' + ip); redirect(res, '/admin', auth.startSession()); return true;
+    }
+    if (p === '/admin/forgot') {
+      const form = '<form method="post"><label>Admin email<input type="email" name="email" autocomplete="email" required maxlength="200"></label><button>Send reset link</button></form><p><a href="/admin/login">Back to login</a></p>';
+      if (!auth.mailReady) { send(res, 200, authPage('Reset password', '<p>Reset by email is not set up yet. Create a reset link on the server with the command <b>hirestaffgcc-admin-link</b>.</p><p><a href="/admin/login">Back to login</a></p>')); return true; }
+      if (!post) { send(res, 200, authPage('Reset password', form)); return true; }
+      const b = await readBody(req);
+      if (auth.limited('forgot:' + ip, 3) || auth.limited('forgot:all', 10)) { send(res, 429, authPage('Reset password', form, 'Too many requests. Please wait 15 minutes.')); return true; }
+      auth.sendReset(b.get('email')).catch(e => console.error('reset email failed:', e.message));
+      send(res, 200, authPage('Reset password', '<p><a href="/admin/login">Back to login</a></p>', 'If that is the admin email, a reset link is on its way.', true)); return true;
+    }
+    if (p === '/admin/reset') {
+      const b = post ? await readBody(req) : null; const token = (post ? b.get('token') : url.searchParams.get('token')) || '';
+      if (!auth.linkValid(token)) { send(res, 400, authPage('Link expired', '<p>This link was already used or has expired. Please create a new one.</p><p><a href="/admin/forgot">Reset password</a></p>')); return true; }
+      const form = `<form method="post" action="/admin/reset"><input type="hidden" name="token" value="${esc(token)}">${newPwFields}<button>Save password</button></form>`;
+      if (!post) { send(res, 200, authPage('Set admin password', form)); return true; }
+      const bad = pwProblem(b); if (bad) { send(res, 400, authPage('Set admin password', form, bad)); return true; }
+      if (!auth.useLink(token)) { redirect(res, '/admin/login'); return true; }
+      await auth.setPassword(b.get('password')); redirect(res, '/admin/login?changed=1'); return true;
+    }
+    if (!auth.loggedIn(req)) { redirect(res, '/admin/login'); return true; }
+    if (p === '/admin/logout' && post) { redirect(res, '/admin/login', auth.endSession(req)); return true; }
+    if (p === '/admin/password') {
+      const form = `<form method="post">${pwField('current', 'Current password', 'current-password')}${newPwFields}<button>Change password</button></form><p><a href="/admin">Back to profiles</a></p>`;
+      if (!post) { send(res, 200, authPage('Change password', form)); return true; }
+      const b = await readBody(req);
+      if (auth.limited('change:' + ip, 8)) { send(res, 429, authPage('Change password', form, 'Too many attempts. Please wait 15 minutes.')); return true; }
+      const bad = await auth.verify((b.get('current') || '').slice(0, 200)) ? pwProblem(b) : 'Current password is wrong.';
+      if (bad) { send(res, 400, authPage('Change password', form, bad)); return true; }
+      await auth.setPassword(b.get('password')); redirect(res, '/admin/login?changed=1'); return true;
+    }
+    return false;
+  }
 
   function list(res, url) {
     const q = (url.searchParams.get('q') || '').trim().slice(0, 100);
@@ -141,6 +191,7 @@ export function adminRoutes({ db, UPLOADS, SECTIONS, FIELDS, MIME }) {
   return async function handle(req, res, url) {
     const parts = url.pathname.split('/').filter(Boolean); // ['admin', ...]
     try {
+      if (await authRoutes(req, res, url)) return;
       if (parts.length === 1 && req.method === 'GET') return list(res, url);
       if (parts[1] === 'export.csv' && req.method === 'GET') return csv(res);
       if (parts[1] === 'file' && parts.length === 4 && req.method === 'GET') { const p = get(Number(parts[2])); return p ? serveFile(req, res, p, decodeURIComponent(parts[3]), url) : send(res, 404, 'Not found', 'text/plain'); }

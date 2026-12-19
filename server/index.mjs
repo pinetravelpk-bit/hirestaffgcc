@@ -1,6 +1,6 @@
 // HireStaff GCC candidate-profile service.
 // POST /api/profile  public, multipart form from /register/
-// /admin/...         profile admin; nginx protects it with HTTP basic auth
+// /admin/...         profile admin, behind the login in auth.mjs
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -9,6 +9,7 @@ import { DatabaseSync } from 'node:sqlite';
 import Busboy from 'busboy';
 import { SECTIONS, FIELDS, FILES, sniff, MIME } from './fields.mjs';
 import { adminRoutes } from './admin.mjs';
+import { createAuth } from './auth.mjs';
 
 const PORT = Number(process.env.PORT || 3130);
 const DATA = path.resolve(process.env.DATA_DIR || new URL('./data', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
@@ -153,7 +154,7 @@ function handleSubmit(req, res) {
   req.pipe(bb);
 }
 
-const admin = adminRoutes({ db, UPLOADS, SECTIONS, FIELDS, MIME });
+const admin = adminRoutes({ auth: createAuth({ db }), clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME });
 
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x');
