@@ -70,6 +70,7 @@
   $$('[data-list]').forEach(function (form) {
     var schema = JSON.parse($('[data-schema]', form).textContent), items = JSON.parse($('[data-items]', form).textContent), out = $('[data-out]', form);
     function field(f, it) {
+      if (f.type === 'head') return el('h3', { className: 'wide fh', textContent: f.label });
       var v = it[f.k] == null ? '' : String(it[f.k]), i;
       if (f.type === 'image') {
         i = el('input', { type: 'hidden', value: v }); i.oninput = function () { it[f.k] = i.value; };
@@ -81,25 +82,36 @@
         var opts = f.options.slice(); if (v && opts.indexOf(v) < 0) opts.push(v);
         i = el('select', {}, opts.map(function (o) { return el('option', { value: o, textContent: o || 'Not set' }); })); i.value = v || opts[0]; it[f.k] = i.value;
       } else if (f.type === 'long') i = el('textarea', { rows: 4, value: v, maxLength: 5000 });
-      else i = el('input', { type: f.type === 'number' ? 'number' : 'text', value: v, maxLength: 300 });
+      else i = el('input', { type: f.type === 'number' || f.type === 'date' || f.type === 'url' ? f.type : 'text', value: v, maxLength: 300 });
+      if (f.type === 'number') { i.step = 'any'; i.min = 0; }
       i.oninput = function () { it[f.k] = i.value; };
-      return el('label', { className: f.type === 'long' ? 'wide' : '' }, [f.label, i]);
+      return el('label', { className: f.type === 'long' ? 'wide' : '' }, [f.label, i].concat(f.hint ? [el('small', { textContent: f.hint })] : []));
     }
     function btn(text, label, off, fn) { var b = el('button', { type: 'button', textContent: text, 'aria-label': label, title: label, disabled: off }); b.onclick = function () { fn(); dirty = true; draw(); }; return b; }
+    var opened = new Set(schema.show >= 0 ? [items[schema.show]] : []), today = new Date().toLocaleDateString('en-CA');
+    function state(it) { return it.open === 'no' ? ['Draft or closed', 'rejected'] : it.closing && it.closing < today ? ['Expired', 'rejected'] : ['Open', 'placed']; }
     function draw() {
       out.replaceChildren.apply(out, items.map(function (it, n) {
-        var head = [el('b', { textContent: String(n + 1) })];
+        var head = [el('b', { textContent: schema.jobs ? (it.title || 'New job') + (it.city || it.country ? ', ' + [it.city, it.country].filter(Boolean).join(', ') : '') : String(n + 1) })], shut = schema.jobs && !opened.has(it);
+        if (schema.jobs) {
+          var st = state(it); head.push(el('span', { className: 'badge ' + st[1], textContent: st[0] }));
+          if (it.id) head.push(el('small', { textContent: it.id }));
+          var ed = el('button', { type: 'button', textContent: shut ? 'Edit' : 'Close', 'aria-expanded': String(!shut) }); ed.onclick = function () { if (shut) opened.add(it); else opened.delete(it); draw(); }; head.push(ed);
+          head.push(btn('Copy', 'Copy this job', false, function () { var c = Object.assign({}, it, { id: '', slug: '', updated: '', posted: '', open: 'no' }); items.splice(n + 1, 0, c); opened.add(c); }));
+        }
         if (!schema.fixed) head.push(
           btn('↑', 'Move up', n === 0, function () { items.splice(n - 1, 0, items.splice(n, 1)[0]); }),
           btn('↓', 'Move down', n === items.length - 1, function () { items.splice(n + 1, 0, items.splice(n, 1)[0]); }),
           btn('Remove', 'Remove item ' + (n + 1), false, function () { items.splice(n, 1); }));
-        return el('div', { className: 'item' }, [el('div', { className: 'head' }, head), el('div', { className: 'flds' }, schema.fields.map(function (f) { return field(f, it); }))]);
+        return el('div', { className: 'item' }, [el('div', { className: 'head' }, head), el('div', { className: 'flds', hidden: shut }, shut ? [] : schema.fields.filter(function (f) { return f.type !== 'hidden'; }).map(function (f) { return field(f, it); }))]);
       }));
       if (schema.fixed) return;
       if (!items.length) out.append(el('div', { className: 'empty', textContent: 'Nothing here yet.' }));
       var add = el('button', { type: 'button', className: 'btn ghost', textContent: '+ ' + schema.add });
-      add.onclick = function () { items.push({}); dirty = true; draw(); out.lastChild.previousSibling.scrollIntoView({ block: 'center' }); };
+      add.onclick = function () { addItem({}); };
+      function addItem(o) { items.push(o); opened.add(o); dirty = true; draw(); $$('.item', out).pop().scrollIntoView({ block: 'start' }); }
       out.append(add);
+      if (schema.jobs) { var ex = el('button', { type: 'button', className: 'btn ghost', textContent: 'Start from an example', style: 'margin-left:8px' }); ex.onclick = function () { addItem(Object.assign({}, schema.example)); }; out.append(ex); }
     }
     draw();
     form.addEventListener('submit', function () { form.elements.items.value = JSON.stringify(items); });

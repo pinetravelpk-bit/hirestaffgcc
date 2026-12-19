@@ -7,13 +7,14 @@ import crypto from 'node:crypto';
 import Busboy from 'busboy';
 import { sniff, MIME } from './fields.mjs';
 import { convertBody } from './markdown.mjs';
+import { JOB_FIELDS, jobExample, checkJob, finishJobs, isOpen } from './job-rules.mjs';
 import { esc, fmtDate, send, sendJson, redirect, readForm } from './ui.mjs';
 
 const COUNTRIES = ['UAE', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Oman', 'Bahrain'];
 const SAMPLE = ['sample', 'This is a sample, not a real person (shows a "Sample" label)', 'check'];
 // [key, label, type, options]. "fixed" lists keep their number of items because the design has a place for each.
 const LISTS = {
-  jobs: { title: 'Jobs', text: 'Vacancies shown at the top of the Job Seekers page. "Apply now" opens the registration form.', add: 'Add a job', fields: [['title', 'Job title', 'text', { req: 1 }], ['type', 'Type', 'select', ['', 'Full-time', 'Part-time', 'Live-in', 'Contract', 'Temporary']], ['country', 'Country', 'select', ['', ...COUNTRIES]], ['city', 'City'], ['salary', 'Salary (with currency)'], ['open', 'Show on the website', 'select', ['yes', 'no']], ['description', 'Description', 'long']] },
+  jobs: { title: 'Jobs', text: 'Each job gets its own page, a place on the job board and the details Google needs for job search. Add only real vacancies you are allowed to advertise. Applications arrive under Enquiries.', add: 'Add a job', max: 1000, fields: JOB_FIELDS },
   services: { title: 'Services', fixed: true, fields: [['name', 'Name', 'text', { req: 1 }], ['description', 'Short text']] },
   stats: { title: 'Number strip', fixed: true, fields: [['number', 'Number', 'text', { req: 1 }], ['label', 'Label']] },
   benefits: { title: 'Why choose us', fixed: true, fields: [['name', 'Heading', 'text', { req: 1 }], ['description', 'Text']] },
@@ -121,26 +122,28 @@ CREATE TABLE IF NOT EXISTS site_media(name TEXT PRIMARY KEY, original TEXT, size
     if (!Array.isArray(arr)) throw new Error('bad list');
     if (L.fixed) arr = (defaults.lists[key] || []).map((d, i) => ({ ...d, ...arr[i] }));
     const kept = new Set((defaults.lists[key] || []).map(d => d.image).filter(Boolean));
-    return arr.slice(0, 200).map(o => Object.fromEntries(L.fields.map(([k, , type = 'text', opt]) => {
+    return arr.slice(0, L.max || 200).map(o => Object.fromEntries(L.fields.filter(f => f[0]).map(([k, , type = 'text', opt]) => {
       const x = clip(o?.[k], type === 'long' ? 5000 : 300);
       if (type === 'image') return [k, validImage(x) || kept.has(x) ? x : ''];
       if (type === 'check') return [k, x === 'yes' ? 'yes' : ''];
       if (type === 'select') return [k, opt.includes(x) ? x : opt[0]];
+      if (type === 'number' && key === 'jobs') return [k, x.replace(/[,\s]/g, '')];
       if (type === 'number') return [k, String(Math.min(60, Math.max(0, Math.floor(Number(x)) || 0)))];
       return [k, x];
     })));
   }
   async function list(req, res, url, key, page) {
-    const L = LISTS[key]; const active = key === 'jobs' ? '/admin/list/jobs' : '/admin/lists'; let items = listValue(key); let err = '';
+    const L = LISTS[key]; const active = key === 'jobs' ? '/admin/list/jobs' : '/admin/lists'; let items = listValue(key); let err = ''; let show = -1;
     if (req.method === 'POST') {
       const b = await readForm(req);
       if (b.get('action') === 'restore') { setVal('list:' + key, null); return redirect(res, `/admin/list/${key}?saved`); }
       items = cleanList(key, b.get('items'));
-      const need = L.fields.filter(f => f[3]?.req); const bad = items.findIndex(o => need.some(f => !o[f[0]]));
-      if (bad >= 0) err = `Item ${bad + 1}: "${need[0][1]}" is empty. Fill it in${L.fixed ? '' : ' or remove the item'}.`;
-      else { setVal('list:' + key, items); return redirect(res, `/admin/list/${key}?saved`); }
+      const need = L.fields.filter(f => f[3]?.req); const bad = items.findIndex(o => key === 'jobs' ? checkJob(o) : need.some(f => !o[f[0]]));
+      if (bad >= 0 && key === 'jobs') { err = `Nothing was saved yet. Job ${bad + 1}${items[bad].title ? ` (${items[bad].title})` : ''}: ${checkJob(items[bad])}`; show = bad; }
+      else if (bad >= 0) err = `Item ${bad + 1}: "${need[0][1]}" is empty. Fill it in${L.fixed ? '' : ' or remove the item'}.`;
+      else { if (key === 'jobs') items = finishJobs(items, listValue('jobs'), () => { const n = getVal('_jobseq', 1000) + 1; put('_jobseq', n); return n; }); setVal('list:' + key, items); return redirect(res, `/admin/list/${key}?saved`); }
     }
-    const schema = { fixed: !!L.fixed, add: L.add, fields: L.fields.map(([k, label, type = 'text', opt]) => ({ k, label, type: type === 'service' ? 'select' : type, options: type === 'service' ? listValue('services').map(s => s.name) : Array.isArray(opt) ? opt : undefined })) };
+    const schema = { fixed: !!L.fixed, add: L.add, ...(key === 'jobs' && { jobs: true, show, example: jobExample() }), fields: L.fields.map(([k, label, type = 'text', opt, hint]) => ({ k, label, hint, type: type === 'service' ? 'select' : type, options: type === 'service' ? listValue('services').map(s => s.name) : Array.isArray(opt) ? opt : undefined })) };
     const data = o => JSON.stringify(o).replace(/</g, '\\u003c');
     send(res, err ? 400 : 200, page(L.title, `${key === 'jobs' ? '' : '<p><a href="/admin/lists">← Home page sections</a></p>'}<h1 class="t">${L.title}</h1><p class="lead">${L.text || (L.fixed ? 'Change the wording here. The pictures are under Images.' : '')}</p>${flash(url)}${problem(err)}<form method="post" data-list data-dirty><input type="hidden" name="items"><script type="application/json" data-schema>${data(schema)}</script><script type="application/json" data-items>${data(items)}</script><div data-out></div>${save(key !== 'jobs' && getVal('list:' + key))}</form>`, active));
   }
@@ -291,5 +294,5 @@ ${custom || u === '/' ? '' : `<label class="ck"><input type="checkbox" name="hid
     if (a === 'publish') return sendJson(res, 200, { state: publishState().state, bar: bar() });
     return false;
   }
-  return { admin, bar, jobsOpen: () => listValue('jobs').filter(j => j.open !== 'no').length, pageCount: defaults.pages.length, editedPages: () => db.prepare('SELECT COUNT(*) n FROM site_pages').get().n };
+  return { admin, bar, jobsOpen: () => listValue('jobs').filter(isOpen).length, pageCount: defaults.pages.length, editedPages: () => db.prepare('SELECT COUNT(*) n FROM site_pages').get().n };
 }

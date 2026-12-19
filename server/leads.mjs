@@ -1,8 +1,8 @@
 // Enquiries sent from the website forms: POST /api/lead, and their admin pages.
 import { esc, fmtDate, send, redirect, readForm, readRaw, csvCell } from './ui.mjs';
 
-const FIELDS = [['name', 'Name', 120], ['company', 'Organisation', 160], ['phone', 'Phone / WhatsApp', 40], ['email', 'Email', 160], ['country', 'Country', 80], ['city', 'City', 120], ['service', 'Staff needed', 160], ['headcount', 'Number of staff', 20], ['mode', 'Employment type', 60], ['budget', 'Budget', 80], ['role', 'Job wanted', 120], ['experience', 'Experience (years)', 20], ['message', 'Message', 4000]];
-const TYPES = ['staff request', 'consultation', 'partnership', 'job seeker'];
+const FIELDS = [['name', 'Name', 120], ['company', 'Organisation', 160], ['phone', 'Phone / WhatsApp', 40], ['email', 'Email', 160], ['country', 'Country', 80], ['city', 'City', 120], ['service', 'Staff needed', 160], ['headcount', 'Number of staff', 20], ['mode', 'Employment type', 60], ['budget', 'Budget', 80], ['vacancy', 'Vacancy', 300], ['role', 'Job wanted', 120], ['nationality', 'Nationality', 80], ['experience', 'Experience (years)', 20], ['message', 'Message', 4000]];
+const TYPES = ['staff request', 'consultation', 'partnership', 'job seeker', 'job application'];
 const STATUSES = ['new', 'contacted', 'won', 'closed'];
 
 export function createLeads({ db, clientIp }) {
@@ -54,12 +54,12 @@ export function createLeads({ db, clientIp }) {
     }
     const status = STATUSES.includes(url.searchParams.get('status')) ? url.searchParams.get('status') : ''; const q = (url.searchParams.get('q') || '').trim().slice(0, 100);
     const pg = Math.max(1, Math.floor(Number(url.searchParams.get('page'))) || 1);
-    const where = []; const args = []; if (status) { where.push('status=?'); args.push(status); } if (q) { where.push('(data LIKE ? OR notes LIKE ?)'); args.push(`%${q}%`, `%${q}%`); }
+    const type = TYPES.includes(url.searchParams.get('type')) ? url.searchParams.get('type') : ''; const where = []; const args = []; if (type) { where.push('type=?'); args.push(type); } if (status) { where.push('status=?'); args.push(status); } if (q) { where.push('(data LIKE ? OR notes LIKE ?)'); args.push(`%${q}%`, `%${q}%`); }
     const w = where.length ? 'WHERE ' + where.join(' AND ') : '';
     const total = db.prepare(`SELECT COUNT(*) n FROM leads ${w}`).get(...args).n;
     const rows = db.prepare(`SELECT * FROM leads ${w} ORDER BY id DESC LIMIT 50 OFFSET ?`).all(...args, (pg - 1) * 50).map(row);
-    const link = o => '/admin/leads?' + new URLSearchParams({ ...(q && { q }), ...(status && { status }), ...o });
-    return send(res, 200, page('Enquiries', `<h1 class="t">Enquiries</h1><p class="lead">Requests sent from the forms on the website.</p><div class="tabs"><a href="/admin/leads"${status ? '' : ' class="on"'}>All</a>${STATUSES.map(s => `<a href="/admin/leads?status=${s}"${s === status ? ' class="on"' : ''}>${s[0].toUpperCase() + s.slice(1)}</a>`).join('')}</div><form class="search"><input type="search" name="q" value="${esc(q)}" placeholder="Search name, phone, email, job">${status ? `<input type="hidden" name="status" value="${status}">` : ''}<button>Search</button><a class="btn ghost" href="/admin/leads/export.csv">Export CSV</a></form>${rows.length ? table(rows) : '<div class="empty">No enquiries here yet.</div>'}<div class="pager">${pg > 1 ? `<a class="btn ghost" href="${esc(link({ page: pg - 1 }))}">← Newer</a>` : ''}${pg * 50 < total ? `<a class="btn ghost" href="${esc(link({ page: pg + 1 }))}">Older →</a>` : ''}</div>`, '/admin/leads'));
+    const link = o => '/admin/leads?' + new URLSearchParams({ ...(q && { q }), ...(status && { status }), ...(type && { type }), ...o });
+    return send(res, 200, page('Enquiries', `<h1 class="t">Enquiries</h1><p class="lead">Requests sent from the forms on the website.</p><div class="tabs"><a href="/admin/leads"${status || type ? '' : ' class="on"'}>All</a><a href="/admin/leads?type=job+application"${type === 'job application' ? ' class="on"' : ''}>Job applications</a>${STATUSES.map(s => `<a href="/admin/leads?status=${s}"${s === status ? ' class="on"' : ''}>${s[0].toUpperCase() + s.slice(1)}</a>`).join('')}</div><form class="search"><input type="search" name="q" value="${esc(q)}" placeholder="Search name, phone, email, job">${type ? `<input type="hidden" name="type" value="${type}">` : ''}${status ? `<input type="hidden" name="status" value="${status}">` : ''}<button>Search</button><a class="btn ghost" href="/admin/leads/export.csv">Export CSV</a></form>${rows.length ? table(rows) : '<div class="empty">No enquiries here yet.</div>'}<div class="pager">${pg > 1 ? `<a class="btn ghost" href="${esc(link({ page: pg - 1 }))}">← Newer</a>` : ''}${pg * 50 < total ? `<a class="btn ghost" href="${esc(link({ page: pg + 1 }))}">Older →</a>` : ''}</div>`, '/admin/leads'));
   }
   return { submit, admin, recent, table, newCount: () => db.prepare("SELECT COUNT(*) n FROM leads WHERE status='new'").get().n };
 }
