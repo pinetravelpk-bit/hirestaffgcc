@@ -89,7 +89,7 @@ Kuwaitis are known for their love of shopping, dining and cafes. Large malls, co
 
 ## Domestic workers in Kuwait
 
-Kuwait has one of the highest ratios of domestic workers to households in the world. Families recruit housemaids, drivers, cooks, nannies and caregivers through licensed domestic labour offices, with contracts that reflect the domestic labour law, including the minimum wage for domestic workers, rest and leave entitlements. Families should agree replacement terms in writing, provide private accommodation and adequate food, and respect workers' rights. See [households and private families](/industries/households-private-families).
+Kuwait has one of the highest ratios of domestic workers to households in the world. Families recruit housemaids, drivers, cooks, nannies and caregivers through licensed domestic labour offices, with contracts that reflect the domestic labour law, including the minimum wage for domestic workers, rest and leave entitlements. In June 2026 the Ministry of Interior limited new domestic worker recruitment to a list of approved countries, reported as ten, so confirm that your preferred source country is still open before you pay an office. Families should agree replacement terms in writing, provide private accommodation and adequate food, and respect workers' rights. See [households and private families](/industries/households-private-families).
 
 ## Construction and infrastructure
 

@@ -51,7 +51,7 @@ For employers, Saudi Arabia offers enormous opportunity, but also a regulatory f
 
 **Health insurance.** Private employers must provide cooperative health insurance for employees and, in many cases, their eligible dependants.
 
-**Nitaqat.** The Saudization programme classifies companies into bands based on the share of Saudi employees relative to targets for their activity and size, with access to visas and services depending on the band. Many occupations are reserved for or targeted at Saudi nationals.
+**Nitaqat.** The Saudization programme classifies companies into bands based on the share of Saudi employees relative to targets for their activity and size, with access to visas and services depending on the band. Many occupations are reserved for or targeted at Saudi nationals. A Saudi employee currently counts in full when paid at least SAR 4,000 a month. The ministry has announced that this level rises to SAR 5,000 on 25 April 2027 and SAR 6,000 on 25 April 2028, so employers should review Saudi salaries and their band before each date.
 
 **Musaned.** The national platform for domestic worker recruitment, contracts and related services.
 

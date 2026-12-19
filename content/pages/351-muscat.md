@@ -181,7 +181,7 @@ Pricing varies with the service and the positions involved; ask for an itemised 
 
 ### Do domestic workers in Oman get rest days?
 
-Yes. Oman's regulations for domestic workers set out rights including rest, paid leave and wages, and contracts should state working hours and days off clearly.
+Yes. Ministerial Decision No. 574/2025 gives domestic workers a weekly rest day and at least 21 days of paid annual leave. Pay must be on time, and contracts should state working hours and days off clearly.
 
 ### Can you supply temporary staff for events in Muscat?
 

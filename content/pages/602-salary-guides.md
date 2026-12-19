@@ -40,7 +40,7 @@ The UAE has one of the region's most competitive and diverse pay markets. Salari
 
 ## Salary guide Saudi Arabia
 
-Saudi Arabia's salaries have risen in many sectors as Vision 2030 projects compete for talent, particularly in construction management, engineering, hospitality leadership, healthcare and technology. Riyadh salaries are generally higher than in other cities, reflecting demand for headquarters and project roles. Saudi nationals count fully towards Nitaqat when paid at least a minimum level set by the ministry (SAR 4,000 per month at the time of writing). Expatriate packages commonly include housing, transport, health insurance, annual flights and end-of-service benefits, while employers also bear costs such as the expatriate levy. Average salary in Saudi Arabia differs greatly between national and expatriate markets and between sectors.
+Saudi Arabia's salaries have risen in many sectors as Vision 2030 projects compete for talent, particularly in construction management, engineering, hospitality leadership, healthcare and technology. Riyadh salaries are generally higher than in other cities, reflecting demand for headquarters and project roles. Saudi nationals count fully towards Nitaqat when paid at least a minimum level set by the ministry (SAR 4,000 per month now, rising to SAR 5,000 on 25 April 2027 and SAR 6,000 on 25 April 2028). Expatriate packages commonly include housing, transport, health insurance, annual flights and end-of-service benefits, while employers also bear costs such as the expatriate levy. Average salary in Saudi Arabia differs greatly between national and expatriate markets and between sectors.
 
 ## Salary guide Qatar
 
@@ -127,7 +127,7 @@ Averages vary greatly by role, sector and city. Benchmark against the specific r
 
 ### What is the minimum salary for Saudis to count in Nitaqat?
 
-At the time of writing, a Saudi employee counts fully towards Nitaqat when paid at least SAR 4,000 per month, with partial counting below that level. Check the current rules.
+A Saudi employee currently counts fully towards Nitaqat when paid at least SAR 4,000 per month. The ministry has announced an increase to SAR 5,000 from 25 April 2027 and SAR 6,000 from 25 April 2028. The change affects how employees are counted, and does not by itself oblige employers to raise every salary.
 
 ### Is the Kuwaiti dinar salary lower than in other Gulf countries?
 

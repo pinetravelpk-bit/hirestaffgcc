@@ -218,7 +218,7 @@
 .copy-toc{background:#fff;border:1px solid #c9dce8;border-radius:14px;padding:14px 20px;margin:0 0 22px;font-size:15.5px}
 .copy-toc ol{columns:2;column-gap:28px;margin:8px 0 0;padding-left:20px}
 .copy-toc li{margin:4px 0;break-inside:avoid}
-.copy-faq details{border-bottom:1px solid #d6e5ee;padding:10px 0}
+.copy-faq details{border-bottom:1px solid #d6e5ee;padding:12px 16px}
 .copy-faq summary{cursor:pointer;font-weight:700;color:#0e3a5b;font-size:17px}
 .home-copy{padding-top:40px;padding-bottom:20px}
 @media(max-width:640px){.copy-toc ol{columns:1}.page-copy{font-size:16px}}
@@ -459,3 +459,4 @@ html:not(.cl-js) .cl-reveal,html:not(.cl-js) .cl-process li{opacity:1;transform:
 @media(max-width:960px){.cl-layout{grid-template-columns:minmax(0,1fr)}.cl-main .page-copy{overflow-wrap:anywhere}.cl-main table{display:block;overflow-x:auto;overflow-wrap:normal}}
 @media(max-width:760px){.jb-host .cl-chips,.jb-host .cl-hero-ctas .btn:not(.gold){display:none}.jb-host .sub-hero{padding:1.6em 0}}
 body:has(.jb-page) .mobile-actions{display:none!important}.jb-pills{scrollbar-width:none}.jb-pills::-webkit-scrollbar{display:none}
+.cl-updated{font-size:.82em;color:#456;margin:0 0 .9em}.cl-sources li{margin:.35em 0}.cl-sources a{color:#00566a;text-decoration:underline}

@@ -100,7 +100,7 @@ Oman's position outside the Strait of Hormuz, facing the Arabian Sea and Indian 
 
 ## Domestic workers in Oman
 
-Omani and expatriate families employ domestic workers, including housemaids, drivers, cooks, nannies and caregivers. Domestic workers are covered by regulations that set out rights and obligations for workers, employers and recruitment offices, including written contracts, rest, leave and timely wages. Families recruit through licensed offices or by direct sponsorship and should agree replacement terms in writing, provide private accommodation and adequate food, and respect workers' rights. See [households and private families](/industries/households-private-families).
+Omani and expatriate families employ domestic workers, including housemaids, drivers, cooks, nannies and caregivers. Domestic workers are covered by regulations that set out rights and obligations for workers, employers and recruitment offices, including written contracts, rest, leave and timely wages. The current rules are in Ministerial Decision No. 574/2025, issued under the labour law, which provides for a weekly rest day and at least 21 days of paid annual leave. Families recruit through licensed offices or by direct sponsorship and should agree replacement terms in writing, provide private accommodation and adequate food, and respect workers' rights. See [households and private families](/industries/households-private-families).
 
 ## Retaining staff in Oman
 
