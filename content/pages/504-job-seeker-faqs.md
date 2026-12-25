@@ -4,12 +4,12 @@ keyword: gcc job seeker faq
 title: GCC Job Seeker FAQs | How to Apply for a Job in the Gulf
 description: Common questions about Gulf jobs answered: how to apply for a job in the GCC, visas, contracts, salaries, fees, passports, job changes and worker rights.
 h1: Job Seeker FAQs
-updated: 2026-12-19
+updated: 2026-12-26
 ---
 
 ## Clear answers for people who want to work in the Gulf
 
-> **Quick answer:** To apply for a job in the GCC, prepare a clear CV and documents, apply to genuine vacancies through employers or licensed agencies, attend interviews (often by video), review the written offer carefully, and let your employer sponsor your work permit and visa. You should never pay a recruitment fee, you keep your own passport, and your contract must match the offer you accepted. This page answers the questions job seekers ask most often.
+> **Quick answer:** To apply for a job in the GCC, prepare a clear CV and documents, apply to genuine vacancies through employers or licensed agencies, attend interviews (often by video), review the written offer carefully, and leave the visa application to the company that hires you. You should never pay a recruitment fee, you keep your own passport, and your contract must match the offer you accepted. This page answers the questions job seekers ask most often.
 
 Moving to the Gulf for work raises many questions: how to apply, what documents are needed, how visas work, what a fair salary is, how to avoid scams, and what rights workers have. We have answered the most common ones below, organised by topic. For job listings, see [jobs in the GCC](/jobs).
 
@@ -21,7 +21,7 @@ Find a genuine vacancy, read the requirements, and submit a tailored CV and any 
 
 ### What should my CV include?
 
-Your contact details, nationality, current location, a short profile, work history with the most recent job first, education, licences and certifications, languages and, for drivers, licence types. Keep it clear and up to date.
+Put your phone number, email, nationality and the city you live in at the top, then two or three lines about your work. List your jobs from newest to oldest, with dates and duties. Finish with education, certificates and languages. Drivers should name the vehicle classes on their licence. Our [CV writing guide](/jobs/cv-writing-guide) has more detail.
 
 ### Can I apply from my home country?
 
@@ -39,7 +39,7 @@ It varies. Popular vacancies receive many applications, so you may only be conta
 
 ### What happens in a Gulf job interview?
 
-Expect questions about your experience, skills, reasons for wanting to work in the Gulf and availability. Practical roles may include trade tests, cooking trials or driving tests.
+Expect questions about your experience, skills, reasons for wanting to work in the Gulf and availability. Practical roles may include trade tests, cooking trials or driving tests. You can practise with our [interview preparation tips](/jobs/interview-preparation).
 
 ### What should a job offer include?
 
@@ -57,7 +57,7 @@ Do not sign a contract that differs from what you were promised. Raise the diffe
 
 ### Who arranges my work visa?
 
-Your employer sponsors your work permit and visa. You provide documents and complete medical tests and other steps as instructed.
+The company that hires you, because it is your sponsor. Your part is to send clear copies of your documents, go for the medical and give fingerprints when asked. See our [visa and work permit guides](/resources/visa-and-work-permit-guides).
 
 ### Do I need to attest my certificates?
 
@@ -75,7 +75,7 @@ Usually four to twelve weeks from offer to travel, depending on the country, you
 
 ### Do I have to pay any fees to get a job?
 
-No. Recruitment fees are paid by employers. Never pay for a job offer, visa, training or processing.
+No. The employer pays for recruitment. If someone wants money from you for an offer letter, a visa, a course or "processing", stop and [report the job scam](/jobs/report-a-job-scam).
 
 ### Can my employer keep my passport?
 
@@ -83,15 +83,15 @@ No. You keep your own passport and identity documents.
 
 ### Will I be paid on time?
 
-Wages in GCC countries are paid through wage protection systems, usually monthly into a bank account. Late payment can be reported to the labour authority.
+You should be. Most workers are paid once a month into a bank account, and the government can see the transfer. Keep your payslips. If the money is late, you can complain to the labour office.
 
 ### Do I get days off and annual leave?
 
-Yes. Labour laws provide a weekly rest day, annual leave and public holidays, and domestic workers have similar rights under their own laws.
+Yes. You are due at least one day off a week, paid holiday each year and the official public holidays. If you work in a family home, a separate law gives you similar rights.
 
 ### What if my rights are not respected?
 
-Contact the labour ministry or authority in your country of work, your embassy, or the agency that recruited you.
+Write down what happened, with dates, and keep copies of your contract and messages. Then speak to the labour ministry where you work. Your embassy and your recruitment agency can also help.
 
 ## Salaries and benefits
 
@@ -101,7 +101,7 @@ It depends on your profession, experience, country and city, and whether accommo
 
 ### Is my salary tax-free?
 
-Most GCC countries do not tax employment income. Oman has announced plans to introduce personal income tax for high earners in future.
+In most of the Gulf, yes: no income tax is taken from your pay. Oman will be different from January 2028, when a personal income tax of 5% starts for people earning more than OMR 42,000 a year. Your home country may have its own rules on money earned abroad.
 
 ### What allowances are common?
 
@@ -109,7 +109,7 @@ Housing, transport and sometimes food allowances, or provided accommodation, tra
 
 ### What is end-of-service gratuity?
 
-A payment due when your employment ends, calculated according to your country's labour law based on your service and salary.
+A payment due when your employment ends, calculated according to your country's labour law based on your service and salary. Our [gratuity calculator](/resources/end-of-service-gratuity-calculator) gives an estimate.
 
 ### Do I get health insurance?
 
@@ -123,15 +123,15 @@ Many contracts include a joining flight and a return flight home during annual l
 
 ### How many hours will I work?
 
-Labour laws set standard working hours, commonly eight hours a day and forty-eight hours a week, with reduced hours during Ramadan in many countries. Overtime must be paid as the law requires.
+A normal full-time job is often 48 hours over six days, or eight hours a day. In many Gulf countries the day is shorter in Ramadan. If you are asked to stay longer, the law says how overtime is paid.
 
 ### How much annual leave will I get?
 
-Usually around three to four weeks a year for full-time employees, depending on the country and length of service.
+Full-time staff usually get about three to four weeks of paid leave a year. Some countries give more days after you have stayed several years, so check the law where you will work.
 
 ### What are the summer working rules?
 
-All GCC countries ban outdoor work during the hottest midday hours in summer. Employers must provide water, shade and rest.
+If your job is outside, you must be allowed to stop in the middle of the day during the summer months. This applies in all six countries. Your employer also has to give you drinking water, a shaded place and time to rest.
 
 ## Living in the Gulf
 
@@ -141,7 +141,7 @@ Frontline workers often live in employer-provided shared accommodation. Professi
 
 ### How do I open a bank account?
 
-After you receive your residence permit, your employer will usually help you open an account so your salary can be paid through the wage protection system.
+Wait until your residence card is ready, then ask the HR office. Most employers have a bank they use for staff salaries and will help you with the form.
 
 ### What laws should I know about?
 
@@ -155,7 +155,7 @@ Yes. Banks and licensed exchange houses offer transfers to most countries.
 
 ### Do nurses and doctors need a licence?
 
-Yes. Healthcare professionals must be licensed by the health authority in the country of work, which involves verification of qualifications and experience and, often, an exam.
+Yes, and a licence from home is not enough. The health regulator where you will work checks your degree and past jobs at the source, and often asks you to pass an exam. Start early, because this can take longer than the visa.
 
 ### Can I start working before my licence is issued?
 
@@ -165,7 +165,7 @@ No. You cannot practise until licensed, although some employers arrange onboardi
 
 ### What rights do domestic workers have?
 
-A written contract, rest periods, a weekly day off, paid annual leave, timely wages, food and accommodation where agreed, and end-of-service benefits under the country's domestic worker laws.
+Each Gulf country has rules for people who work in homes. You should have a written contract, time to rest each day, one day off a week, paid yearly leave and your wage on time. Food and a place to sleep are included when the contract says so, and a payment is due when the job ends.
 
 ### Can a domestic worker change employers?
 
@@ -185,7 +185,7 @@ Your employer cancels your residence, and you must leave the country or move to 
 
 ### What is different about working in the UAE?
 
-The UAE uses fixed-term contracts under its 2021 labour law, has many free zones with their own employment processes, and offers long-term visas such as the Golden Visa to eligible people. Domestic workers are recruited through Tadbeer centres.
+Your contract will have an end date, because the 2021 labour law uses fixed terms. If the company is in a free zone, the zone office handles your papers instead of MOHRE. Some skilled people qualify for the Golden Visa, a long residence permit. Household jobs go through Tadbeer centres.
 
 ### What is different about working in Saudi Arabia?
 
@@ -193,11 +193,11 @@ Contracts are registered on Qiwa, salaries are paid through Mudad, and expatriat
 
 ### What is different about working in Qatar?
 
-Qatar has a non-discriminatory minimum wage with food and housing allowances where not provided, workers can change jobs without a no-objection certificate under set procedures, and most workers do not need exit permits.
+One minimum wage covers every nationality, and you get extra for food and housing if the employer does not supply them. You can move to a new employer without a letter from the old one (the NOC) if you follow the official steps. Most workers can leave the country without an exit permit.
 
 ### What is different about working in Kuwait?
 
-The Public Authority for Manpower issues work permits, and domestic workers have a minimum wage under Kuwait's domestic labour law.
+Your work permit comes from PAM, the Public Authority for Manpower. Kuwait also has a law only for household workers, and it sets the lowest wage they may be paid.
 
 ### What is different about working in Oman?
 
@@ -233,7 +233,7 @@ Requests for money, no proper interview, unrealistic salaries, free email addres
 
 ### Can I change jobs once I am in the Gulf?
 
-Rules vary by country. Qatar and Bahrain have relatively flexible job mobility, and other countries allow transfers subject to conditions.
+Often, yes. Moving is easiest in Qatar and Bahrain. Elsewhere you may have to finish a set period, give notice or meet other conditions first, so read the rules before you resign.
 
 ### Can I bring my family?
 
@@ -241,7 +241,7 @@ In most GCC countries, if your salary and other conditions meet the requirements
 
 ### Do I need to speak Arabic?
 
-Most private sector jobs use English, but Arabic is an advantage for customer-facing roles and required for some positions.
+Usually not. English is the working language in most private companies. Arabic helps if you deal with customers, and a few jobs ask for it, which the advert will say.
 
 ### How old do I need to be to work in the Gulf?
 
@@ -277,7 +277,7 @@ Report it to the labour authority in your country of work. Wage protection syste
 
 ### Can I get a driving licence in the Gulf?
 
-Yes. Some nationalities can convert their home licence, while others must take lessons and a test. Requirements vary by country.
+Yes, once you are a resident. Depending on which country issued your present licence, you either exchange it or join a driving school and pass the local test.
 
 ### Is it safe for women to work in the Gulf?
 

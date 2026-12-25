@@ -4,12 +4,12 @@ keyword: employer recruitment frequently asked questions gcc
 title: Employer Recruitment FAQs GCC | Staffing Agency Questions
 description: Employer recruitment FAQs for the GCC: what to ask a staffing agency, how long recruitment takes, costs, permits, nationalisation and guarantees.
 h1: Employer FAQs
-updated: 2026-12-19
+updated: 2026-12-26
 ---
 
 ## Answers to the questions employers ask most
 
-> **Quick answer:** Employers hiring in the GCC most often ask how long recruitment takes (from a few weeks for candidates already in the country to four to twelve weeks from overseas), what it costs (a fee per hire for permanent recruitment or a rate per worker for manpower), how nationalisation rules affect hiring, who handles work permits, and what happens if a hire leaves early (replacement terms agreed in writing). This page answers these and many other employer recruitment questions, organised by topic.
+> **Quick answer:** Employers hiring in the GCC most often ask how long recruitment takes (a few weeks for a local candidate, four to twelve weeks for one abroad), what it costs (a fee per hire for permanent recruitment or a rate per worker for manpower), how nationalisation rules affect hiring, who handles work permits, and what happens if a hire leaves early (replacement terms agreed in writing). This page answers these and many other employer recruitment questions, organised by topic.
 
 Hiring in the Gulf raises practical questions about process, cost, compliance and guarantees. We have gathered the questions employers ask us most often and answered them plainly. If your question is not here, [contact us](/contact) or [request staff](/employers/request-staff) and a recruiter will help.
 
@@ -19,7 +19,7 @@ Before you appoint any agency, ask these questions:
 
 | Question to ask | Why it matters |
 |---|---|
-| Are you licensed in the country where I am hiring? | Recruitment and manpower supply must be carried out by licensed entities |
+| Are you licensed in the country where I am hiring? | Only licensed firms may recruit or supply workers |
 | What experience do you have in my sector and roles? | Sector knowledge improves screening and speed |
 | How do you screen candidates? | Determines quality of hire |
 | How do you recruit nationals? | Essential for nationalisation targets |
@@ -33,7 +33,7 @@ Before you appoint any agency, ask these questions:
 
 ### How long does each stage take?
 
-Sourcing and screening for a typical role takes one to three weeks. Interviews and selection depend on the employer's availability and can take a few days to two weeks. Offer negotiation usually takes a few days. Permits, licensing and travel take from one week for candidates already in the country to two months or more for overseas candidates in licensed professions.
+Sourcing and screening for a typical role takes one to three weeks. Interviews and selection depend on the employer's availability and can take a few days to two weeks. Offer negotiation usually takes a few days. The permit stage varies most: about a week for a simple local transfer, two months or more for a nurse or engineer coming from abroad.
 
 ### Why do some hires take longer than others?
 
@@ -73,13 +73,13 @@ Yes. Framework agreements set fees and terms for repeated hiring across roles or
 
 ### When is the fee payable?
 
-Permanent recruitment fees are usually invoiced when the candidate joins. Retained searches are paid in stages. Manpower and temporary staffing are invoiced monthly or by timesheet.
+For a permanent hire, expect the invoice around the joining date. A retained leadership search is split into stage payments that start at the beginning. For supplied workers, you pay each month, based on the headcount or signed timesheets.
 
 ## Compliance and permits
 
-### Who applies for the work permit?
+### Which authority issues the work permit, and who files it?
 
-The sponsoring employer applies through the relevant authority, such as MOHRE in the UAE, Qiwa in Saudi Arabia, the Ministry of Labour in Qatar and Oman, PAM in Kuwait or LMRA in Bahrain. We support with documents and coordination.
+Whoever sponsors the worker files the request. UAE mainland companies deal with MOHRE and Saudi companies use Qiwa. Kuwait has PAM, Bahrain has the LMRA, and both Qatar and Oman have a Ministry of Labour. We prepare the candidate's papers and follow progress with your PRO.
 
 ### Do I need a quota or permit allocation to hire expatriates?
 
@@ -87,21 +87,21 @@ In most GCC countries, yes. Permit availability depends on your company's size, 
 
 ### What are wage protection systems?
 
-Every GCC country requires private sector salaries to be paid through banks or approved channels, allowing authorities to monitor timely payment. New hires should be registered from their first month.
+They are government systems that show whether a company paid each worker, how much and when. All six countries have one, so cash in an envelope is not an option: use a bank or another approved channel. Add a new hire to the payroll file in their first month.
 
 ### Can I keep my employees' passports for safekeeping?
 
-No. Employees keep their own passports and identity documents. Retaining them is prohibited or restricted in all GCC countries.
+No, even if you mean well. All GCC countries prohibit or restrict it. Offer a locker with the employee's own key instead.
 
 ### What rules apply to outdoor work in summer?
 
-All GCC countries restrict outdoor work during the hottest midday hours in summer. Employers must also manage heat stress with water, shade, rest and adjusted schedules.
+Each country publishes a summer period with a midday stop for work in the open. The dates and hours differ, so check them every year. Outside those hours the risk is still yours to manage: move heavy tasks to early morning, keep cold water and shade close, and add breaks.
 
 ## Candidates and quality
 
 ### How do you assess candidates?
 
-Through structured interviews, skills and trade tests, language assessments, verification of qualifications and licences, and reference checks, matched to the role. See [quality screening](/about/quality-screening).
+Every candidate for a job answers the same core questions, so answers can be compared. We then test what the job needs, such as a trade task, a spoken language or a software exercise, and confirm papers and past employers. Our [screening page](/about/quality-screening) shows each stage.
 
 ### Can I specify nationality or language preferences?
 
@@ -119,7 +119,7 @@ By keeping them informed, moving quickly, presenting accurate information and he
 
 ### How is manpower supply different from recruitment?
 
-With manpower supply, a licensed provider employs the workers, holds their visas, pays their salaries and provides accommodation and transport, while you direct their work on site. You pay a rate per worker. With recruitment, the worker becomes your employee.
+The question to ask is whose name is on the visa. In recruitment it is yours: you gain an employee and all the duties that come with one. In manpower supply it belongs to a licensed provider, which also handles pay, housing and buses. You give the daily instructions and settle one invoice based on headcount or hours.
 
 ### Who is responsible for safety of supplied workers?
 
@@ -131,7 +131,7 @@ Often yes, subject to local rules and the terms of the manpower agreement, which
 
 ### How quickly can manpower be mobilised?
 
-Workers already in the country can often be mobilised within days to a few weeks. Overseas mobilisation usually takes six to twelve weeks.
+If the provider has free workers locally, the first group may reach your site in days and the rest over a few weeks. A crew recruited abroad for your contract needs roughly six to twelve weeks.
 
 ### What happens if a supplied worker is absent?
 
@@ -141,7 +141,7 @@ Agreements usually require the provider to supply a replacement within a set tim
 
 ### Can families use your services?
 
-Yes. We help families recruit domestic workers through the licensed channel in each country and agree replacement terms in writing.
+Yes. Tell us about your home, the duties and the days off you can offer. We then work through whichever domestic worker channel your country has approved, and the replacement terms are part of the paperwork you sign.
 
 ### What does a family need to provide for a domestic worker?
 
@@ -149,7 +149,7 @@ A written contract, a private room, adequate food, rest periods and a weekly day
 
 ### How long does it take to hire a domestic worker?
 
-Workers already in the country can join within days or weeks; overseas recruitment usually takes several weeks, depending on the source country.
+A housemaid or driver who lives nearby and is free to transfer may start within days or a few weeks. One arriving from home needs several weeks, and her or his government's exit procedures affect the date.
 
 ## Working with HireStaff GCC
 
@@ -171,9 +171,9 @@ Speak to your account contact, or use our [feedback and complaints](/about/feedb
 
 ## Frequently asked questions
 
-### How long does recruitment take in the GCC?
+### How many weeks should I allow for a GCC hire?
 
-Candidates already in the country can often start within one to six weeks, depending on notice periods and transfer procedures. Overseas recruitment usually takes four to twelve weeks after an offer, depending on the country, nationality, role and licensing.
+After the offer, allow one to six weeks for someone living in the same country, because they must serve notice and transfer their permit. Allow four to twelve weeks for someone abroad. Licensed jobs sit at the top of that range or beyond it.
 
 ### What should I ask a staffing agency before hiring them?
 
@@ -185,7 +185,7 @@ Recruit candidates already in the country, keep requirements realistic, offer ma
 
 ### How much does recruitment cost?
 
-Permanent recruitment is usually priced as a fee per hire, often based on salary, while manpower supply is priced as a monthly, daily or hourly rate per worker. [Get a staffing quote](/employers/get-a-staffing-quote) for your needs.
+For a direct hire you normally pay once, and the amount is often linked to the salary. For supplied workers you pay by the hour, day or month for as long as they stay. [Get a staffing quote](/employers/get-a-staffing-quote) for your needs.
 
 ### Who pays recruitment fees?
 
@@ -197,7 +197,7 @@ An agreement that if a hire leaves or is released within a set period for agreed
 
 ### Who sponsors the employee's visa?
 
-For permanent hires, the employer is the sponsor. For manpower supply and many contract arrangements, the licensed provider sponsors the worker.
+You do, if the person joins your own payroll. If they come from a manpower or contract staffing provider, the provider normally holds the visa.
 
 ### Do nationalisation rules affect who I can hire?
 
@@ -205,7 +205,7 @@ Yes. Each GCC country has nationalisation targets or restricted occupations. Som
 
 ### Can you recruit nationals for my company?
 
-Yes. We recruit Emirati, Saudi, Qatari, Kuwaiti, Omani and Bahraini candidates.
+Yes, in all six countries. Tell us your current quota position and which jobs you can offer, and we search for citizens with the right skills or the potential to learn them.
 
 ### Do you verify qualifications?
 
@@ -213,11 +213,11 @@ Yes. We verify qualifications, licences, experience and references as part of sc
 
 ### Can you help with salary benchmarking?
 
-Yes. Our [salary guides](/resources/salary-guides) and [salary calculator](/resources/salary-calculator) give indicative ranges, and recruiters advise on competitive packages for each role and city.
+Yes. Start with the ranges in our [pay guides by country](/resources/salary-guides), test a package in the [GCC salary calculator](/resources/salary-calculator), then ask your recruiter what candidates in that city are accepting now.
 
 ### Do you recruit for government contractors?
 
-Yes. We recruit and supply staff for companies delivering outsourced services to government entities, matching contract specifications for qualifications, numbers and nationalisation.
+Yes. Public contracts often fix the headcount, the certificates and the share of nationals. Send us that part of the tender and we build the search around it.
 
 ### Can you recruit for free zone companies?
 
@@ -229,11 +229,11 @@ Yes. We share onboarding checklists, coordinate arrival details with candidates 
 
 ### Can you handle hiring in a country where my company is not yet established?
 
-You need a licensed entity or a licensed provider to sponsor employees. We can explain the options and recruit once the arrangement is in place.
+Not without a legal sponsor there. Until you register your own company, a locally licensed provider may be able to employ the staff. We can talk through the choice and time the search to match.
 
 ### What industries do you recruit for?
 
-Hospitality, restaurants, retail, healthcare, construction, facilities management, oil and gas, technology, logistics and households, among others. See [industries](/industries).
+The range runs from hotels, shops and clinics to building sites, oil and gas plants, warehouses, software firms and private homes. The [full industry list](/industries) has a page for each one.
 
 ### Do you recruit remote or hybrid workers?
 
@@ -245,7 +245,7 @@ Candidate and client data is handled confidentially and used only for recruitmen
 
 ### Can I hire a candidate who currently works for another company in the GCC?
 
-Yes, subject to the country's transfer or mobility rules and the candidate's notice obligations. Rules differ between countries, so check before making an offer.
+Usually, yes. The person must serve the notice in their contract, and the permit has to move to you under that country's transfer rules. Ask about both at the first interview, before you promise a start date.
 
 ### Do you provide temporary staff for Ramadan and other peaks?
 
@@ -253,7 +253,7 @@ Yes. Temporary retail, food and beverage, logistics and event staff can be suppl
 
 ### How do I start working with HireStaff GCC?
 
-Submit a [staff request](/employers/request-staff) or [get a staffing quote](/employers/get-a-staffing-quote), and a recruiter will contact you to discuss your needs and agree terms.
+If you know the roles, send a [staff request](/employers/request-staff). If you need a price for approval first, ask for a [written quote](/employers/get-a-staffing-quote). Either way a recruiter calls to go through the details before any terms are signed.
 
 ### Do you recruit for senior leadership roles?
 

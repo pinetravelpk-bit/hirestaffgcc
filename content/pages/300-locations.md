@@ -86,7 +86,7 @@ While each country has its own rules, some principles apply across the region an
 | Free zones | The UAE has many free zones with their own employment processes; other countries have fewer |
 | Domestic worker systems | Tadbeer centres in the UAE, Musaned in Saudi Arabia, tripartite contracts in Bahrain, licensed offices elsewhere |
 | Social insurance | Covers nationals in all countries; coverage for expatriates varies |
-| Personal income tax | None on employment income currently, though Oman has announced plans for high earners |
+| Personal income tax | None on employment income today; Oman starts a 5% tax on high earners in January 2028 |
 
 ## Services available in every location
 

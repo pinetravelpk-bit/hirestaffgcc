@@ -4,12 +4,12 @@ keyword: staffing agency muscat
 title: Staffing Agency Muscat | Recruitment & Manpower in Oman
 description: Staffing agency in Muscat for corporate recruitment, manpower supply and domestic staff. Hire staff in Muscat under Oman's labour law and Omanisation rules.
 h1: Staffing Agency in Muscat
-updated: 2026-12-19
+updated: 2026-12-26
 ---
 
 ## Recruitment in Oman's capital
 
-> **Quick answer:** A staffing agency in Muscat connects Muscat employers with Omani and expatriate talent, provides workforce teams and helps households hire domestic staff. Hiring in Muscat follows Oman's labour law issued in 2023, the Ministry of Labour's work permit and Omanisation rules (including occupations restricted to Omanis), residence procedures through the Royal Oman Police, the Wage Protection System and the Social Protection Fund. HireStaff GCC provides recruitment, staffing solutions and manpower supply throughout the Muscat governorate.
+> **Quick answer:** Banks in Ruwi, hotels in Qurum, factories in Rusayl and families in Seeb all use a staffing agency in Muscat, but for different people. Office and shop jobs are often reserved for Omanis, so local recruitment comes first. Where an expatriate is allowed, you need a Ministry of Labour permit, a Royal Oman Police residence card and a contract under the 2023 law. HireStaff GCC works across the governorate.
 
 Muscat stretches along the coast between the Hajar mountains and the Gulf of Oman, a city of low-rise white buildings, historic forts, modern business districts and beaches. As the capital, it is home to government ministries, the central bank, the headquarters of Oman's banks, telecoms operators, energy companies and major family groups, and most of the country's embassies and international organisations. Muscat's economy combines government services, finance, trade, tourism, education, healthcare, logistics and real estate, and the city is the base for many companies operating across the sultanate.
 
@@ -27,7 +27,7 @@ HireStaff GCC supports employers and families across Muscat, including Ruwi, Qur
 
 **Retail.** Malls, hypermarkets and supermarkets recruit store teams, with many retail roles restricted to Omanis. See [retail and supermarkets](/industries/retail-supermarkets).
 
-**Healthcare.** Ministry of Health hospitals and private hospitals and clinics recruit nurses, physicians and allied health professionals. See [hospitals](/industries/hospitals).
+**Healthcare.** Oman's largest referral hospitals are in the capital, and private clinics are spread through Al Khuwair, Al Ghubrah and Seeb. Specialist doctors and experienced nurses are the hardest posts to fill. See [hospitals](/industries/hospitals).
 
 **Education.** Universities, colleges and private schools recruit academics, teachers and administrators.
 
@@ -41,36 +41,36 @@ HireStaff GCC supports employers and families across Muscat, including Ruwi, Qur
 
 ### Corporate recruitment in Muscat
 
-We recruit professionals and managers for banks, energy companies, family groups, consultancies, healthcare and education providers, including Omani nationals. Senior appointments are handled through [executive search](/services/corporate-recruitment/executive-search). See [permanent recruitment](/services/corporate-recruitment/permanent-recruitment).
+We recruit professionals and managers for banks, energy companies, family groups, consultancies, healthcare and education providers, including Omani nationals. For board and head office leaders, we run a discreet [executive search](/services/corporate-recruitment/executive-search). See [permanent recruitment](/services/corporate-recruitment/permanent-recruitment).
 
 ### Manpower supply in Muscat
 
-Manpower supply provides technicians, tradespeople, cleaners and helpers through licensed providers for construction, facilities management and outsourced services, in occupations open to expatriates. See [outsourced manpower](/services/manpower-contract-staffing/outsourced-manpower).
+Building sites in Bausher, office towers and ministry service contracts need hands-on crews. Licensed suppliers employ the electricians, AC technicians, cleaners and labourers, and we check that each trade is one an expatriate may do. See [outsourced manpower](/services/manpower-contract-staffing/outsourced-manpower).
 
 ### Contract and temporary staffing in Muscat
 
-[Contract staffing](/services/manpower-contract-staffing/contract-staffing) supports projects and specialist assignments, while [temporary staffing](/services/manpower-contract-staffing/temporary-staffing) covers events, exhibitions and seasonal peaks.
+[Contract staffing](/services/manpower-contract-staffing/contract-staffing) is useful when a head office needs an engineer or IT specialist for a fixed term. Use [temporary staffing](/services/manpower-contract-staffing/temporary-staffing) for conference weeks and the winter visitor months.
 
 ### Domestic staff in Muscat
 
-Families recruit domestic workers through licensed recruitment offices or direct sponsorship, under Oman's regulations for domestic workers, which cover contracts, rest, leave and wages. See [housemaids](/services/domestic-household-staffing/housemaids), [personal drivers](/services/domestic-household-staffing/personal-drivers) and [nannies](/services/domestic-household-staffing/nannies).
+Muscat homes tend to be villas spread over a wide area, so a driver is often as important as a housemaid. You can sponsor a worker yourself or go to a licensed office. Oman's household staff rules on contract, rest, holiday and pay apply either way. See [housemaids](/services/domestic-household-staffing/housemaids), [personal drivers](/services/domestic-household-staffing/personal-drivers) and [nannies](/services/domestic-household-staffing/nannies).
 
 ## Omanisation: the defining feature of hiring in Oman
 
-Oman has some of the strongest workforce nationalisation policies in the GCC. The Ministry of Labour maintains a list of occupations restricted to Omani nationals, covering many roles in administration, human resources, customer service, sales, retail, driving and other fields, and the list has expanded over recent years. For other occupations, companies must meet Omanisation percentages set by sector. Work permits for expatriates are issued only for occupations open to expatriates and within the company's entitlement. Employers that build strong Omani teams, invest in training and offer clear career progression meet requirements and gain access to a motivated local talent pool. We recruit Omani candidates for every level, alongside expatriate specialists where permitted.
+Oman has some of the strongest workforce nationalisation policies in the GCC. Muscat feels this more than anywhere, because so many of its jobs are in offices, shops and call centres. A good part of that work, from HR and administration to sales, customer service and driving, appears on the Ministry of Labour's reserved list, which has been getting longer. Jobs outside the list are still subject to a percentage of Omani staff, fixed sector by sector. An expatriate permit is possible only if the title is open and your company has room in its allowance. Employers that build strong Omani teams, invest in training and offer clear career progression meet requirements and gain access to a motivated local talent pool. We recruit Omani candidates for every level, alongside expatriate specialists where permitted.
 
 ## How to find a staffing agency in Muscat
 
-1. **Licensing:** confirm the agency is licensed by the Ministry of Labour for recruitment or manpower services.
+1. **Licensing:** look at the Ministry of Labour licence itself, including the activity printed on it and the expiry date.
 2. **Omanisation expertise:** ask how the agency recruits Omani talent and checks which occupations are open to expatriates.
 3. **Sector experience:** check for relevant experience.
 4. **Screening:** understand interviews, tests, references and verification.
-5. **Ethical recruitment:** confirm no worker-paid fees and no passport retention.
+5. **Ethical recruitment:** the employer pays for the search, and staff hold their own travel documents.
 6. **Written terms:** agree fees, timelines and replacements.
 
 ## Employment rules for Muscat employers
 
-Oman's labour law issued by Royal Decree in 2023 modernised the employment framework, covering contracts, probation, working hours, weekly rest, annual leave, sick leave, maternity and paternity leave, flexible and part-time work, end-of-service benefits and dispute resolution. Salaries are paid through the Wage Protection System. The Social Protection Law brought social insurance under the Social Protection Fund, covering Omani employees and extending certain protections to expatriate workers. Employers must comply with Omanisation requirements, occupational safety rules, and the summer midday outdoor work ban.
+For most Muscat companies the rules come down to four regular tasks. First, keep every contract in line with the 2023 labour law, which arrived by Royal Decree and touches trial periods, hours, rest, all kinds of leave including paternity leave, part-time arrangements and leaving pay. Second, run salaries through WPS each month. Third, register staff correctly with the Social Protection Fund, which insures Omanis in full and gives expatriates some protections. Fourth, watch your share of Omani staff before each new permit request. Sites and factories must also follow safety rules and stop open-air work at midday in summer.
 
 ## Hiring timelines in Muscat
 
@@ -84,7 +84,7 @@ Oman's labour law issued by Royal Decree in 2023 modernised the employment frame
 
 ## Salaries and packages in Muscat
 
-Oman does not currently levy personal income tax on employment income, although the government has said it intends to bring in a personal income tax on the highest earners in future. Expatriate offers in Muscat normally combine a basic wage with housing and travel support, either in cash or provided directly, plus medical cover, a home flight with annual leave and an end-of-service payment. Omani nationals' packages reflect market rates and minimum wage requirements for Omanis in the private sector. See our [salary guides](/resources/salary-guides).
+Oman does not currently levy personal income tax on employment income, but Royal Decree 56/2025 brings in a 5% rate for the highest earners from January 2028. An expatriate joining a Muscat office usually expects rent money, a car or fuel allowance, medical insurance, tickets home for the yearly break and a lump sum on leaving. Site and hotel staff are more often housed and driven to work. Omani nationals' packages reflect market rates and minimum wage requirements for Omanis in the private sector. See our [salary guides](/resources/salary-guides).
 
 ## Tourism growth and hospitality careers for Omanis
 
@@ -96,7 +96,7 @@ Rusayl Industrial Estate and nearby areas host factories producing food, plastic
 
 ## Healthcare recruitment in Muscat
 
-The Ministry of Health operates Oman's main hospitals in Muscat, and private hospitals and clinics have grown steadily. Healthcare professionals require licensing by the Ministry of Health, including verification of qualifications and experience and, for many professions, an examination. Omanisation in healthcare is advancing, especially in nursing, and Omani graduates increasingly fill clinical roles, while international recruitment continues for specialist and experienced professionals. See [registered nurses](/services/healthcare-care-staffing/registered-nurses).
+The Ministry of Health operates Oman's main hospitals in Muscat, and private hospitals and clinics have grown steadily. A Ministry of Health licence comes before the first shift. Expect a check of certificates and past jobs, and an exam in many professions. Omanisation in healthcare is advancing, especially in nursing, and Omani graduates increasingly fill clinical roles, while international recruitment continues for specialist and experienced professionals. See [registered nurses](/services/healthcare-care-staffing/registered-nurses).
 
 ## Retaining staff in Muscat
 
@@ -114,14 +114,14 @@ Many of Oman's oil and gas operators, LNG companies and energy service firms hav
 
 - Omanisation expertise alongside expatriate recruitment.
 - Experience with banking, energy, tourism, healthcare, construction and household recruitment.
-- Compliance with Oman's 2023 labour law, WPS and social protection rules.
+- Contracts, payroll and insurance steps checked against current Omani rules.
 - Coverage across [Oman](/locations/oman), including [Sohar](/locations/oman/sohar) and [Salalah](/locations/oman/salalah).
 
 ## Frequently asked questions
 
 ### What does a recruitment agency in Muscat do?
 
-It recruits Omani and expatriate staff, supplies manpower through licensed arrangements and helps families recruit domestic workers.
+It checks whether your vacancy is reserved for Omanis, then finds suitable people for it. Agencies here also arrange crews from licensed suppliers and household staff for families.
 
 ### Which jobs are restricted to Omanis?
 
@@ -129,19 +129,19 @@ The Ministry of Labour publishes a list of occupations restricted to Omani natio
 
 ### How do I find a staffing agency in Muscat?
 
-Check Ministry of Labour licensing, Omanisation expertise, sector experience, screening, ethical practices and written terms.
+Ask other firms in your business district who they use, then see the licence. Test the agency with a reserved job title: it should tell you at once that only an Omani can be hired.
 
 ### Can I hire domestic staff in Muscat?
 
-Yes, through licensed recruitment offices or direct sponsorship under Oman's domestic worker regulations.
+Yes. A licensed office can handle the search, the visa and the contract, or you can sponsor a worker you have already found.
 
 ### Is there a new labour law in Oman?
 
-Yes. Oman issued a new labour law in 2023, which updated rules on contracts, leave, working hours, flexible work and dispute resolution.
+Yes, in force since 2023. HR teams in Muscat should have rewritten their handbooks by now, above all the parts on leave, hours, flexible jobs and complaints.
 
 ### What staffing solutions are available in Muscat?
 
-Permanent recruitment, executive search, contract and temporary staffing, manpower supply and domestic worker recruitment.
+Head offices use permanent recruitment and senior search. Projects take fixed-term specialists, hotels and event organisers take short-term staff, and contractors take supplied crews. Homes can hire domestic staff.
 
 ### Do you recruit Omani graduates?
 
@@ -149,7 +149,7 @@ Yes. We recruit Omani graduates and experienced professionals for private sector
 
 ### How long does overseas recruitment to Muscat take?
 
-Usually six to ten weeks after an offer, depending on permits, attestation, medicals and travel.
+Plan for six to ten weeks. The permit and the attested degree or trade certificate take most of it, and the flight is the easy part.
 
 ### Do you recruit hotel staff in Muscat?
 
@@ -157,7 +157,7 @@ Yes. We recruit Omani and expatriate hospitality staff for hotels, resorts and r
 
 ### Do healthcare professionals need a licence in Oman?
 
-Yes. They must be licensed by the Ministry of Health before practising.
+Yes, in public and private facilities alike. The Ministry of Health issues it, and nobody should see patients until it arrives.
 
 ### Can you supply factory workers in Rusayl?
 
@@ -165,11 +165,11 @@ Yes, for occupations open to expatriates, through licensed arrangements, and we 
 
 ### Do expatriate employees in Oman get social insurance?
 
-Oman's Social Protection Law extends certain protections, such as occupational injury and disease coverage, to expatriate employees, while Omani employees receive full social insurance. Employers should check current contribution rules with the Social Protection Fund.
+They get some of it. Work accidents and work-related illness are examples of what is covered, while the pension branch is designed for Omanis and other benefits for expatriates are being introduced in stages. Your payroll team can confirm current contributions with the Social Protection Fund.
 
 ### Can I transfer an expatriate employee from another company in Oman?
 
-Transfers are possible under the Ministry of Labour's rules, subject to conditions and the occupation being open to expatriates. Check eligibility before making an offer.
+It can be done when the job title is open to non-Omanis and the ministry's conditions for a move are satisfied. Ask for the candidate's current permit details at interview, so you know before you offer.
 
 ### Do you recruit for banks in Muscat?
 
@@ -177,7 +177,7 @@ Yes. Banking roles are heavily Omanised, and we recruit Omani professionals for 
 
 ### How much does a staffing agency in Muscat charge?
 
-Pricing varies with the service and the positions involved; ask for an itemised [staffing quote](/employers/get-a-staffing-quote) with your requirements.
+It depends on what you need: one Omani accountant, a hotel opening team and a cleaning crew are charged in separate ways. Describe the job and district, and we will reply with a [staffing quote](/employers/get-a-staffing-quote).
 
 ### Do domestic workers in Oman get rest days?
 
@@ -185,11 +185,11 @@ Yes. Ministerial Decision No. 574/2025 gives domestic workers a weekly rest day 
 
 ### Can you supply temporary staff for events in Muscat?
 
-Yes. Temporary hospitality and event support staff can be supplied through licensed arrangements, with Omani candidates prioritised for restricted roles.
+Yes. We arrange waiters, hosts, registration teams and set-up crews for conferences, weddings and festivals. Reception and other reserved tasks go to Omani staff.
 
 ### Do you recruit teachers in Muscat?
 
-Yes. Teachers and school leaders are recruited for private and international schools, with qualification verification and safeguarding checks.
+Yes, from early years to heads of school. Degrees are verified, child protection checks are done, and most searches start months before the August or September return.
 
 ### Do you recruit engineers in Muscat?
 

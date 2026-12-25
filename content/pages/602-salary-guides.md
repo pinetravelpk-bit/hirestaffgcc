@@ -107,7 +107,7 @@ When you evaluate a Gulf salary, ask what is included in kind, such as accommoda
 
 ### Are salaries in the Gulf tax-free?
 
-Most GCC countries do not tax employment income. Oman has announced plans for personal income tax on high earners in future.
+Most GCC countries do not tax employment income. From January 2028 Oman will charge 5% on the part of annual income above OMR 42,000.
 
 ### What is the minimum wage in Qatar?
 

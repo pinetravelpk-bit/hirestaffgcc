@@ -143,7 +143,7 @@ Saudi Arabia and the UAE have the largest job markets, but every GCC country has
 
 ### Are salaries in the Gulf tax-free?
 
-Most GCC countries do not tax employment income. Oman has announced plans to introduce personal income tax for high earners in the future.
+Most GCC countries do not tax employment income. The exception on the horizon is Oman, where a 5% tax on yearly income above OMR 42,000 begins in January 2028.
 
 ### Can I bring my family to the Gulf?
 

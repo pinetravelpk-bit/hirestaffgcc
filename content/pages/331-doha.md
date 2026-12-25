@@ -4,12 +4,12 @@ keyword: staffing agency doha
 title: Staffing Agency Doha | Recruitment & Manpower Supply Qatar
 description: Staffing agency in Doha for corporate recruitment, manpower supply and domestic staff. Hire staff in Doha with Qatar labour law, WPS and QVC processes.
 h1: Staffing Agency in Doha
-updated: 2026-12-19
+updated: 2026-12-26
 ---
 
 ## Recruitment in Qatar's capital and commercial centre
 
-> **Quick answer:** A staffing agency in Doha finds professionals for Doha businesses, provides workforce teams and helps households hire domestic staff across Qatar's capital. Hiring in Doha follows Qatar's labour law and the Ministry of Labour's processes, including work permits, the Wage Protection System, the national minimum wage, freedom for workers to change jobs under defined conditions, and Qatar Visa Centres in several source countries that complete biometrics, medicals and contract signing before travel. HireStaff GCC provides recruitment, staffing solutions and manpower supply throughout Doha.
+> **Quick answer:** Working with a staffing agency in Doha gives you one route to West Bay office hires, hotel and event teams, Industrial Area crews and household staff. The rules are national: Ministry of Labour work permits, pay through the Wage Protection System at or above the minimum wage, and workers who may change jobs under set conditions. Many overseas recruits pass through a Qatar Visa Centre before they travel. HireStaff GCC covers the whole city.
 
 Doha is home to the large majority of Qatar's population and almost all of its business activity. The city has transformed over two decades, with the towers of West Bay, the regenerated Msheireb district, the artificial island of The Pearl, Education City's university campuses, a modern metro, world-class museums and the venues built for major international sporting events. Qatar's wealth from natural gas funds a high-income economy with ambitious plans for diversification under Qatar National Vision 2030.
 
@@ -17,7 +17,7 @@ HireStaff GCC supports employers and families across Doha, from the business dis
 
 ## Doha's key hiring sectors
 
-**Energy and industry.** Qatar is one of the world's largest LNG exporters, with expansion projects increasing capacity. Energy companies, contractors and service firms headquartered in Doha recruit engineers, operators, technicians and HSE professionals for operations and projects at Ras Laffan and Mesaieed. See [oil and gas](/industries/oil-gas).
+**Energy and industry.** Qatar is one of the world's largest LNG exporters, with expansion projects increasing capacity. The head offices sit in Doha, but most of the engineers, plant operators and safety staff they hire will work at Ras Laffan or Mesaieed. See [oil and gas](/industries/oil-gas).
 
 **Aviation and logistics.** Hamad International Airport, the national airline, Hamad Port and logistics parks employ large aviation, cargo and logistics workforces. See [logistics and warehousing](/industries/logistics-warehousing).
 
@@ -27,11 +27,11 @@ HireStaff GCC supports employers and families across Doha, from the business dis
 
 **Financial services.** Banks, insurers and firms in the Qatar Financial Centre recruit finance, risk, compliance and technology professionals.
 
-**Healthcare.** Public and private hospitals and clinics recruit nurses, physicians and allied health professionals licensed by the Ministry of Public Health. See [hospitals](/industries/hospitals).
+**Healthcare.** The capital holds Qatar's main public hospitals and most of its private clinics. They need doctors, nurses, therapists and lab staff, all with a Ministry of Public Health licence. See [hospitals](/industries/hospitals).
 
 **Education.** Universities, research institutes and international schools recruit academics, teachers, researchers and support staff.
 
-**Construction and facilities management.** Infrastructure, real estate and the maintenance of extensive public facilities need construction professionals, trades and FM teams. See [construction](/industries/construction) and [facilities management](/industries/facilities-management).
+**Construction and facilities management.** Towers, metro stations, museums and stadiums have to be kept running, and new districts are still going up. That means steady work for MEP technicians, cleaners, site engineers and skilled trades. See [construction](/industries/construction) and [facilities management](/industries/facilities-management).
 
 **Retail.** Malls, hypermarkets and restaurants recruit store and service teams. See [retail and supermarkets](/industries/retail-supermarkets).
 
@@ -49,24 +49,24 @@ Manpower supply provides technicians, tradespeople, helpers, drivers, cleaners a
 
 ### Contract and temporary staffing in Doha
 
-[Contract staffing](/services/manpower-contract-staffing/contract-staffing) supports projects and headcount-controlled entities, while [temporary staffing](/services/manpower-contract-staffing/temporary-staffing) covers events, exhibitions and seasonal peaks.
+[Contract staffing](/services/manpower-contract-staffing/contract-staffing) suits authorities and project offices that cannot add permanent headcount. For a tournament week, a trade show or a busy winter in the hotels, use [temporary staffing](/services/manpower-contract-staffing/temporary-staffing).
 
 ### Domestic staff in Doha
 
-Families recruit domestic workers through licensed recruitment offices or direct sponsorship, under Qatar's domestic workers law, which sets out working hours, rest, leave and end-of-service benefits. See [housemaids](/services/domestic-household-staffing/housemaids), [nannies](/services/domestic-household-staffing/nannies) and [personal drivers](/services/domestic-household-staffing/personal-drivers).
+Whether you live in a compound in Al Waab or an apartment at The Pearl, you can use a licensed office or sponsor the worker yourself. Qatar has a separate law for household staff, so fix hours, days off and holiday in the contract before anyone travels. See [housemaids](/services/domestic-household-staffing/housemaids), [nannies](/services/domestic-household-staffing/nannies) and [personal drivers](/services/domestic-household-staffing/personal-drivers).
 
 ## How to find a staffing agency in Doha
 
-1. **Licensing:** confirm the agency is licensed by the Ministry of Labour for recruitment or manpower services.
+1. **Licensing:** ask which Ministry of Labour licence it works under, since placing staff and supplying labour are different activities.
 2. **Sector fit:** ask about experience in your industry and with your role types.
 3. **Screening:** understand how candidates are interviewed, tested and referenced.
-4. **Ethical recruitment:** confirm workers pay no recruitment fees, keep their passports and sign contracts that match their job offers.
+4. **Ethical recruitment:** nobody should pay to get the job or hand over a passport, and the contract signed abroad must be the one honoured in Doha.
 5. **Process knowledge:** a good agency understands work permits, Qatar Visa Centres, medicals, residence permits and WPS.
 6. **Written terms:** agree fees, timelines and replacement guarantees.
 
 ## Qatar's labour reforms: what employers need to know
 
-Qatar has introduced significant labour reforms in recent years. A **non-discriminatory minimum wage** applies to all workers, including domestic workers, with a minimum basic wage plus minimum allowances for food and housing when these are not provided by the employer. **Job mobility** allows workers to change employers after giving notice, without needing a no-objection certificate, under the conditions set by law. **Exit permits** have been removed for most workers. The **Wage Protection System** monitors salary payments electronically. **Heat stress rules** prohibit outdoor work during the hottest midday hours in summer and require additional protections. Employers must provide health insurance, decent accommodation and contracts that match job offers. Qatar Visa Centres in several source countries complete biometrics, medical tests and contract signing in the worker's language before travel, helping to prevent contract substitution.
+If you last hired in Doha some years ago, much has changed. The **minimum wage** is now the same for every nationality and covers housekeepers as well as office cleaners. If you do not provide meals and a bed, set allowances for both are added to basic pay. **Job mobility** means a good waiter or technician can serve notice and join a competitor, with no letter of consent from you, provided the legal conditions are met. Most staff can also leave the country without an **exit permit**. Pay runs are visible to the ministry through the **Wage Protection System**, so a late month is noticed. In summer, **heat stress rules** stop outdoor tasks around midday and ask for further protection at other times. Health cover and proper housing are your responsibility. Where a source country has a Qatar Visa Centre, the worker gives fingerprints, takes the medical and signs a contract in a language they read before leaving home. This makes it hard for anyone to swap the terms later.
 
 ## Hiring timelines in Doha
 
@@ -80,7 +80,7 @@ Qatar has introduced significant labour reforms in recent years. A **non-discrim
 
 ## Salaries and packages in Doha
 
-Employment income in Doha is not taxed. A typical Doha offer combines a basic wage with housing and commuting support, paid as cash or provided directly, plus medical insurance, a yearly flight home and an end-of-service gratuity. Senior expatriates often receive education allowances. Doha's housing costs are relatively high, so housing allowances matter to candidates. See our [salary guides](/resources/salary-guides).
+Employment income in Doha is not taxed. Offers are built on basic pay, then rent and travel money or a company room and bus, health insurance, one flight home a year and a gratuity on leaving. Senior expatriates often receive education allowances. Doha's housing costs are relatively high, so housing allowances matter to candidates. See our [salary guides](/resources/salary-guides).
 
 ## Qatarization and national talent
 
@@ -96,7 +96,7 @@ Since hosting major international tournaments, Qatar has continued to build its 
 
 ## Healthcare licensing in Qatar
 
-Healthcare professionals in Qatar must be licensed by the Ministry of Public Health's Department of Healthcare Professions before practising. The process typically includes evaluation of qualifications and experience, primary source verification and, for many professions, a qualifying examination. Hospitals and clinics should start licensing immediately after conditional offers and keep candidates engaged during the process. Public healthcare employers and private hospitals in Doha recruit nurses, physicians, pharmacists, radiographers, laboratory scientists, physiotherapists and other allied health professionals.
+No clinician may treat patients in Doha without approval from the Department of Healthcare Professions at the Ministry of Public Health. The department looks at training and work history, has the certificates confirmed at source and sets an exam for many roles. A clinic that waits for the signed contract before starting the file loses weeks. Begin once a conditional offer is accepted, and call the candidate regularly so they do not drift to another employer. Public healthcare employers and private hospitals in Doha recruit nurses, physicians, pharmacists, radiographers, laboratory scientists, physiotherapists and other allied health professionals.
 
 ## Workforce accommodation and transport in Doha
 
@@ -113,7 +113,7 @@ With job mobility now part of Qatar's labour system, retention depends on employ
 ## Why employers in Doha choose HireStaff GCC
 
 - Experience across energy, aviation, hospitality, healthcare, construction, FM and households.
-- Knowledge of Qatar's labour reforms, minimum wage, WPS and visa processes.
+- Practical advice on notice periods, wage floors and visa centre steps for each hire.
 - Ethical recruitment and transparent terms.
 - Coverage across [Qatar](/locations/qatar), including [Lusail](/locations/qatar/lusail), and the wider GCC.
 
@@ -121,15 +121,15 @@ With job mobility now part of Qatar's labour system, retention depends on employ
 
 ### What does a recruitment agency in Doha do?
 
-It recruits permanent and contract staff, supplies manpower through licensed arrangements and helps families recruit domestic workers.
+It fills office, hotel, clinic and site jobs across the city, on a permanent or contract basis. It also arranges labour crews through licensed companies and introduces household staff to Doha families.
 
 ### Is there a minimum wage in Qatar?
 
-Yes. Qatar has a non-discriminatory minimum wage covering all workers, including domestic workers, with minimum allowances for food and housing when not provided.
+Yes, and it applies in Doha as it does everywhere else in the country. No nationality or job is excluded, and a nanny is covered like a labourer. Staff who are not fed and housed by you are owed fixed allowances on top.
 
 ### Can workers in Qatar change jobs?
 
-Yes. Workers can change employers after giving the required notice, without a no-objection certificate, under the conditions set by law.
+Yes. Once notice has been served, a Doha employee may join a new company and the old one cannot block the move by refusing a letter. Legal conditions still apply, so check them for each case.
 
 ### What is a Qatar Visa Centre?
 
@@ -137,23 +137,23 @@ Qatar Visa Centres operate in several source countries to complete biometrics, m
 
 ### How do I find a staffing agency in Doha?
 
-Check Ministry of Labour licensing, sector experience, screening, ethical practices and written terms.
+Shortlist two or three and give each the same real vacancy. Compare the licence, the questions they ask about site or shift, how candidates were tested, and how clear the fee letter is.
 
 ### What staffing solutions are available in Doha?
 
-Permanent recruitment, executive search, contract and temporary staffing, manpower supply and domestic worker recruitment.
+Doha employers can ask for a permanent hire, a confidential senior search, contractors for a project, short-term event teams or a supplied crew. Families can ask for a housemaid, nanny, cook or driver.
 
 ### Do you recruit Qatari nationals?
 
-Yes. We recruit Qatari candidates for suitable roles and help employers plan Qatarization alongside expatriate hiring.
+Yes, mainly for banks, energy head offices and semi-government bodies. We also help you decide which posts are a good fit for a Qatari graduate or manager.
 
 ### Can you supply staff for events in Doha?
 
-Yes. Temporary hospitality, guest services and event support staff can be supplied through licensed arrangements, with security provided by licensed companies.
+Yes. Hosts, ushers, registration desks, waiters and set-up crews can be booked for match days, exhibitions and festivals. Guards are a separate matter and must come from a licensed security firm.
 
 ### Do healthcare professionals need a Qatar licence?
 
-Yes. Healthcare professionals must be licensed by the Ministry of Public Health's Department of Healthcare Professions before practising in Qatar.
+Yes. A licence from another country, even a Gulf neighbour, is not enough to start work. The Department of Healthcare Professions has to approve the person first.
 
 ### Do you recruit for Ras Laffan and Mesaieed?
 
@@ -161,11 +161,11 @@ Yes. We recruit operators, technicians, engineers and HSE professionals for ener
 
 ### How much does a staffing company in Doha charge?
 
-It depends on the service: permanent recruitment fees, monthly rates for contract staff, or manpower rates covering salary, accommodation, transport and the provider's margin. Request a written [staffing quote](/employers/get-a-staffing-quote) for your roles.
+A permanent hire carries a one-off fee. Contractors are billed monthly, and a supplied crew is priced at a rate that already includes wages, beds, buses and the supplier's margin. Send the job titles and dates to get a [staffing quote](/employers/get-a-staffing-quote).
 
 ### Do domestic workers in Qatar get a weekly day off?
 
-Yes. Qatar's domestic workers law provides for a weekly rest day, daily rest, paid annual leave and end-of-service benefits, along with the minimum wage.
+Yes, one day in every week. The same law gives them time to rest each day, a paid holiday every year and a payment when the job ends. Agree which day is free before work starts.
 
 ### Can I hire part-time domestic help in Doha?
 

@@ -4,12 +4,12 @@ keyword: how does staffing agency hiring work gcc
 title: How Staffing Agency Hiring Works in the GCC | 10 Steps
 description: How does staffing agency hiring work in the GCC? The steps to hire employees in the Gulf, from brief and sourcing to permits, onboarding and replacements.
 h1: How Hiring Works
-updated: 2026-12-19
+updated: 2026-12-26
 ---
 
 ## From your brief to your new employee's first day
 
-> **Quick answer:** Staffing agency hiring in the GCC follows ten steps: (1) brief, (2) advice and terms, (3) sourcing, (4) screening, (5) shortlist, (6) interviews and selection, (7) offer, (8) work permits, licensing and travel, (9) arrival and onboarding, and (10) follow-up and replacements. Candidates already in the country can complete the process in a few weeks, while overseas recruitment usually takes four to twelve weeks depending on the country and role.
+> **Quick answer:** Staffing agency hiring in the GCC follows ten steps: (1) brief, (2) advice and terms, (3) sourcing, (4) screening, (5) shortlist, (6) interviews and selection, (7) offer, (8) work permits, licensing and travel, (9) arrival and onboarding, and (10) follow-up and replacements. A local candidate can pass through all ten in a few weeks. For someone abroad, step 8 is the long one, and the whole process usually needs four to twelve weeks.
 
 Employers who understand the recruitment agency hiring process can plan better, make faster decisions and avoid delays. This page walks through each step, explains who does what, and highlights the points where hires in the Gulf most often slow down. It applies to permanent recruitment, with notes on how contract staffing, manpower supply and household staffing differ.
 
@@ -25,19 +25,19 @@ We confirm the right service, realistic timelines and market salaries, and raise
 
 ### Step 3: Sourcing
 
-Recruiters search our candidate network, advertise where appropriate, approach passive candidates for specialist roles, and work with licensed partners in source countries for international recruitment. National candidates are sourced through universities, national platforms and networks.
+The recruiter first looks at people we already know, then decides whether the job needs an advert. Specialists rarely answer adverts, so we contact them directly while they are still employed. If the search moves abroad, a licensed agency in that country finds and pre-checks the candidates. Citizens are reached another way, mainly through universities and the national job platforms.
 
 ### Step 4: Screening
 
-Candidates are interviewed and assessed against the brief. Depending on the role, screening includes skills or trade tests, language assessments, verification of qualifications and licences, reference checks and, where lawful and relevant, background checks. See [quality screening](/about/quality-screening).
+A recruiter interviews each person with your brief on the desk. The next check fits the job: a welder welds a test piece, a receptionist takes a call in English, a nurse shows a licence we can confirm. We speak to referees, and run a background check when the law allows it and the job calls for it. See [quality screening](/about/quality-screening).
 
 ### Step 5: Shortlist
 
-You receive a shortlist of suitable candidates with profiles, assessment notes, salary expectations and availability.
+We send only the people we would interview ourselves. Each profile comes with our notes, the pay the person expects and the earliest date they can start, so you can compare them on one page.
 
 ### Step 6: Interviews and selection
 
-You interview shortlisted candidates in person or by video and run any further tests. We coordinate schedules, gather feedback and keep candidates informed.
+Now it is your turn to meet them, face to face or on a video call, and to set any extra test you want. We coordinate schedules, gather feedback and keep candidates informed.
 
 ### Step 7: Offer
 
@@ -53,7 +53,7 @@ On arrival, the employee completes medical checks, biometrics and residence form
 
 ### Step 10: Follow-up and replacements
 
-We check in during the first weeks and probation, help resolve issues, and provide replacements under the agreed terms if a hire does not work out.
+The first call to you and to the new employee comes soon after day one, and more follow until probation ends. Small problems, such as a wrong shift or a poor room, are easier to fix early. If the person leaves or is not right for the job, the replacement terms from step 2 apply.
 
 ## Typical timelines by country
 
@@ -83,7 +83,7 @@ For contract staffing and manpower supply, the licensed provider employs the wor
 
 ## How household staffing differs
 
-Families recruit domestic workers through the licensed channel in their country, such as Tadbeer centres in the UAE, Musaned-registered offices in Saudi Arabia, licensed offices in Kuwait, Qatar and Oman, or LMRA-licensed agencies in Bahrain. The steps are similar: describe the role, review candidates, interview, agree the contract and replacement terms, complete visa processing and welcome the worker home.
+For a home, the ten steps shrink to about five: describe the job, meet candidates, sign the contract with its replacement terms, wait for the visa, and settle the worker in. What changes is the route. A family in the UAE goes to a Tadbeer centre, and one in Saudi Arabia uses an office registered on Musaned. Bahrain has agencies licensed by the LMRA, while Kuwait, Qatar and Oman each license their own domestic worker offices.
 
 ## Roles and responsibilities during hiring
 
@@ -130,7 +130,7 @@ Each step has its own timeline, and delays in one affect the rest. We track ever
 
 ## Ethical recruitment at every step
 
-Ethical recruitment is built into how hiring works. Candidates must not pay recruitment fees or related costs at any step. The job and conditions described at sourcing must match the offer and the final contract. Candidates keep their own passports and identity documents. Contracts are explained in a language the candidate understands. Wages are paid through the wage protection system from the first month. We work only with licensed partners in source countries who share these commitments, and we respond promptly to any concern raised by a candidate or worker.
+Each step has its own test of fairness. At sourcing, the candidate pays nothing, not even for a form or a medical booking. At the offer, the job is the same one that was advertised, and the contract that follows says the same thing in words the person can read. On arrival, the passport goes back in their pocket after the residence stamp or card. In the first month, pay reaches their account through the official wage channel. We work only with licensed partners in source countries who share these commitments, and we respond promptly to any concern raised by a candidate or worker.
 
 ## Why employers trust our hiring process
 
@@ -151,7 +151,7 @@ Brief, advice and terms, sourcing, screening, shortlist, interviews, offer, perm
 
 ### How long does recruitment take in the Gulf?
 
-From a few weeks for candidates already in the country to four to twelve weeks for overseas candidates, depending on the country and role.
+Count from the accepted offer. The table above gives one to six weeks for a local hire and three to twelve weeks for a hire from abroad, with the UAE at the shorter end and Saudi Arabia and Kuwait at the longer end.
 
 ### Who applies for the work permit?
 
@@ -167,7 +167,7 @@ Replacement terms agreed in writing apply. We find a replacement within the agre
 
 ### Do candidates need to attest their certificates?
 
-Many roles require attestation of educational certificates for the work permit or professional licensing. Requirements vary by country and role.
+Often, yes, mainly for degree-level jobs and licensed professions. A labourer or cleaner may not need it. We tell the candidate which papers to send for attestation as soon as the job and country are clear.
 
 ### Can the process run faster for urgent roles?
 
