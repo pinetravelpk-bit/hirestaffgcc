@@ -8,6 +8,7 @@ import Busboy from 'busboy';
 import { sniff, MIME } from './fields.mjs';
 import { convertBody } from './markdown.mjs';
 import { JOB_FIELDS, jobExample, checkJob, finishJobs, isOpen } from './job-rules.mjs';
+import { createVersions } from './versions.mjs';
 import { esc, fmtDate, send, sendJson, redirect, readForm } from './ui.mjs';
 
 const COUNTRIES = ['UAE', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Oman', 'Bahrain'];
@@ -30,7 +31,7 @@ const SETTINGS = [
 ];
 const SOCIAL = SETTINGS[1][1].map(x => x[0]);
 const MENU_GROUPS = ['Services', 'Industries', 'Locations', 'Employers', 'Job Seekers', 'HR Resources', 'About', 'Footer'];
-const KINDS = { directory: 'Directory', page: 'Category', service: 'Service', industry: 'Industry', country: 'Country', city: 'City', portal: 'Information', account: 'Account', tool: 'Calculator', policy: 'Policy', 'local-service': 'Service in a city', custom: 'Added by you' };
+const KINDS = { directory: 'Directory', page: 'Category', service: 'Service', industry: 'Industry', country: 'Country', city: 'City', portal: 'Information', account: 'Account', tool: 'Calculator', policy: 'Policy', 'local-service': 'Service in a city', arabic: 'Arabic page', custom: 'Added by you' };
 const IMAGE = /^\/uploads\/[a-z0-9-]+\.(webp|jpg|png)$/;
 const clip = (v, n) => String(v ?? '').replace(/\u0000/g, '').replace(/\r\n?/g, '\n').trim().slice(0, n);
 
@@ -70,10 +71,14 @@ CREATE TABLE IF NOT EXISTS site_media(name TEXT PRIMARY KEY, original TEXT, size
     if (s.pending) return `<div class="pub" role="status"><span>You have saved changes that are not on the website yet.</span>${btn('Publish changes')}</div>`;
     return '';
   }
-  function publish() {
+  function snapshot() {
     const lists = {};
     for (const k of Object.keys(LISTS)) { const v = getVal('list:' + k); if (v) lists[k] = v; }
-    const content = { exportedAt: getVal('_changed', new Date().toISOString()), settings: getVal('settings', {}), texts: getVal('texts', {}), images: getVal('images', {}), menu: getVal('menu', {}), lists, pages: Object.fromEntries(allEdits()) };
+    return { exportedAt: getVal('_changed', new Date().toISOString()), settings: getVal('settings', {}), texts: getVal('texts', {}), images: getVal('images', {}), menu: getVal('menu', {}), lists, pages: Object.fromEntries(allEdits()) };
+  }
+  const versions = createVersions({ db, PUB, MEDIA, snapshot, put, touch });
+  function publish() {
+    const content = snapshot(); versions.keep('publish', content);
     const tmp = path.join(PUB, 'content.tmp'); fs.writeFileSync(tmp, JSON.stringify(content)); fs.renameSync(tmp, path.join(PUB, 'content.json'));
     fs.writeFileSync(path.join(PUB, 'request'), new Date().toISOString());
   }
@@ -235,18 +240,18 @@ CREATE TABLE IF NOT EXISTS site_media(name TEXT PRIMARY KEY, original TEXT, size
     const tests = { written: p => p.body, edited: p => edits.has(p.url), hidden: p => edits.get(p.url)?.hidden, all: () => true };
     rows = rows.filter(q ? p => (p.url + ' ' + p.name + ' ' + p.title).toLowerCase().includes(q) : Object.hasOwn(tests, f) ? tests[f] : p => p.kind === f);
     const total = rows.length; const link = o => '/admin/pages?' + new URLSearchParams({ ...(q ? { q } : { f }), ...o });
-    const kinds = [['written', 'With full content'], ['all', 'All pages'], ['edited', 'Edited'], ['hidden', 'Hidden'], ['policy', 'Policies'], ['service', 'Services'], ['city', 'Cities'], ['industry', 'Industries'], ['local-service', 'Services in cities']];
+    const kinds = [['written', 'With full content'], ['all', 'All pages'], ['edited', 'Edited'], ['hidden', 'Hidden'], ['arabic', 'Arabic'], ['policy', 'Policies'], ['service', 'Services'], ['city', 'Cities'], ['industry', 'Industries'], ['local-service', 'Services in cities']];
     send(res, 200, page('Pages', `<h1 class="t">Pages</h1><p class="lead">Change the Google title, heading, text and picture of any page, or add a new one.</p>${flash(url)}<form class="search"><input type="search" name="q" value="${esc(q)}" placeholder="Search page name or address"><button>Search</button><a class="btn ghost" href="/admin/pages/new">Add a page</a></form><div class="tabs">${kinds.map(([k, t]) => `<a href="/admin/pages?f=${k}"${!q && k === f ? ' class="on"' : ''}>${t}</a>`).join('')}</div><p class="muted">${total.toLocaleString('en')} pages</p><div class="rows"><table><tr><th>Page</th><th>Type</th><th></th></tr>${rows.slice((pg - 1) * 50, pg * 50).map(p => `<tr><td><a href="/admin/pages/edit?url=${encodeURIComponent(p.url)}"><b>${esc(p.kind === 'local-service' ? p.title.replace(/ \|.*/, '') : p.name)}</b></a><br><span class="muted">${esc(p.url)}</span></td><td>${KINDS[p.kind] || p.kind}</td><td>${edits.get(p.url)?.hidden ? '<span class="badge rejected">Hidden</span> ' : ''}${edits.has(p.url) && !edits.get(p.url).custom ? '<span class="badge new">Edited</span>' : ''}</td></tr>`).join('')}</table></div><div class="pager">${pg > 1 ? `<a class="btn ghost" href="${esc(link({ page: pg - 1 }))}">← Previous</a>` : ''}${pg * 50 < total ? `<a class="btn ghost" href="${esc(link({ page: pg + 1 }))}">Next →</a>` : ''}</div>`, '/admin/pages'));
   }
   async function pageForm(req, res, url, page, isNew) {
     let u = isNew ? '' : url.searchParams.get('url') || ''; const cur = isNew ? { edit: { custom: true }, kind: 'custom' } : fullPage(u); let err = '';
     if (!cur) return send(res, 404, page('Not found', '<div class="empty">Page not found. <a href="/admin/pages">All pages</a></div>', '/admin/pages'));
-    const d = cur.base || { title: '', description: '', h1: '', body: '' }; const custom = !!cur.edit.custom;
+    const d = cur.base || { title: '', description: '', h1: '', body: '' }; const custom = !!cur.edit.custom; const ar = cur.kind === 'arabic'; const rtl = ar ? ' dir="rtl" lang="ar"' : '';
     let v = { title: d.title, description: d.description, h1: d.h1, body: d.body, ...cur.edit };
     if (req.method === 'POST') {
       const b = await readForm(req); const a = b.get('action');
       if (a === 'restore' || (a === 'delete' && custom)) { db.prepare('DELETE FROM site_pages WHERE url=?').run(u); touch(); return redirect(res, a === 'delete' ? '/admin/pages?saved' : `/admin/pages/edit?url=${encodeURIComponent(u)}&saved`); }
-      v = { title: clip(b.get('title'), 200), description: clip(b.get('description'), 400), h1: clip(b.get('h1'), 200), body: clip(b.get('body'), 200000), image: clip(b.get('image'), 200), index: ['yes', 'no'].includes(b.get('index')) ? b.get('index') : '', layout: b.get('layout') === 'plain' ? 'plain' : '', hidden: !!b.get('hidden') && !custom && u !== '/' };
+      v = { title: clip(b.get('title'), 200), description: clip(b.get('description'), 400), h1: clip(b.get('h1'), 200), body: clip(b.get('body'), 200000), image: clip(b.get('image'), 200), index: ['yes', 'no'].includes(b.get('index')) ? b.get('index') : '', layout: b.get('layout') === 'plain' ? 'plain' : '', hidden: !!b.get('hidden') && !custom && !ar && u !== '/' };
       if (v.image && !validImage(v.image)) v.image = '';
       if (custom) {
         v.custom = true; v.name = clip(b.get('name'), 100);
@@ -267,11 +272,11 @@ CREATE TABLE IF NOT EXISTS site_media(name TEXT PRIMARY KEY, original TEXT, size
     const tools = [['h2', 'Section heading'], ['h3', 'Small heading'], ['b', 'Bold'], ['i', 'Italic'], ['ul', 'List'], ['a', 'Link'], ['img', 'Image'], ['faq', 'Question section']];
     send(res, err ? 400 : 200, page(isNew ? 'Add a page' : cur.name, `<p><a href="/admin/pages">← All pages</a></p><h1 class="t">${isNew ? 'Add a page' : esc(cur.name)}</h1><p class="lead">${isNew ? 'After publishing, add it to the menu under Menu.' : `${KINDS[cur.kind] || ''} · <a href="${esc(u)}" target="_blank">${esc(u)}</a>`}</p>${flash(url)}${problem(err)}<form method="post" class="edit" data-dirty>
 ${custom ? `<section class="panel"><label>Page name<input name="name" value="${esc(v.name)}" maxlength="100" required></label>${isNew ? `<label>Address<input name="slug" value="${esc(u.replace(/^\//, ''))}" placeholder="about/our-team" maxlength="200" required><small>hirestaffgcc.com/… (small letters and dashes). It cannot be changed later.</small></label>` : ''}</section>` : ''}
-<section class="panel"><h2>Google result</h2><label>Title<input name="title" value="${esc(v.title)}" maxlength="200" data-count="60"></label><label>Description<textarea name="description" rows="2" maxlength="400" data-count="160">${esc(v.description)}</textarea><small>Also shown under the heading on the page.</small></label><label>Show in Google<select name="index"><option value="">Automatic</option><option value="yes"${v.index === 'yes' ? ' selected' : ''}>Yes</option><option value="no"${v.index === 'no' ? ' selected' : ''}>No</option></select><small>Works once search engines are allowed under Contact and settings.</small></label></section>
-<section class="panel"><h2>Page</h2>${u === '/' ? '<p class="muted">The top part of the home page is edited under Home page texts. The text below is the article at the end of the page.</p>' : `<label>Main heading<input name="h1" value="${esc(v.h1)}" maxlength="200"></label><div><b>Top picture</b> <span class="muted">Leave empty for the standard picture.</span>${imageField('image', v.image)}</div>`}
-<div><label for="body">Text</label>${!isNew && !d.body && !v.body ? '<p class="muted">This page now shows standard text made automatically. If you write text here, it replaces the standard text.</p>' : ''}<div class="tools">${tools.map(([k, t]) => `<button type="button" data-md="${k}">${t}</button>`).join('')}<button type="button" data-preview>Preview</button></div><textarea id="body" name="body" rows="26" maxlength="200000" style="width:100%;margin-top:8px">${esc(v.body)}</textarea><small>Start each section with a section heading.${d.body ? ' Clear the box to get the original text back.' : ''}</small></div><div id="preview" hidden></div>
-${u === '/' || cur.kind === 'policy' ? '' : `<label>Layout<select name="layout"><option value="">With enquiry form and buttons</option><option value="plain"${v.layout === 'plain' ? ' selected' : ''}>Text only</option></select><small>Used when the page has written text.</small></label>`}
-${custom || u === '/' ? '' : `<label class="ck"><input type="checkbox" name="hidden" value="1"${v.hidden ? ' checked' : ''}><span>Hide this page<br><small>It disappears from menus and lists, and its address shows "Page not found". Links to it inside other texts will stop working.</small></span></label>`}</section>
+<section class="panel"><h2>Google result</h2><label>Title<input name="title" value="${esc(v.title)}" maxlength="200" data-count="60"${rtl}></label><label>Description<textarea name="description" rows="2" maxlength="400" data-count="160"${rtl}>${esc(v.description)}</textarea><small>Also shown under the heading on the page.</small></label>${ar ? '' : `<label>Show in Google<select name="index"><option value="">Automatic</option><option value="yes"${v.index === 'yes' ? ' selected' : ''}>Yes</option><option value="no"${v.index === 'no' ? ' selected' : ''}>No</option></select><small>Works once search engines are allowed under Contact and settings.</small></label>`}</section>
+<section class="panel"><h2>Page</h2>${u === '/' ? '<p class="muted">The top part of the home page is edited under Home page texts. The text below is the article at the end of the page.</p>' : `<label>Main heading<input name="h1" value="${esc(v.h1)}" maxlength="200"${rtl}></label>${ar ? '' : `<div><b>Top picture</b> <span class="muted">Leave empty for the standard picture.</span>${imageField('image', v.image)}</div>`}`}
+<div><label for="body">Text</label>${!isNew && !d.body && !v.body ? '<p class="muted">This page now shows standard text made automatically. If you write text here, it replaces the standard text.</p>' : ''}<div class="tools">${tools.map(([k, t]) => `<button type="button" data-md="${k}">${t}</button>`).join('')}<button type="button" data-preview>Preview</button></div><textarea id="body"${rtl} name="body" rows="26" maxlength="200000" style="width:100%;margin-top:8px">${esc(v.body)}</textarea><small>Start each section with a section heading.${d.body ? ' Clear the box to get the original text back.' : ''}</small></div><div id="preview"${rtl} hidden></div>
+${u === '/' || ar || cur.kind === 'policy' ? '' : `<label>Layout<select name="layout"><option value="">With enquiry form and buttons</option><option value="plain"${v.layout === 'plain' ? ' selected' : ''}>Text only</option></select><small>Used when the page has written text.</small></label>`}
+${custom || ar || u === '/' ? '' : `<label class="ck"><input type="checkbox" name="hidden" value="1"${v.hidden ? ' checked' : ''}><span>Hide this page<br><small>It disappears from menus and lists, and its address shows "Page not found". Links to it inside other texts will stop working.</small></span></label>`}</section>
 <div class="savebar"><button name="action" value="save">Save</button>${custom && !isNew ? '<button class="danger" name="action" value="delete" formnovalidate data-confirm="Delete this page permanently? This cannot be undone.">Delete page</button>' : !custom && Object.keys(cur.edit).length ? '<button class="btn ghost" name="action" value="restore" formnovalidate data-confirm="Go back to the original page? Your edits to this page will be removed.">Restore original</button>' : ''}</div></form>`, '/admin/pages'));
   }
 
@@ -282,6 +287,7 @@ ${custom || u === '/' ? '' : `<label class="ck"><input type="checkbox" name="hid
     if (a === 'texts') return texts(req, res, url, page);
     if (a === 'lists') return lists(res, page);
     if (a === 'list' && Object.hasOwn(LISTS, b || '')) return list(req, res, url, b, page);
+    if (a === 'versions') return versions.admin(req, res, url, parts, page);
     if (a === 'menu') return menu(req, res, url, page);
     if (a === 'images') return images(req, res, url, page);
     if (a === 'media' && !b && post) return upload(req, res);
@@ -294,5 +300,15 @@ ${custom || u === '/' ? '' : `<label class="ck"><input type="checkbox" name="hid
     if (a === 'publish') return sendJson(res, 200, { state: publishState().state, bar: bar() });
     return false;
   }
-  return { admin, bar, jobsOpen: () => listValue('jobs').filter(isOpen).length, pageCount: defaults.pages.length, editedPages: () => db.prepare('SELECT COUNT(*) n FROM site_pages').get().n };
+  // What a visitor would miss on the website today.
+  function todo() {
+    const s = getVal('settings', {}); const out = [];
+    for (const [k, t] of [['whatsapp', 'WhatsApp number'], ['phone', 'Phone number'], ['email', 'Contact email'], ['address', 'Office address']]) if (!s[k]) out.push([t, '/admin/settings']);
+    if (!SOCIAL.some(k => s[k])) out.push(['Social media links', '/admin/settings']);
+    if (s.indexing !== 'yes') out.push(['Let Google show this site', '/admin/settings']);
+    if (!listValue('jobs').some(isOpen)) out.push(['A real open job', '/admin/list/jobs']);
+    if (!listValue('reviews').some(r => r.sample !== 'yes')) out.push(['A real client review', '/admin/list/reviews']);
+    return out;
+  }
+  return { admin, bar, todo, jobsOpen: () => listValue('jobs').filter(isOpen).length, pageCount: defaults.pages.length, editedPages: () => db.prepare('SELECT COUNT(*) n FROM site_pages').get().n };
 }

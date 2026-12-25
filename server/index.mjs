@@ -13,6 +13,7 @@ import { adminRoutes } from './admin.mjs';
 import { createAuth } from './auth.mjs';
 import { createLeads } from './leads.mjs';
 import { createCms } from './cms.mjs';
+import { createStats } from './stats.mjs';
 
 const PORT = Number(process.env.PORT || 3130);
 const DATA = path.resolve(process.env.DATA_DIR || new URL('./data', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
@@ -159,7 +160,8 @@ function handleSubmit(req, res) {
 
 const leads = createLeads({ db, clientIp });
 const cms = createCms({ db, DATA });
-const admin = adminRoutes({ auth: createAuth({ db }), leads, cms, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME });
+const stats = createStats({ DATA, SITE: process.env.SITE_DIR || path.join(DATA, '../current/out') });
+const admin = adminRoutes({ auth: createAuth({ db }), leads, cms, stats, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME });
 
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x');

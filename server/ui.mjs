@@ -17,12 +17,19 @@ const SHELL_CSS = `.shell{display:grid;grid-template-columns:230px minmax(0,1fr)
 dialog{border:0;border-radius:16px;padding:20px;width:min(860px,94vw);max-height:86vh}dialog::backdrop{background:#03182d99}.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:14px}.pick button{padding:4px;background:#eef4f8}.pick img{width:100%;height:100px;object-fit:contain;display:block}
 .tools{display:flex;gap:6px;flex-wrap:wrap}.tools button{padding:5px 11px;background:#e2edf3;font-size:14px}#preview{background:#fff;border:1px solid #d5e4ee;border-radius:12px;padding:18px;max-height:640px;overflow:auto}#preview img{max-width:100%}#preview .copy-toc{display:none}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-bottom:22px}.tiles a{background:#fff;border:1px solid #d5e4ee;border-radius:14px;padding:16px;text-decoration:none;color:#0b2239}.tiles b{display:block;font-size:26px}.tiles strong{display:block}.tiles span{color:#4a6478;font-size:14px}
-@media(max-width:900px){.shell{grid-template-columns:1fr}.nav{display:flex;overflow:auto;border-right:0;border-bottom:1px solid #d5e4ee;padding:8px}.nav small{display:none}.nav a{white-space:nowrap}.two,.item .flds{grid-template-columns:1fr}}
+.tiles .tile{background:#fff;border:1px solid #d5e4ee;border-radius:14px;padding:16px}.tiles b{line-height:1.25;overflow-wrap:anywhere}
+.tiles b.long{font-size:18px;padding:4px 0}
+.chart .plot{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px}.chart .ys{display:flex;flex-direction:column;justify-content:space-between;text-align:right;font-size:12px;color:#4a6478;height:180px;margin:-8px 0}.chart .cols{display:flex;height:164px;border-bottom:1px solid #b9cfdc;background:linear-gradient(#e1ebf2,#e1ebf2) 0 0/100% 1px no-repeat,linear-gradient(#e1ebf2,#e1ebf2) 0 50%/100% 1px no-repeat}.chart .col{flex:1;display:flex;align-items:flex-end;justify-content:center;padding:0 1px;min-width:0;outline-offset:-2px}.chart .col i{display:block;width:100%;max-width:24px;background:#00808e;border-radius:4px 4px 0 0}.chart .col:hover i,.chart .col:focus i{background:#06425f}.chart .xs{grid-column:2;display:flex;justify-content:space-between;font-size:12px;color:#4a6478}.chart details .rows{max-height:320px;margin-top:10px}.chart summary{cursor:pointer;color:#075f93;font-size:14px}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#03182d;color:#fff;border-radius:8px;padding:6px 10px;font-size:13px}.tip b{display:block;font-size:15px}
+.todo{list-style:none;margin:0;padding:0;display:grid;gap:2px}.todo a{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #e3edf3;text-decoration:none;color:#0b2239;font-weight:600}.todo li:last-child a{border:0}.todo span{color:#075f93;white-space:nowrap}.quick{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.dash{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px;align-items:start}
+@media(max-width:900px){.dash{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.shell{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.nav{display:flex;overflow:auto;border-right:0;border-bottom:1px solid #d5e4ee;padding:8px}.nav small{display:none}.nav a{white-space:nowrap}.two,.item .flds{grid-template-columns:1fr}}
 @media print{.nav,.pub{display:none!important}.shell{display:block}}`;
 
 const NAV = [['', [['/admin', 'Dashboard']]],
   ['People', [['/admin/profiles', 'Candidates', 'profiles'], ['/admin/leads', 'Enquiries', 'leads'], ['/admin/list/jobs', 'Jobs']]],
-  ['Website', [['/admin/pages', 'Pages'], ['/admin/texts', 'Home page texts'], ['/admin/lists', 'Home page sections'], ['/admin/menu', 'Menu'], ['/admin/images', 'Images'], ['/admin/settings', 'Contact and settings']]]];
+  ['Results', [['/admin/visitors', 'Visitors'], ['/admin/google', 'Google visits']]],
+  ['Website', [['/admin/pages', 'Pages'], ['/admin/texts', 'Home page texts'], ['/admin/lists', 'Home page sections'], ['/admin/menu', 'Menu'], ['/admin/images', 'Images'], ['/admin/settings', 'Contact and settings'], ['/admin/versions', 'Backups']]]];
 
 export function createShell(css, state) {
   return (title, body, active = '') => {

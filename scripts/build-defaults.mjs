@@ -12,6 +12,8 @@ import { catalogPage, enhanceHome } from '../lib/expanded.mjs';
 import { copyFor } from '../lib/page-copy.mjs';
 import { parsePage } from '../server/markdown.mjs';
 
+const arabic = fs.readdirSync('content/ar').filter(f => f.endsWith('.md')).sort().map(f => { const { meta, body } = parsePage(fs.readFileSync(path.join('content/ar', f), 'utf8'), f); return { url: meta.url, name: meta.h1, kind: 'arabic', priority: 'P1', title: meta.title, description: meta.description, h1: meta.h1, body }; });
+
 if (Object.keys(pageEdits).length) throw new Error('Run build-defaults.mjs before apply-content.mjs');
 const bodies = {};
 for (const f of fs.readdirSync('content/pages').filter(f => f.endsWith('.md'))) { const { meta, body } = parsePage(fs.readFileSync(path.join('content/pages', f), 'utf8'), f); bodies[meta.url] = body; }
@@ -23,7 +25,7 @@ const named = { service: baseLists.services, industry: baseLists.industries, ben
 const fixedNames = { 'logo.svg': 'Logo', 'hero-art.webp': 'Banner people', 'hero-art-mapless.webp': 'Banner background', 'hero-skyline.webp': 'Skyline', 'employer.webp': 'Employer photo', 'jobseeker.webp': 'Job seeker photo', 'ai-art.svg': 'AI section art', 'faq-art.svg': 'Questions art', 'contact-art.webp': 'Closing banner' };
 const imgLabel = f => { const m = f.match(/^(\w+)-(\d+)\./); return fixedNames[f] || (m && named[m[1]]?.[m[2]]?.name) || f.replace(/^hero-3d-/, 'Map: ').replace(/\.\w+$/, '').replace(/-/g, ' '); };
 const out = {
-  pages: pages.map(p => ({ url: p.url, name: p.name, kind: p.kind, priority: p.priority, title: metadataFor(p).title.absolute || metadataFor(p).title, description: description(p), h1: copyFor(p.url)?.h1 || label(p), body: bodies[p.url] || '' })),
+  pages: pages.map(p => ({ url: p.url, name: p.name, kind: p.kind, priority: p.priority, title: metadataFor(p).title.absolute || metadataFor(p).title, description: description(p), h1: copyFor(p.url)?.h1 || label(p), body: bodies[p.url] || '' })).concat(arabic),
   reserved: [...new Set(routes.map(r => '/' + r.join('/')))],
   texts: textDefaults(), lists: { ...baseLists },
   menu: baseMenu.map(({ id, main, group, name, level, placement, url }) => ({ id, main, group, name, level, placement, url })),

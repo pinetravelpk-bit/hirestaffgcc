@@ -1,0 +1,15 @@
+[Unit]
+Description=Count HireStaff GCC visitors from the nginx log
+
+[Service]
+Type=oneshot
+User=hirestaffgcc
+Group=hirestaffgcc
+SupplementaryGroups=adm
+ExecStart=/usr/bin/node /var/www/hirestaffgcc/service/collect-stats.mjs /var/log/nginx/hirestaffgcc.access.log /var/www/hirestaffgcc/data
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateNetwork=true
+ReadWritePaths=/var/www/hirestaffgcc/data

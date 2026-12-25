@@ -117,6 +117,20 @@
     form.addEventListener('submit', function () { form.elements.items.value = JSON.stringify(items); });
   });
 
+  // On a phone the menu is one scrolling row: show the open section
+  var nav = $(".nav"), cur = $(".nav a.on"); if (cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = cur.offsetLeft - nav.offsetLeft - 20;
+
+  // Chart details on hover, touch and keyboard focus
+  var tip = el('div', { className: 'tip', role: 'status', hidden: true }, [el('b', {}), el('span', {})]);
+  function showTip(e) {
+    var c = e.target.closest && e.target.closest('.col'); tip.hidden = !c; if (!c) return;
+    if (!tip.isConnected) document.body.append(tip);
+    tip.firstChild.textContent = c.dataset.tip; tip.lastChild.textContent = c.dataset.day;
+    var r = c.getBoundingClientRect(), w = tip.offsetWidth;
+    tip.style.left = Math.max(6, Math.min(innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + 'px'; tip.style.top = Math.max(6, r.top - tip.offsetHeight - 4) + 'px';
+  }
+  if ($('.chart')) ['pointerover', 'focusin'].forEach(function (n) { document.addEventListener(n, showTip); });
+
   // Page text editor
   function md(kind) {
     var t = $('#body'), s = t.selectionStart, e = t.selectionEnd, sel = t.value.slice(s, e);
@@ -129,7 +143,8 @@
     if (kind === 'ul') put(gap + (sel || 'First point\nSecond point').split('\n').filter(Boolean).map(function (l) { return '- ' + l; }).join('\n') + '\n\n');
     if (kind === 'a') { var u = prompt('Page address or full link', '/contact'); if (u) put('[' + (sel || 'link text') + '](' + u.trim().replace(/\s/g, '%20').replace(/\(/g, '%28').replace(/\)/g, '%29') + ')'); }
     if (kind === 'img') choose(function (m) { var alt = prompt('Describe the picture in a few words', '') || ''; put(gap + '![' + alt.replace(/[\[\]]/g, '') + '](' + m.value + ')\n\n'); });
-    if (kind === 'faq') put(gap + '## Frequently asked questions\n\n### First question?\n\nAnswer.\n\n### Second question?\n\nAnswer.\n\n');
+    if (kind === 'faq' && t.dir === 'rtl') put(gap + '## الأسئلة الشائعة\n\n### السؤال الأول؟\n\nالإجابة.\n\n### السؤال الثاني؟\n\nالإجابة.\n\n');
+    else if (kind === 'faq') put(gap + '## Frequently asked questions\n\n### First question?\n\nAnswer.\n\n### Second question?\n\nAnswer.\n\n');
   }
   function preview(b) {
     var p = $('#preview'); if (!p.hidden) { p.hidden = true; b.textContent = 'Preview'; return; }

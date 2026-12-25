@@ -42,7 +42,7 @@ const pwProblem = b => (b.get('password') || '').length < MIN_PASSWORD ? `Use at
 const CLIENT_JS = fs.readFileSync(new URL('./admin-client.js', import.meta.url));
 const readBody = req => readForm(req, 200000);
 
-export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME, leads, cms }) {
+export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIME, leads, cms, stats }) {
   const newProfiles = () => db.prepare("SELECT COUNT(*) n FROM profiles WHERE status='new'").get().n;
   const page = createShell(CSS, () => ({ counts: { profiles: newProfiles(), leads: leads.newCount() }, bar: cms.bar() }));
   const get = id => db.prepare('SELECT * FROM profiles WHERE id=?').get(id);
@@ -115,14 +115,14 @@ export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIM
     }).join('');
     const pages = Math.ceil(total / 24);
     const pager = pages > 1 ? `<div class="pager">${pg > 1 ? `<a class="btn ghost" href="/admin/profiles${qs({ page: pg - 1 })}">← Newer</a>` : ''}<span>Page ${pg} of ${pages}</span>${pg < pages ? `<a class="btn ghost" href="/admin/profiles${qs({ page: pg + 1 })}">Older →</a>` : ''}</div>` : '';
-    send(res, 200, page('Candidates', `<h1 class="t">Candidates</h1><p class="lead">People who registered on the website. <a href="/admin/export.csv">Export CSV</a></p>${stats}${search}${rows.length ? `<div class="grid">${cards}</div>` : '<div class="empty">No profiles found.</div>'}${pager}`, '/admin/profiles'));
+    send(res, 200, page('Candidates', `<h1 class="t">Candidates</h1><p class="lead">People who registered on the website. <a href="/admin/export.csv">Export CSV</a> · <a href="/register/" target="_blank">Add a candidate</a> (opens the registration form)</p>${stats}${search}${rows.length ? `<div class="grid">${cards}</div>` : '<div class="empty">No profiles found.</div>'}${pager}`, '/admin/profiles'));
   }
 
   function dashboard(res) {
     const tile = (href, n, t, sub) => `<a href="${href}"><b>${n}</b><strong>${t}</strong><span>${sub}</span></a>`;
-    const total = db.prepare('SELECT COUNT(*) n FROM profiles').get().n; const recent = leads.recent(6);
+    const s = stats.summary(); const todo = cms.todo(); const total = db.prepare('SELECT COUNT(*) n FROM profiles').get().n; const recent = leads.recent(6);
     const people = db.prepare('SELECT * FROM profiles ORDER BY id DESC LIMIT 6').all();
-    send(res, 200, page('Dashboard', `<h1 class="t">Dashboard</h1><p class="lead">Save your changes in any section, then press "Publish changes" at the top to put them on the website.</p><div class="tiles">${tile('/admin/leads?status=new', leads.newCount(), 'New enquiries', 'Staff requests and messages')}${tile('/admin/profiles?status=new', newProfiles(), 'New candidates', total + ' registered in total')}${tile('/admin/list/jobs', cms.jobsOpen(), 'Open jobs', 'Shown on the Job Seekers page')}${tile('/admin/pages', cms.pageCount.toLocaleString('en'), 'Pages', cms.editedPages() + ' edited or added by you')}</div><h2>Latest enquiries</h2>${recent.length ? leads.table(recent) : '<div class="empty">No enquiries yet. Requests from the website forms will appear here.</div>'}<h2>Latest candidates</h2>${people.length ? `<div class="rows"><table><tr><th>Registered</th><th>Name</th><th>Job wanted</th><th>Lives in</th><th>Status</th></tr>${people.map(p => `<tr><td>${fmtDate(p.created_at)}</td><td><a href="/admin/p/${p.id}"><b>${esc(p.full_name)}</b></a></td><td>${esc(p.job_title)}</td><td>${esc([p.city, p.country].filter(Boolean).join(', '))}</td><td><span class="badge ${p.status}">${esc(p.status)}</span></td></tr>`).join('')}</table></div>` : '<div class="empty">No candidates yet.</div>'}`, '/admin'));
+    send(res, 200, page('Dashboard', `<h1 class="t">Dashboard</h1><p class="lead">Save your changes in any section, then press "Publish changes" at the top to put them on the website.</p><div class="tiles">${tile('/admin/leads?status=new', leads.newCount(), 'New enquiries', 'Staff requests and messages')}${tile('/admin/profiles?status=new', newProfiles(), 'New candidates', total + ' registered in total')}${tile('/admin/visitors?days=7', s.week, 'Visitors', 'Last 7 days')}${tile('/admin/google', s.google, 'Pages read by Google', s.last ? 'Last on ' + fmtDate(s.last) : 'Not visited yet')}${tile('/admin/list/jobs', cms.jobsOpen(), 'Open jobs', 'Shown on the Job Seekers page')}${tile('/admin/pages', cms.pageCount.toLocaleString('en'), 'Pages', cms.editedPages() + ' edited or added by you')}</div><div class="quick"><a class="btn" href="/admin/list/jobs">Add a job</a><a class="btn ghost" href="/admin/leads/new">Add an enquiry</a><a class="btn ghost" href="/admin/pages/new">Add a page</a><a class="btn ghost" href="/admin/images">Change images</a></div><div class="dash">${s.chart}<section class="panel"><h2>Still to fill in</h2>${todo.length ? `<ul class="todo">${todo.map(([t, href]) => `<li><a href="${href}">${t}<span>Fill in</span></a></li>`).join('')}</ul>` : '<p class="muted">Everything important is filled in.</p>'}</section></div><h2>Latest enquiries</h2>${recent.length ? leads.table(recent) : '<div class="empty">No enquiries yet. Requests from the website forms will appear here.</div>'}<h2>Latest candidates</h2>${people.length ? `<div class="rows"><table><tr><th>Registered</th><th>Name</th><th>Job wanted</th><th>Lives in</th><th>Status</th></tr>${people.map(p => `<tr><td>${fmtDate(p.created_at)}</td><td><a href="/admin/p/${p.id}"><b>${esc(p.full_name)}</b></a></td><td>${esc(p.job_title)}</td><td>${esc([p.city, p.country].filter(Boolean).join(', '))}</td><td><span class="badge ${p.status}">${esc(p.status)}</span></td></tr>`).join('')}</table></div>` : '<div class="empty">No candidates yet.</div>'}`, '/admin'));
   }
 
   // Corrects a candidate's details. Work history and languages keep what the candidate entered.
@@ -226,6 +226,7 @@ export function adminRoutes({ auth, clientIp, db, UPLOADS, SECTIONS, FIELDS, MIM
           return redirect(res, `/admin/p/${p.id}`);
         }
       }
+      if (req.method === 'GET' && stats.admin(req, res, url, parts, page)) return;
       if (await cms.admin(req, res, url, parts, page) !== false) return;
       send(res, 404, page('Not found', '<div class="empty">Not found. <a href="/admin">Back</a></div>'));
     } catch (e) { console.error(e); if (!res.headersSent) send(res, e.code === 413 ? 413 : 500, e.code === 413 ? 'This text is too long to save.' : 'Something went wrong. Please go back and try again.', 'text/plain; charset=utf-8'); }
