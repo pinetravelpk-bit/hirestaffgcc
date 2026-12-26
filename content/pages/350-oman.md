@@ -100,7 +100,7 @@ Oman's position outside the Strait of Hormuz, facing the Arabian Sea and Indian 
 
 ## Domestic workers in Oman
 
-Household employment in Oman now runs on Ministerial Decision No. 574/2025, made under the labour law. It binds the family, the worker and the recruitment office alike. There must be a written contract and pay on time, one rest day in each week, and no fewer than 21 days of paid holiday a year. You can sponsor someone yourself or use a licensed office. If you use an office, settle in writing what it will do when a placement does not work out. Before arrival, prepare a private room, plan meals and decide which day will be free. See [households and private families](/industries/households-private-families).
+Household employment in Oman now runs on Ministerial Decision No. 574/2025, made under the labour law. It binds the family, the worker and the recruitment office alike. There must be a written contract and pay on time, one rest day in each week, and no fewer than 21 days of paid holiday a year. From 1 January 2027, Decision No. 390/2026 allows new recruitment for household work only through a licensed office, with a guarantee period of two years, while you remain the sponsor. Before you pay, settle in writing what the office will do when a placement does not work out. Before arrival, prepare a private room, plan meals and decide which day will be free. See [households and private families](/industries/households-private-families).
 
 ## Retaining staff in Oman
 
@@ -153,7 +153,7 @@ No. Recruitment costs are paid by the employer.
 
 ### Can families in Oman recruit domestic workers?
 
-Yes. A family can act as sponsor itself or pay a licensed office to manage the process. Decision No. 574/2025 sets the terms in both cases.
+Yes. The family is the sponsor and employer. From 1 January 2027 a new worker from abroad has to be recruited through an office licensed by the Ministry of Labour, and Decision No. 574/2025 sets the working terms.
 
 ### Do you recruit Omani nationals?
 

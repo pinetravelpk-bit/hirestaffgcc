@@ -1,9 +1,9 @@
 ---
 url: /locations/qatar/doha/services/home-nurses
-keyword: home nurse qatar
-title: Home Nurse Qatar | Licensed Nursing Care in Doha
+keyword: home nurse doha
+title: Home Nurse in Doha | Licensed Nursing Care at Home
 description: How to arrange a home nurse in Qatar: the two legal routes, licence checks with the health ministry, preparing a Doha villa or flat, and questions to ask.
-h1: Home Nurse in Qatar: Arranging Care in Doha
+h1: Home Nurse in Doha: Arranging Licensed Care
 updated: 2026-12-26
 ---
 

@@ -1,9 +1,9 @@
 ---
 url: /locations/bahrain/manama/services/housemaids
-keyword: housemaid bahrain
-title: Housemaid Bahrain: Hire Household Help in Manama
+keyword: housemaid manama
+title: Housemaid Manama: Hire Household Help the Legal Way
 description: Hire a housemaid in Bahrain the lawful way: LMRA-licensed agency, three-party contract, permits for expats, and duties for Manama flats and villas.
-h1: Hire a Housemaid in Manama, Bahrain
+h1: Hire a Housemaid in Manama
 updated: 2026-12-26
 ---
 

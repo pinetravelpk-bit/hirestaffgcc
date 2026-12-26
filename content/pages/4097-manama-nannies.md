@@ -1,9 +1,9 @@
 ---
 url: /locations/bahrain/manama/services/nannies
-keyword: nanny bahrain
-title: Nanny Bahrain | Trusted Childcare at Home in Manama
+keyword: nanny manama
+title: Nanny Manama | Trusted Childcare at Home
 description: Find a nanny in Bahrain for a baby, toddler or school-age child. Manama advice on LMRA permits, school routes, sea and pool safety, trial visits and rates.
-h1: Hire a Nanny in Bahrain: Childcare at Home in Manama
+h1: Hire a Nanny in Manama: Childcare at Home
 updated: 2026-12-26
 ---
 

@@ -1,9 +1,9 @@
 ---
 url: /locations/qatar/doha/services/security-guards
-keyword: security company qatar
-title: Security Company Qatar | Hiring Guards in Doha
+keyword: security company doha
+title: Security Company Doha | Hiring Licensed Guards
 description: How to choose a licensed security company in Qatar for a Doha tower, compound, site or event. Guard rosters, post orders, heat rules and contract questions.
-h1: Choosing a Security Company in Qatar for Guards in Doha
+h1: Choosing a Security Company in Doha for Your Guards
 updated: 2026-12-26
 ---
 

@@ -1,9 +1,9 @@
 ---
 url: /locations/kuwait/kuwait-city/services/home-nurses
-keyword: home nurse kuwait
-title: Home Nurse Kuwait | Care at Home in Kuwait City
+keyword: home nurse kuwait city
+title: Home Nurse Kuwait City | Care After Hospital
 description: Need a home nurse in Kuwait? See who may lawfully provide care, how to move from hospital to home in Kuwait City, and when a caregiver is the better choice.
-h1: Home Nurse in Kuwait: Care at Home in Kuwait City
+h1: Home Nurse in Kuwait City: Care at Home
 updated: 2026-12-26
 ---
 

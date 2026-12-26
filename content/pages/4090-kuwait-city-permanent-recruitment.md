@@ -1,9 +1,9 @@
 ---
 url: /locations/kuwait/kuwait-city/services/permanent-recruitment
-keyword: recruitment agency kuwait
-title: Recruitment Agency Kuwait | Permanent Staff, Kuwait City
+keyword: recruitment agency kuwait city
+title: Recruitment Agency Kuwait City | Permanent Staff
 description: How a recruitment agency in Kuwait fills permanent jobs in Kuwait City: Kuwaiti quotas, work permit transfers, notice, exit permits, fees and a clear brief.
-h1: Recruitment Agency in Kuwait for Permanent Jobs in Kuwait City
+h1: Recruitment Agency in Kuwait City for Permanent Jobs
 updated: 2026-12-26
 ---
 

@@ -1,9 +1,9 @@
 ---
 url: /locations/oman/muscat/services/permanent-recruitment
-keyword: recruitment agency oman
-title: Recruitment Agency Oman | Permanent Hiring in Muscat
+keyword: recruitment agency muscat
+title: Recruitment Agency Muscat | Permanent Hiring in Oman
 description: Work with a recruitment agency in Oman for permanent jobs in Muscat: reserved titles, reaching Omani talent, 2027 rule changes, interview tasks and fee terms.
-h1: Recruitment Agency in Oman for Permanent Jobs in Muscat
+h1: Recruitment Agency in Muscat for Permanent Jobs
 updated: 2026-12-26
 ---
 

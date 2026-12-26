@@ -1,9 +1,9 @@
 ---
 url: /locations/qatar/doha/services/permanent-recruitment
-keyword: recruitment agency qatar
-title: Recruitment Agency Qatar | Permanent Hiring in Doha
+keyword: recruitment agency doha
+title: Recruitment Agency Doha | Permanent Hiring Guide
 description: Using a recruitment agency in Qatar for permanent roles in Doha: how a search runs, Qatarization steps, notice periods, fee terms and avoiding failed hires.
-h1: Recruitment Agency in Qatar for Permanent Hiring in Doha
+h1: Recruitment Agency in Doha for Permanent Hiring
 updated: 2026-12-26
 ---
 

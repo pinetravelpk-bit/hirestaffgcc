@@ -1,9 +1,9 @@
 ---
 url: /locations/bahrain/manama/services/permanent-recruitment
-keyword: recruitment agency bahrain
-title: Recruitment Agency Bahrain | Permanent Jobs in Manama
+keyword: recruitment agency manama
+title: Recruitment Agency Manama | Permanent Jobs in Bahrain
 description: What a good recruitment agency in Bahrain does for permanent jobs in Manama: Bahraini talent, Tamkeen, CBB approvals, transfers, notice periods and fee terms.
-h1: Recruitment Agency in Bahrain for Permanent Staff in Manama
+h1: Recruitment Agency in Manama for Permanent Staff
 updated: 2026-12-26
 ---
 

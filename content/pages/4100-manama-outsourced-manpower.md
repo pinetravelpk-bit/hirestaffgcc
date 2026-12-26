@@ -1,9 +1,9 @@
 ---
 url: /locations/bahrain/manama/services/outsourced-manpower
-keyword: manpower supply bahrain
-title: Manpower Supply Bahrain | Outsourced Staff in Manama
+keyword: manpower supply manama
+title: Manpower Supply Manama | Outsourced Staff in Bahrain
 description: Manpower supply in Bahrain explained for Manama employers: LMRA licence checks, model contract, the 90-day rule, events, ports, summer hours and fair rates.
-h1: Manpower Supply in Bahrain: Outsourced Staff for Manama Employers
+h1: Manpower Supply in Manama: Outsourced Staff for Employers
 updated: 2026-12-26
 ---
 
