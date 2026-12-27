@@ -490,3 +490,18 @@ body:has(.jb-page) .mobile-actions{display:none!important}.jb-pills{scrollbar-wi
 .cl-roles li::before{content:"✓";position:absolute;inset-inline-start:0;color:#f5c75d;font-weight:700}
 .cl-roles p{margin:16px 0 0;color:#d7e8f3;font-size:15px;line-height:1.55}
 @media(max-width:640px){.cl-roles{padding:22px 18px}.cl-roles-grid{grid-template-columns:1fr}}
+
+/* Explainer video on service pages */
+.cl-video{background:#fff;border:1px solid #d9e6ee;border-radius:22px;padding:22px;margin:0 0 34px;box-shadow:0 14px 34px rgba(6,42,71,.08)}
+.cl-video-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:24px;align-items:start}
+.cl-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;background:#062a47}
+.cl-video-tag{margin:0 0 6px;color:#00677b;font-weight:700;font-size:14px}
+.cl-video h2{margin:0 0 12px;color:#062a47;font-size:clamp(20px,1.8vw,26px);line-height:1.25}
+.cl-video ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.cl-video li button{display:flex;gap:12px;align-items:baseline;width:100%;padding:6px 10px;border:0;border-radius:9px;background:none;color:#12324a;font:inherit;font-size:15px;line-height:1.35;text-align:start;cursor:pointer}
+.cl-video li button:hover,.cl-video li button:focus-visible{background:#e8f3f7}
+.cl-video li b{min-width:38px;color:#00677b;font-variant-numeric:tabular-nums}
+.cl-video details{margin-top:16px;border-top:1px solid #d9e6ee;padding-top:14px}
+.cl-video summary{cursor:pointer;color:#00677b;font-weight:700}
+.cl-video details p{margin:10px 0 0;color:#33495a;font-size:16px;line-height:1.6}
+@media(max-width:900px){.cl-video{padding:14px}.cl-video-grid{grid-template-columns:1fr;gap:16px}.cl-video li button{padding:9px 8px}}

@@ -101,3 +101,8 @@ btn.disabled=true;var say=f.dataset;note.textContent=say.sending||'Sending…';
 fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(r){if(!r.ok)throw new Error(r.error||'');f.reset();note.textContent=say.done||'Thank you. We have received your request and will contact you soon.'}).catch(function(x){note.textContent=say.failed||((x instanceof SyntaxError||x instanceof TypeError||!x.message)?'Sorry, this could not be sent. Please try again in a moment.':x.message)}).finally(function(){btn.disabled=false});
 });
 })();
+
+// Explainer video: jump to a chapter, also from a ?t= link
+(function(){function play(t,go){var v=document.getElementById('explainer');if(!v)return;var set=function(){v.currentTime=t};if(v.readyState>0)set();else{v.addEventListener('loadedmetadata',set,{once:true});if(!go){v.preload='metadata';v.load()}}if(go){var r=v.play();if(r&&r.catch)r.catch(function(){})}}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-video-at]');if(!b)return;play(+b.dataset.videoAt,true);var v=document.getElementById('explainer');if(v&&v.getBoundingClientRect().top<0)v.scrollIntoView({behavior:'smooth',block:'center'})});
+var t=/[?&]t=(\d+)/.exec(location.search);if(t){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){play(+t[1],false)});else play(+t[1],false)}})();
