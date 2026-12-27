@@ -4,7 +4,7 @@ keyword: how does staffing agency hiring work gcc
 title: How Staffing Agency Hiring Works in the GCC | 10 Steps
 description: How does staffing agency hiring work in the GCC? The steps to hire employees in the Gulf, from brief and sourcing to permits, onboarding and replacements.
 h1: How Hiring Works
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## From your brief to your new employee's first day
@@ -155,7 +155,7 @@ Count from the accepted offer. The table above gives one to six weeks for a loca
 
 ### Who applies for the work permit?
 
-For permanent hires, the employer as sponsor, with our support. For manpower supply, the licensed provider.
+For permanent hires, the employer as sponsor. We prepare the candidate's documents. For manpower supply, the licensed provider.
 
 ### Can I interview candidates by video?
 

@@ -4,7 +4,7 @@ keyword: maintenance technicians recruitment gcc
 title: Maintenance Technicians Recruitment GCC: Hiring Plan
 description: Build the right maintenance team in the GCC: single-trade or multi-skilled, team size from your work orders, trial jobs, callout rules and real cost drivers.
 h1: Maintenance Technicians Recruitment in the GCC, Built Around Your Work Orders
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Read your work orders before writing the vacancy
@@ -138,7 +138,7 @@ Pay attention to stock too. A technician who has to buy every washer from a shop
 
 Send the piles you sorted from the log, the site address, building or plant age, main equipment, hours of cover and whether a vehicle comes with the post. Tell us what happened to the previous technician too. If the reason was pay, hours or a difficult manager, we can only solve it together when we know.
 
-HireStaff GCC will search, screen, organise the practical trial and help coordinate permits via licensed channels. You meet the finalists and choose. For homes and small buildings, the roles under [building maintenance staff](/services/manpower-contract-staffing/building-maintenance-staff) could be closer to what you want. To begin, use the [request staff page](/employers/request-staff).
+HireStaff GCC will search, screen, organise the practical trial and prepare the candidate's papers for your permit application. You meet the finalists and choose. For homes and small buildings, the roles under [building maintenance staff](/services/manpower-contract-staffing/building-maintenance-staff) could be closer to what you want. To begin, use the [request staff page](/employers/request-staff).
 
 ## Frequently asked questions
 

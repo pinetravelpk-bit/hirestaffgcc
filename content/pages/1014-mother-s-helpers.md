@@ -4,7 +4,7 @@ keyword: mother's helpers recruitment gcc
 title: Mother's Helpers Recruitment GCC | A Second Pair of Hands
 description: Hire a mother's helper in the GCC to work beside you at home. Ideal tasks by time of day, what not to delegate, screening, cost factors and lawful options.
 h1: Mother's Helpers Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Help beside you, not instead of you
@@ -118,7 +118,7 @@ If you **sponsor** the helper, go through the household channel in your country.
 
 If you want **a few months** or **afternoons only**, ask for someone employed by a licensed domestic services company. This is normal in the UAE and in Saudi cities, and more limited elsewhere.
 
-Be careful with offers from students or visitors who want "a little cash work". The kindness is real, but without a permit the arrangement is unlawful for both of you, and an accident would be uninsured. HireStaff GCC works only with proper permits and licensed partners.
+Be careful with offers from students or visitors who want "a little cash work". The kindness is real, but without a permit the arrangement is unlawful for both of you, and an accident would be uninsured. HireStaff GCC works only with proper permits, which the employer arranges, and with licensed partners.
 
 ## The budget: what makes mother's helpers cost more or less
 

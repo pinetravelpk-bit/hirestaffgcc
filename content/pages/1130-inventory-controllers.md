@@ -4,7 +4,7 @@ keyword: inventory controllers recruitment gcc
 title: Inventory Controllers Recruitment GCC: Trusted Stock
 description: Inventory controllers recruitment in the GCC: what the role fixes, a stock mystery test, ERP and count skills, reporting lines and salary factors.
 h1: Inventory Controllers Recruitment in the GCC: Make the System Match the Shelf
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The screen says forty, the shelf says thirty-one
@@ -125,7 +125,7 @@ If by day sixty the controller has produced beautiful charts but has not removed
 
 We need the number of items and locations, systems, value and type of goods, sites to be covered, current accuracy if known, reporting line and working hours. Tell us about any suspected theft in confidence, because it changes the profile.
 
-HireStaff GCC then selects candidates, runs the reconciliation case, checks references and helps with contract and permit coordination through properly licensed partners. You can [post the job](/employers/post-a-job) or send a short description and let us complete the details with you.
+HireStaff GCC then selects candidates, runs the reconciliation case, checks references and prepares the contract and permit papers for you to submit. You can [post the job](/employers/post-a-job) or send a short description and let us complete the details with you.
 
 ## Frequently asked questions
 

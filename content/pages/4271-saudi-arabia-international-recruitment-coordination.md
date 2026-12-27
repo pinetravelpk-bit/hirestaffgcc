@@ -4,7 +4,7 @@ keyword: overseas recruitment saudi arabia
 title: Overseas Recruitment Saudi Arabia: Visa to Arrival
 description: Overseas recruitment for Saudi Arabia, step by step: Qiwa visa, agent authorisation, skill checks, Wafid medical, embassy stage, travel and arrival.
 h1: Overseas Recruitment for Saudi Arabia, Coordinated Step by Step
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## A relay race with eight runners
@@ -15,7 +15,7 @@ Think of a nurse in Kerala, a welder in Lahore and a hotel chef in Manila. Each 
 
 None of them feels responsible for the whole race. The baton falls in between.
 
-HireStaff GCC coordinates. We define the job with you, select people with licensed partner offices in the source country, watch the documents and prepare the arrival. We do not issue visas, we do not own clinics, and we cannot promise what a consulate will decide.
+HireStaff GCC coordinates. We define the job with you, select people in Pakistan or with licensed partner offices in other source countries, and watch the documents until departure. We do not issue visas, we do not own clinics, and we cannot promise what a consulate will decide.
 
 ## The stages, with the usual reason for delay
 
@@ -110,7 +110,7 @@ Saudi missions and offices slow down in Ramadan, from about 8 February to the se
 
 For arrivals before summer, begin now. For a hotel or plant that opens in October, start selection in April and May, complete checks in June and July, and fly in September when the worst heat is over. New arrivals who begin outdoor work in July are at the highest risk.
 
-Never tie a customer promise to a single visa. If a role is critical, look for a second person already in the kingdom through our [recruitment service in Saudi Arabia](/locations/saudi-arabia/services/permanent-recruitment).
+Never tie a customer promise to a single visa. If a role is critical, look for a second person already in the kingdom while our [recruitment service in Saudi Arabia](/locations/saudi-arabia/services/permanent-recruitment) runs abroad.
 
 ## Ninety hours after landing
 

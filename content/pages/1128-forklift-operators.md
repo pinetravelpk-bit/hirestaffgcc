@@ -4,7 +4,7 @@ keyword: forklift operators recruitment gcc
 title: Forklift Operators Recruitment GCC: Licensed Drivers
 description: Forklift operators recruitment in the GCC: truck types, licences and certificates, an obstacle course to run, pedestrian safety, shift numbers and real costs.
 h1: Forklift Operators Recruitment in the GCC for Warehouses, Ports and Yards
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## A small machine with a large reputation for harm
@@ -128,7 +128,7 @@ At the end, sign the card or extend the training. Do not let the calendar decide
 
 State the truck make, capacity and lift height, the number of shifts, average pallet moves, indoor or outdoor environment, temperature, licence demanded and work location. A short video of the aisle helps candidates a lot.
 
-HireStaff GCC identifies operators with proper papers, verifies them, sets up the practical course at your site or an agreed yard, and works with licensed partners on permits or temporary supply. You can [get a staffing quote](/employers/get-a-staffing-quote) for one operator or a full rota.
+HireStaff GCC identifies operators with proper papers, verifies them, sets up a practical test at a yard or training centre in their home country, and sends you the file for the permit. You can [get a staffing quote](/employers/get-a-staffing-quote) for one operator or a full rota.
 
 ## Frequently asked questions
 

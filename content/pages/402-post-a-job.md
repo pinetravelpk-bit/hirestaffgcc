@@ -4,7 +4,7 @@ keyword: post a job gcc
 title: Post a Job in the GCC | Advertise Job Openings in the Gulf
 description: Post a job vacancy in the Gulf and advertise job openings across the GCC. Employer job posting guidance for the UAE, KSA, Qatar, Kuwait, Oman and Bahrain.
 h1: Post a Job
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## Reach candidates across the Gulf
@@ -20,7 +20,7 @@ Posting a job vacancy in the Gulf is one of the simplest ways to reach active jo
 3. **Publish.** The job is published to our [jobs section](/jobs) and promoted to relevant candidates in our network.
 4. **Screen.** Applications are reviewed against your essential requirements, and suitable candidates are contacted.
 5. **Shortlist.** You receive a shortlist with profiles and notes.
-6. **Interview and hire.** You interview and select, and we support offers, permits and onboarding as agreed.
+6. **Interview and hire.** You interview and select, provide the visa and ticket, and we prepare the candidate's papers and departure as agreed.
 
 ## Posting a job versus a recruitment search
 

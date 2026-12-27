@@ -4,7 +4,7 @@ keyword: riggers recruitment gcc
 title: Riggers Recruitment GCC: Certified Lifting Crews
 description: Riggers recruitment in the GCC explained: grades, lifting certificates, a yard test you can run, site approvals by country and what drives the hiring cost.
 h1: Riggers Recruitment in the GCC for Safe, Planned Lifts
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## What a rigger is trusted with
@@ -137,7 +137,7 @@ What does good look like? The area under the hook is clear without shouting. Sli
 
 ## How to brief us
 
-Send the project location, the heaviest load, the type of crane, the client's certification rule, the shift pattern and the number of people by grade. Add the start date and the month when numbers will drop. With this, HireStaff GCC can search for available riggers already in the region or recruit abroad, screen documents, arrange a trade test and coordinate the move. Work that needs a licence is carried out through licensed channels in the country concerned.
+Send the project location, the heaviest load, the type of crane, the client's certification rule, the shift pattern and the number of people by grade. Add the start date and the month when numbers will drop. With this, HireStaff GCC can search for riggers in Pakistan and other source countries, screen documents and arrange a trade test before you commit to a visa and ticket. Work that needs a licence is carried out through licensed channels in the country concerned.
 
 Related trades often travel with a rigging crew. Many employers add [scaffolders](/services/manpower-contract-staffing/scaffolders) and [safety officers](/services/manpower-contract-staffing/safety-officers) to the same request, especially for [oil and gas projects](/industries/oil-gas).
 

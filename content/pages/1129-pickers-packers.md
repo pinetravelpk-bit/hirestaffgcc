@@ -4,7 +4,7 @@ keyword: pickers and packers recruitment gcc
 title: Pickers and Packers Recruitment GCC for Order Peaks
 description: Pickers and packers recruitment in the GCC: set fair pick rates, test accuracy in 20 minutes, prepare for White Friday and Ramadan, and budget per order.
 h1: Pickers and Packers Recruitment in the GCC, Built on Accuracy
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The last hands to touch the order
@@ -135,7 +135,7 @@ Finally, tell the team what happens to their parcels. Read out a kind customer m
 
 Include lines per day, product type, picking method, system name, shift times, start date, expected peak and housing arrangement. If you are unsure about headcount, send your measurements and we will discuss the calculation with you.
 
-We search locally first, run the accuracy exercise, prepare short profiles and coordinate the legal steps with authorised partners. For intakes beyond twenty people, the [bulk manpower form](/employers/request-bulk-manpower) saves time.
+We search in Pakistan and other source countries, run the accuracy exercise online, prepare short profiles and give you the documents for the legal steps. For intakes beyond twenty people, the [bulk manpower form](/employers/request-bulk-manpower) saves time.
 
 ## Frequently asked questions
 

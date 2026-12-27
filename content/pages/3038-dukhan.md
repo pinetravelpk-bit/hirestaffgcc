@@ -4,7 +4,7 @@ keyword: staffing agency dukhan
 title: Staffing Agency Dukhan | Oilfield Town Staffing in Qatar
 description: Staffing advice for Dukhan's oilfield contractors, community services, solar sites and homes, including access permission, relief cover and transport.
 h1: Staffing Agency in Dukhan for Field Contractors, Town Services and Homes
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The far west of Qatar has its own staffing rules
@@ -120,7 +120,7 @@ Ask for a one-page plan with columns for candidate, document, pass, transport, r
 
 Check who is licensed to recruit or supply labour in Qatar, who signs each contract, how insurance works, who controls wage payments and what the replacement charge covers. Ask the agency to explain one case in which it could not send a person and what it did next.
 
-HireStaff GCC can coordinate lawful local and overseas recruitment through authorised partners when required. We do not have special power over QatarEnergy access, and we will not promise a pass. That honesty is important in a controlled town.
+HireStaff GCC recruits from Pakistan and other countries, and works with authorised partners when required. We do not have special power over QatarEnergy access, and we will not promise a pass. That honesty is important in a controlled town.
 
 ### Three ways to use a smaller team wisely
 

@@ -4,7 +4,7 @@ keyword: governesses recruitment gcc
 title: Governesses Recruitment GCC | Private Education at Home
 description: Hire a governess in the Gulf for languages, homework, manners and learning. Curriculum fit, sample lessons, degree checks, visas, contracts and cost factors.
 h1: Governesses Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Education that happens between the school bell and bedtime
@@ -101,7 +101,7 @@ Teaching inside a home sits between two sets of rules. In some Gulf systems, "pr
 
 Private tuition is also watched by education ministries. Several Gulf states restrict paid lessons outside licensed centres, and the UAE has a permit for private teachers. If your governess would teach other children for pay, she or he would need to look at those rules, and a household visa would not allow it.
 
-So the order is: agree the duties, ask a licensed partner which category fits, then confirm with the authority. That may be MOHRE, HRSD through Musaned, PAM, LMRA, or the Ministry of Labour in Qatar or Oman. HireStaff GCC coordinates this step, so nobody arrives on a permit that does not match the job.
+So the order is: agree the duties, ask a licensed partner which category fits, then confirm with the authority. That may be MOHRE, HRSD through Musaned, PAM, LMRA, or the Ministry of Labour in Qatar or Oman. HireStaff GCC checks this with you first, so nobody arrives on a permit that does not match the job.
 
 ## What affects the cost of hiring a governess in the GCC
 

@@ -4,7 +4,7 @@ keyword: electrician bahrain
 title: Electrician Bahrain: Recruit EWA-Licensed Trades
 description: Recruit an electrician in Bahrain for contracting, facilities or plant work. See how EWA wireman licences work, how to trade test, and which route fits.
 h1: Hire Electricians in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## If your lights are out tonight
@@ -117,7 +117,7 @@ No number here would be honest, so look at the levers: valid EWA licence, indust
 
 ## Send us the site, not only the number
 
-A useful request has six lines: type of site, voltage and systems, number and grade, licence needed on day one or later, shift pattern, housing. With that we search in Bahrain first, then abroad, run the test with your supervisor on the call and follow the permit and licence steps with you.
+A useful request has six lines: type of site, voltage and systems, number and grade, licence needed on day one or later, shift pattern, housing. With that we search abroad, run the test with your supervisor on the call and prepare the papers for the permit and licence steps you take.
 
 More detail on the trade is on the [electricians service page](/services/manpower-contract-staffing/electricians). Contractors may look at [engineering and MEP](/industries/engineering-mep), plant managers at [industrial maintenance](/industries/industrial-maintenance). If you also build across the causeway, compare [electricians in Saudi Arabia](/locations/saudi-arabia/services/electricians). General rules are on the [Bahrain page](/locations/bahrain). For crews, use [bulk manpower requests](/employers/request-bulk-manpower).
 

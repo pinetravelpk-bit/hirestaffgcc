@@ -4,7 +4,7 @@ keyword: maid kuwait
 title: Maid Kuwait: How Families Hire a Housemaid in 2026
 description: Need a maid in Kuwait? See who may sponsor, which countries are open, how the Sahel steps run, what each governorate needs and which papers to keep safe.
 h1: Hire a Maid in Kuwait: The National Guide for Families
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The short version for a busy household
@@ -32,7 +32,7 @@ The most common surprise is an old name. A maid who went home two years ago can 
 
 ## Which countries are open for a new maid?
 
-An Interior Ministry circular of 8 June 2026 limited fresh recruitment to ten countries. Press reports name South Africa, Benin, Senegal, Eritrea, Ethiopia, the Philippines, Sri Lanka, India, Vietnam and Nepal, with Senegal open for men only. Benin has since been reported as suspended, which shows how fast the list moves. Twenty-seven others were reported closed, some of them for women only.
+An Interior Ministry circular of 8 June 2026 limited fresh recruitment to ten countries. Press reports name South Africa, Benin, Senegal, Eritrea, Ethiopia, the Philippines, Sri Lanka, India, Vietnam and Nepal, with Senegal open for men only. Benin has since been reported as suspended, which shows how fast the list moves. Pakistan, where HireStaff GCC is based, is not among the ten, so for Kuwaiti homes we look in the approved countries. Twenty-seven others were reported closed, some of them for women only.
 
 Three practical points follow.
 

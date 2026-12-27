@@ -4,7 +4,7 @@ keyword: home healthcare staffing gcc
 title: Home Healthcare Staffing GCC | Field Nurses and Carers
 description: Staffing for home healthcare companies in the GCC. Field-ready nurses and carers, visit routes, lone-worker safety, supervision, licences and roster costs.
 h1: Home Healthcare Staffing in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## A hospital ward spread across a city
@@ -104,7 +104,7 @@ Overseas nurses need more preparation for this work than for hospitals. Many hav
 
 We suggest four extra weeks of induction: local geography and apps, Gulf family customs, documentation on a tablet, emergency numbers, and accompanied visits. Teach twenty Arabic phrases for pain, breathing, sleep and medicine.
 
-Verification, exams, medicals and permits proceed as for any health professional, with licensed partners in source countries where required. A nurse who already holds a local licence and knows the streets may be ready in a fraction of the time, so we search there first.
+Verification, exams, medicals and permits proceed as for any health professional, with licensed partners in source countries where required. A nurse who already holds a local licence and knows the streets may be ready in a fraction of the time, so tell us if you have such a person in reach before we start an overseas search.
 
 ## The economics, simply
 
@@ -126,7 +126,7 @@ Mark the end of the month with a short visit to one family together, and ask the
 
 To begin, give us the city and zones, number of active patients by type, planned growth, shift lengths, transport arrangements, software and licence status. Mention patients who are hard to cover, for example a heavy lift on the fourth floor or a night shift far from town.
 
-We'll propose which roles to recruit locally, which to source abroad and which to cover through [temporary staffing](/services/manpower-contract-staffing/temporary-staffing) for now. More on the sector is on the [home healthcare industry](/industries/home-healthcare) page. If you're ready, [send your zone plan](/employers/request-staff).
+We'll propose which roles to bring from abroad, which you should fill from your own city, and which to cover through [temporary staffing](/services/manpower-contract-staffing/temporary-staffing) for now. More on the sector is on the [home healthcare industry](/industries/home-healthcare) page. If you're ready, [send your zone plan](/employers/request-staff).
 
 ## Frequently asked questions
 

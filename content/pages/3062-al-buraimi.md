@@ -4,7 +4,7 @@ keyword: staffing agency al buraimi
 title: Staffing Agency Al Buraimi: Hiring on the Oman-UAE Border
 description: Border hiring in Al Buraimi: which country's permit applies, staff for trade, transport, rail projects, schools and homes, plus a checklist for employers.
 h1: Staffing Agency in Al Buraimi for Cross-Border Trade, Industry and Homes
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Two cities, one oasis, two labour laws
@@ -115,7 +115,7 @@ Step nine sounds dull. In a town where people cross a frontier for groceries, it
 
 ## Services from HireStaff GCC on both sides of the line
 
-We work across the Gulf, including [Oman](/locations/oman) and [Al Ain](/locations/uae/al-ain), so we can tell you early if your plan mixes two systems. We help you define roles, search locally, test candidates and prepare files. When labour supply or domestic placement requires a licence, a licensed partner in the right country carries it out.
+We work across the Gulf, including [Oman](/locations/oman) and [Al Ain](/locations/uae/al-ain), so we can tell you early if your plan mixes two systems. We help you define roles, search in Pakistan and other countries, test candidates and prepare files. When labour supply or domestic placement requires a licence, a licensed partner in the right country carries it out.
 
 Companies preparing for the new zone or rail contracts can discuss phased recruitment. A sensible order is safety and survey first, then foremen, then crews. For a small team or a whole project, begin with a [consultation](/employers/book-a-consultation), and have your commercial registration and work locations at hand.
 

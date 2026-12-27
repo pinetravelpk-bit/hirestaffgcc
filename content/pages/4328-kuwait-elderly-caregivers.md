@@ -4,7 +4,7 @@ keyword: caregiver kuwait
 title: Caregiver Kuwait: Care for Elderly Parents at Home
 description: Find a caregiver in Kuwait for an older parent. See what state home visits offer, who sponsors the carer, how to cover nights and where a nurse must step in.
 h1: Hiring a Caregiver in Kuwait for an Elderly Parent
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Three layers of help for an older person in Kuwait
@@ -59,7 +59,7 @@ Often a son sponsors the caregiver on his own file. Then the address matters. If
 
 If brothers and sisters share the cost, choose one who signs, one who pays and one who answers the phone. It can be the same person. It cannot be all five.
 
-New recruits must come from the list of approved countries. The licensed domestic labour office handles visa, medical test and the six-month guarantee. A caregiver who has just finished with another family in Kuwait, because the parent died, may be the finest candidate you ever meet. She knows the hospitals, the dialect and grief. Transfer her properly and give her a week of rest before she starts.
+New recruits must come from the list of approved countries. As reported, Pakistan is not on that list, so we search for Kuwait in the countries that are. The licensed domestic labour office handles visa, medical test and the six-month guarantee. A caregiver who has just finished with another family in Kuwait, because the parent died, may be the finest candidate you ever meet. She knows the hospitals, the dialect and grief. Transfer her properly and give her a week of rest before she starts.
 
 ## One person cannot be day and night
 

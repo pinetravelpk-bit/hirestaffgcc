@@ -4,7 +4,7 @@ keyword: hirestaffgcc contact
 title: Contact HireStaff GCC | Get in Touch with Our Team
 description: Contact HireStaff GCC for staff requests, quotes, job applications, partnerships and support. Choose the right form and reach the right team quickly.
 h1: Contact HireStaff GCC
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## How to reach us
@@ -146,7 +146,7 @@ Forms are picked up on the next working day. Response times depend on the enquir
 
 ### Can I visit your office?
 
-Please contact us through the forms first so we can arrange the right meeting with the right team.
+We are based in Pakistan and have no office in the Gulf. Employers and families in the GCC work with us by phone, WhatsApp and video. Send a form first and we will arrange a call with the right person.
 
 ### How do I follow up on an existing request?
 

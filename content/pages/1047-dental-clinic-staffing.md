@@ -4,7 +4,7 @@ keyword: dental clinic staffing gcc
 title: Dental Clinic Staffing GCC | Dentists, Nurses, Hygiene
 description: Staff a dental clinic in the GCC chair by chair. Dental nurses, hygienists, sterilisation, treatment coordinators, reception, licences and a weekly team plan.
 h1: Dental Clinic Staffing in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Count hands per chair
@@ -137,7 +137,7 @@ Hiring costs, such as verification, permits and search, are the clinic's respons
 
 Send us the number of chairs, opening hours, services, present team and what frustrates you most. The final point often shows the real vacancy. An owner who asks for a third dentist may need a coordinator and a second autoclave.
 
-We search for people who already work in dental settings in your country, and for overseas candidates when the regulator accepts their training. Nurses and sterilisation staff are tested as described above, by video if they're abroad. We tell you what each candidate can do now, and what they'd need three months to learn.
+We search in Pakistan and other countries for people who already work in dental settings and whose training your regulator accepts. Nurses and sterilisation staff are tested as described above, by video if they're abroad. We tell you what each candidate can do now, and what they'd need three months to learn.
 
 Read more about the [dental clinics sector](/industries/dental-clinics), or [send your chair plan](/employers/request-staff) and we'll respond with a suggested team.
 

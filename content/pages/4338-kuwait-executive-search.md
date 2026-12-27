@@ -4,7 +4,7 @@ keyword: executive search kuwait
 title: Executive Search Kuwait: Headhunters for Senior Roles
 description: Executive search in Kuwait for family groups, banks, investment firms and oil contractors. Discretion, regulator approval, owner fit, offers and handover.
 h1: Executive Search in Kuwait: Finding Leaders in a Market Where Everyone Talks
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## A phone call that must not be overheard
@@ -137,7 +137,7 @@ If the start falls into Ramadan, use the evenings. Visits after iftar open more 
 
 ## How HireStaff GCC works on senior mandates
 
-We take on searches for general managers, finance, commercial, operations and technical leaders for companies in Kuwait. We agree the brief with the decision makers in person or by call, limit the circle, and report plainly. We do not claim to place board members at will, to influence a regulator or to know "everybody".
+We take on searches for general managers, finance, commercial, operations and technical leaders for companies in Kuwait. We agree the brief with the decision makers by call, limit the circle, and report plainly. We do not claim to place board members at will, to influence a regulator or to know "everybody".
 
 You may want to compare how the work is done elsewhere in the region: [executive search in Saudi Arabia](/locations/saudi-arabia/services/executive-search) and [executive search in the UAE](/locations/uae/services/executive-search) face other rules. The basics of the method are on the [executive search service page](/services/corporate-recruitment/executive-search). For finance roles, see [banking and finance employers](/industries/banking-finance), and for general labour facts the [Kuwait overview](/locations/kuwait).
 

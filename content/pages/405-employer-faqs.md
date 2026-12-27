@@ -4,7 +4,7 @@ keyword: employer recruitment frequently asked questions gcc
 title: Employer Recruitment FAQs GCC | Staffing Agency Questions
 description: Employer recruitment FAQs for the GCC: what to ask a staffing agency, how long recruitment takes, costs, permits, nationalisation and guarantees.
 h1: Employer FAQs
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Answers to the questions employers ask most
@@ -49,7 +49,7 @@ A clear brief, a decision maker, timely interview slots and feedback, company do
 
 ### Can I hire a candidate I found myself through you?
 
-Yes. We can manage screening, offers, permits and onboarding for candidates you identify, under terms agreed for that service.
+Yes. We can manage screening, offers and document preparation for candidates you identify, under terms agreed for that service. The visa and ticket stay with you.
 
 
 

@@ -4,7 +4,7 @@ keyword: delivery drivers recruitment gcc
 title: Delivery Drivers Recruitment GCC: Bike, Car and Van
 description: Delivery drivers recruitment in the GCC: licences and rider permits, summer bike rules, road tests, route planning, fair pay per drop and full hiring costs.
 h1: Delivery Drivers Recruitment in the GCC for Food, Parcels and Retail
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Which wheels, which promise?
@@ -128,7 +128,7 @@ Keep a small card in every vehicle with emergency numbers, the accident procedur
 
 ## What we need from you
 
-Describe the vehicle, area, working hours, orders per day, average distance, licence category, languages and payment model. Mention whether parking and housing are available. We source candidates, check documents, set up road tests and guide the permit stages with licensed partners in your country. Online shops can find sector advice on our [e-commerce page](/industries/e-commerce), and restaurants on [restaurants and cafes](/industries/restaurants-cafes). To begin, [request staff](/employers/request-staff).
+Describe the vehicle, area, working hours, orders per day, average distance, licence category, languages and payment model. Mention whether parking and housing are available. We source candidates, check documents, set up road tests in the home country and explain which licence and permit stages you will handle after arrival. Online shops can find sector advice on our [e-commerce page](/industries/e-commerce), and restaurants on [restaurants and cafes](/industries/restaurants-cafes). To begin, [request staff](/employers/request-staff).
 
 ## Frequently asked questions
 

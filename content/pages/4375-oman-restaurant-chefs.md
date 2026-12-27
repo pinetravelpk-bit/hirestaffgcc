@@ -4,7 +4,7 @@ keyword: restaurant chef oman
 title: Restaurant Chef Oman | Hire Chefs for Cafes and Kitchens
 description: Hiring a restaurant chef in Oman: permit status of cooking titles, health cards, kitchen brigades by concept, a paid trial shift and Omani kitchen talent.
 h1: Hire a Restaurant Chef in Oman: Permits, Brigades and Trials
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## First the title, then the tasting
@@ -139,7 +139,7 @@ Do not promise a partnership to a foreign chef lightly. Company shares, investor
 
 ## What we do for restaurants
 
-HireStaff GCC checks the title situation, searches among resident chefs and Omani talent, and prepares trial shifts with a score sheet. Recruitment from abroad runs through licensed offices when it is open. For group openings we can prepare the complete brigade plan. See [restaurant chefs in the region](/services/hospitality-retail-staffing/restaurant-chefs), [restaurants and cafés as employers](/industries/restaurants-cafes) and [hotel staff in Oman](/locations/oman/services/hotel-staff). National rules are summarised under [Oman](/locations/oman). When you know your concept, covers and opening month, [get a staffing quote](/employers/get-a-staffing-quote).
+HireStaff GCC checks the title situation, searches abroad for the chefs you may bring in, and prepares filmed cooking trials with a score sheet. Recruitment from abroad runs through licensed offices when it is open. For group openings we can prepare the complete brigade plan. See [restaurant chefs in the region](/services/hospitality-retail-staffing/restaurant-chefs), [restaurants and cafés as employers](/industries/restaurants-cafes) and [hotel staff in Oman](/locations/oman/services/hotel-staff). National rules are summarised under [Oman](/locations/oman). When you know your concept, covers and opening month, [get a staffing quote](/employers/get-a-staffing-quote).
 
 ## Frequently asked questions
 

@@ -4,7 +4,7 @@ keyword: hirestaffgcc candidate screening
 title: Candidate Screening | HireStaff GCC Staff Screening Process
 description: The HireStaff GCC staff screening process: interviews, skills and trade tests, language checks, credential and reference verification, and suitability checks.
 h1: Quality Screening
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## How we screen every candidate
@@ -54,7 +54,7 @@ The depth and focus of screening change with the type of placement.
 
 ### Household staff
 
-Placing someone in a family home calls for particular care. We focus on references from previous households, experience with the specific duties (childcare, cooking, elderly care), temperament, honesty and the candidate's own expectations about the household, working hours, rest days and living arrangements. Families interview shortlisted candidates, in person or by video, and we help them ask the right questions. Screening is carried out within the licensed domestic channel of each country.
+Placing someone in a family home calls for particular care. We focus on references from previous households, experience with the specific duties (childcare, cooking, elderly care), temperament, honesty and the candidate's own expectations about the household, working hours, rest days and living arrangements. Families interview shortlisted candidates by video, and we help them ask the right questions. Screening is carried out within the licensed domestic channel of each country.
 
 ### Healthcare professionals
 

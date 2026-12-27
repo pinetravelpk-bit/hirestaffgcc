@@ -4,7 +4,7 @@ keyword: hotel staffing agency saudi arabia
 title: Hotel Staffing Agency Saudi Arabia: Quotas and Hiring
 description: How a hotel staffing agency in Saudi Arabia plans your team: the 45% Saudi rate from January 2027, reserved jobs, resort regions and seasonal contracts.
 h1: Hotel Staffing Agency for Saudi Arabia: Planning Your Team
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Two percentages now shape every Saudi hotel team
@@ -131,7 +131,7 @@ Six months before opening, the Saudi trainees should already be working in a sis
 
 ## What to bring to the first call
 
-A room count, outlets, opening date or present gaps, a list of staff by job title and nationality for each licence, and your housing address. We will mark the reserved posts, calculate the gap and propose which jobs to fill with Saudi trainees, local transfers and overseas recruits. Leaders can be searched separately through [executive search in Saudi Arabia](/locations/saudi-arabia/services/executive-search).
+A room count, outlets, opening date or present gaps, a list of staff by job title and nationality for each licence, and your housing address. We will mark the reserved posts, calculate the gap and propose which jobs to fill with Saudi trainees, which by local transfer, and which with people we recruit abroad. Leaders can be searched separately through [executive search in Saudi Arabia](/locations/saudi-arabia/services/executive-search).
 
 More reading: [hotel staff roles](/services/hospitality-retail-staffing/hotel-staff), [hotels and resorts](/industries/hotels-resorts) and [the Saudi labour market](/locations/saudi-arabia). To begin, [book a consultation](/employers/book-a-consultation).
 

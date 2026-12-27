@@ -4,7 +4,7 @@ keyword: driver bahrain
 title: Driver Bahrain: Hire a Personal or Family Driver
 description: Hire a driver in Bahrain for family or executive trips. Understand household and company permits, Bahraini licence rules, causeway limits and fair hours.
 h1: Hire a Personal Driver in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Two permits, one steering wheel
@@ -122,7 +122,7 @@ Think also about the years ahead. Children grow up, a new school opens nearer to
 
 ## Work with us on your next driver
 
-Tell us the number of people, the usual times, the vehicle and any trips beyond Bahrain. We search among drivers with a local or convertible licence, call past employers, check papers and organise the road test. Household cases go through LMRA-licensed agencies, and company cases through your own commercial permit.
+Tell us the number of people, the usual times, the vehicle and any trips beyond Bahrain. We search among drivers whose licence can be converted, call past employers, check papers and organise a filmed road test. Household cases go through LMRA-licensed agencies, and company cases through your own commercial permit.
 
 You can compare types of driver on the [service page](/services/domestic-household-staffing/personal-drivers), read about [recruitment in Bahrain](/locations/bahrain), and then [send your weekly trip plan](/employers/request-staff).
 

@@ -4,7 +4,7 @@ keyword: driver kuwait
 title: Driver Kuwait: Hire a Private Driver, Licence First
 description: Hire a private driver in Kuwait the right way: Article 20 or 18, the December 2026 licence news, one-driver limits, regional routes and an accident plan.
 h1: Hire a Private Driver in Kuwait: Permits, Licences and Real Routes
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## One question decides everything: whose driver is this?
@@ -131,7 +131,7 @@ Then decide which half of the day your driver works. School at nine and a gather
 
 **Local transfer:** allowance check, licence check, road test, two references, release by the sponsor, registered transfer, insurance update for the car, one week of accompanied trips.
 
-**From abroad:** allowance check, approved country check, interview and driving history, contract, visa, medical, residence, learner stage, tests, then accompanied trips. The tests are the uncertain part, and he may fail once. Have a plan for the months between.
+**From abroad:** allowance check, approved country check (Pakistan is not on the reported list), interview and driving history, contract, visa, medical, residence, learner stage, tests, then accompanied trips. The tests are the uncertain part, and he may fail once. Have a plan for the months between.
 
 HireStaff GCC finds and assesses drivers and explains which route fits. The legal recruitment of a household driver goes through a licensed domestic labour office, while company drivers are hired on the employer's own file or supplied by a licensed firm.
 

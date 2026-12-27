@@ -4,7 +4,7 @@ keyword: it support qatar
 title: IT Support in Qatar: Hire Technicians or Use a Provider
 description: Need IT support in Qatar? Compare your own technician, on-site contract staff and a managed provider, with practical tests, coverage maps and access rules.
 h1: IT Support in Qatar: Hiring Technicians for Your Own Team
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Provider or person?
@@ -146,7 +146,7 @@ In week two the newcomer shadows calls and meets the ten loudest users. In week 
 
 ## Working with HireStaff GCC
 
-Tell us about sites, user numbers, systems, hours and what went wrong last time. We define the level, search residents and nationals first, arrange the practical test and check papers. Where a supplied technician is better, a licensed partner employs the person.
+Tell us about sites, user numbers, systems, hours and what went wrong last time. We define the level, search in Pakistan and other countries, arrange the practical test online and check papers. Where a supplied technician is better, a licensed partner employs the person.
 
 Read the [IT support staff service](/services/corporate-recruitment/it-support-staff) for the role across the region, or go one level up to [network engineers](/services/corporate-recruitment/network-engineers). Other employers in this field are covered under [technology and software](/industries/technology-software). For all roles in the country, start at [Qatar](/locations/qatar), then [request staff](/employers/request-staff).
 

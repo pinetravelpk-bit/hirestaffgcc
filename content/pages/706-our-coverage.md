@@ -4,12 +4,12 @@ keyword: hirestaffgcc service areas
 title: Our Coverage | HireStaff GCC Countries and Service Areas
 description: HireStaff GCC service areas: the six GCC countries and key cities we cover, the services available in each, and how we recruit for remote and industrial sites.
 h1: Our Coverage
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## Recruitment across the whole Gulf
 
-> **Quick answer:** HireStaff GCC covers all six Gulf Cooperation Council countries: the United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain. Within them we serve major cities such as Dubai, Abu Dhabi, Sharjah, Riyadh, Jeddah, Dammam, Doha, Lusail, Kuwait City, Salmiya, Muscat, Sohar, Salalah, Manama and Riffa, as well as industrial cities, project sites and remote locations. Services in each country are delivered in line with local licensing rules.
+> **Quick answer:** HireStaff GCC covers all six Gulf Cooperation Council countries: the United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain. Within them we serve major cities such as Dubai, Abu Dhabi, Sharjah, Riyadh, Jeddah, Dammam, Doha, Lusail, Kuwait City, Salmiya, Muscat, Sohar, Salalah, Manama and Riffa, as well as industrial cities, project sites and remote locations. We do this from Pakistan, without an office in the Gulf: we recruit from Pakistan and other countries, and the employer provides the visa and air ticket under the rules of its own country.
 
 The GCC is a single region in many ways, but each country has its own labour laws, regulators, nationalisation policies and hiring practices. Our coverage combines regional reach with country-specific knowledge, so employers and families get the right service wherever they are.
 

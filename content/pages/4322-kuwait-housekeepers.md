@@ -4,7 +4,7 @@ keyword: housekeeper kuwait
 title: Housekeeper Kuwait: Lead and Run a Large Family Home
 description: Hire a housekeeper in Kuwait who leads the maids, runs stores and opens the chalet. See permits, staffing limits, trial tasks and the right home for the role.
 h1: Hiring a Housekeeper in Kuwait for a Villa, Chalet or Family Compound
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Do you need another pair of hands or a head?
@@ -92,7 +92,7 @@ Decide on money early. Many employers use a prepaid card with a weekly limit in 
 
 **From hotels in Kuwait.** Room supervisors bring standards, speed and inspection habits. Remember that their residence is in a different category. Whether a move from a company permit to a household one is possible at that time is a question for the authorities, so ask before you negotiate.
 
-**From abroad.** Only source countries on the Interior Ministry's approved list can be used for new domestic recruits, ten of them according to reports in June 2026. Some of these have a long hotel tradition, others mostly send general helpers. Look at the CV, not the flag.
+**From abroad.** Only source countries on the Interior Ministry's approved list can be used for new domestic recruits, ten of them according to reports in June 2026. Pakistan is not one of the ten, so our search for Kuwaiti homes runs in the approved countries, not at our own base. Some of these have a long hotel tradition, others mostly send general helpers. Look at the CV, not the flag.
 
 HireStaff GCC searches, screens and presents housekeepers. The recruitment contract, visa and guarantee for a household worker are handled through a licensed domestic labour office. We do not run a pool of housekeepers on our own permit.
 

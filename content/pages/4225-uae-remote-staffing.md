@@ -4,7 +4,7 @@ keyword: remote staffing uae
 title: Remote Staffing UAE: Hire Remote Staff Here or Abroad
 description: Remote staffing in the UAE explained for employers. Compare home workers inside the country with teams abroad, and see permits, data, tax and work week rules.
 h1: Remote Staffing for UAE Companies: People at Home, People Abroad
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## First question: which side of the border is the laptop on?
@@ -133,7 +133,7 @@ If you expect a team of ten or more abroad, read about [offshore staffing](/serv
 
 ## Start with one task list
 
-Write down everything the role does in a week. Mark each line: needs hands here, needs Arabic, contains sensitive data, can wait until tomorrow. With this list we can tell you if you should hire a home-based person in the country, someone abroad, or split the role in two.
+Write down everything the role does in a week. Mark each line: needs hands here, needs Arabic, contains sensitive data, can wait until tomorrow. With this list we can tell you if a remote person abroad fits, if you should hire someone in the country yourself, or if the role splits in two.
 
 See the general [remote staffing service](/services/manpower-contract-staffing/remote-staffing), and the [UAE page](/locations/uae) for hiring law. If you'd like to talk it through, [book a consultation](/employers/book-a-consultation).
 

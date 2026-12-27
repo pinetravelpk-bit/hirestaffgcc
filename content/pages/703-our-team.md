@@ -4,7 +4,7 @@ keyword: hirestaffgcc team
 title: Our Team | HireStaff GCC Recruiters and Specialists
 description: Meet the HireStaff GCC team structure: sector recruiters, sourcing, screening, compliance, client service and candidate care across the six GCC countries.
 h1: Our Team
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## The people behind every placement
@@ -49,7 +49,7 @@ Candidate care staff support people through the process: answering questions, ex
 
 ## How the team works together on an assignment
 
-Consider a hotel preparing to open. The client service lead agrees the opening timeline, headcount by department and packages with the hotel. Hospitality recruiters translate each department's needs into role briefs and assessment plans. Sourcing specialists run campaigns in the country and with licensed partners in source countries. The screening team interviews candidates and runs practical tests for chefs, service staff and housekeeping. Compliance specialists check permit availability, nationalisation targets and contract formats before offers go out. Candidate care staff guide hundreds of new hires through documents, medicals, visas and travel. Throughout, the hotel deals mainly with one contact, who reports progress against the opening plan.
+Consider a hotel preparing to open. The client service lead agrees the opening timeline, headcount by department and packages with the hotel. Hospitality recruiters translate each department's needs into role briefs and assessment plans. Sourcing specialists run campaigns in Pakistan and with licensed partners in other source countries. The screening team interviews candidates and runs practical tests for chefs, service staff and housekeeping. Compliance specialists check permit availability, nationalisation targets and contract formats before offers go out. Candidate care staff guide hundreds of new hires through documents, medicals, visas and travel. Throughout, the hotel deals mainly with one contact, who reports progress against the opening plan.
 
 A family looking for a nanny sees a smaller version of the same teamwork. A household recruiter listens to the family's needs, sourcing finds suitable candidates through the licensed domestic channel, screening checks references and childcare experience, compliance confirms the correct contract and process, and candidate care helps the nanny prepare for arrival.
 
@@ -212,7 +212,7 @@ Working hours follow local practice in each country, and urgent matters are hand
 
 ### Can the team visit our site?
 
-Yes, where useful, to understand roles and working conditions.
+Our team works from Pakistan, so we do this by video. A walk through the workplace on a call helps us understand the role and the working conditions.
 
 ### Who handles technology recruitment?
 

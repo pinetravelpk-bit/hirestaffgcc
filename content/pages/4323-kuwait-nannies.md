@@ -4,7 +4,7 @@ keyword: nanny kuwait
 title: Nanny Kuwait: Hire Childcare That Fits Family Life Here
 description: Looking for a nanny in Kuwait? Compare a nanny with a licensed nursery, learn the sponsorship rules, plan by your child's age and run a safe trial at home.
 h1: Finding a Nanny in Kuwait: A Parent's Guide
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## What parents in Kuwait should decide first
@@ -44,7 +44,7 @@ Expatriate couples in Mangaf or Salmiya have another version of the puzzle. The 
 ## The legal route in five moves
 
 1. **Eligibility.** Sahel shows whether you can add a domestic worker.
-2. **Source.** New recruits from abroad must come from a country on the Interior Ministry's approved list. It had ten names in June 2026 and can be revised.
+2. **Source.** New recruits from abroad must come from a country on the Interior Ministry's approved list. It had ten names in June 2026 and can be revised. Pakistan is not among them, so we look for nannies for Kuwait in the approved countries instead.
 3. **Contract.** Use the official domestic contract and attach your own childcare sheet: ages, hours, night duties, outings, screens, swimming.
 4. **Health.** The entry medical protects your children as well as her. Add a talk with your paediatrician about vaccinations such as whooping cough and flu.
 5. **Residence.** Fingerprints, insurance and the Article 20 stamp. Until the file is in your name, she may not work for you, even "just to get to know the baby".

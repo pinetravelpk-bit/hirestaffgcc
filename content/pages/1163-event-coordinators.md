@@ -4,7 +4,7 @@ keyword: event coordinators recruitment gcc
 title: Event Coordinators Recruitment GCC | HireStaff GCC
 description: Hire event coordinators in the GCC who control budgets, permits, suppliers and show days. Inbox test, permit knowledge, contract options and cost explained.
 h1: Event Coordinators Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The person with the running order
@@ -165,4 +165,4 @@ Ask what the candidate did in each picture and what went wrong that day. Request
 
 ## Which date keeps you awake?
 
-Give us the event date, city, guest number and what is still open. If time is short, we will look for people who are already in the country and free. If you are planning ahead for next season, [book a consultation](/employers/book-a-consultation) and build the team calmly. More on this field is available on our [events and exhibitions](/industries/events-exhibitions) page.
+Give us the event date, city, guest number and what is still open. If time is short, an overseas hire will not arrive for the event, and we will tell you so at once. If you are planning ahead for next season, [book a consultation](/employers/book-a-consultation) and build the team calmly. More on this field is available on our [events and exhibitions](/industries/events-exhibitions) page.

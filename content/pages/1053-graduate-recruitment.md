@@ -4,7 +4,7 @@ keyword: graduate recruitment gcc
 title: Graduate Recruitment GCC | Trainee Programmes That Work
 description: Plan graduate recruitment in the GCC: campus calendar, national programmes, fair selection, useful rotations, mentors and keeping graduates after year two.
 h1: Graduate Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Hire for who they'll be in three years
@@ -134,7 +134,7 @@ Start small. Six graduates who are well looked after will bring you sixty applic
 
 ## What HireStaff GCC can take off your desk
 
-You can hand over the entire intake or only parts of it. We can write role descriptions in clear language, contact universities and colleges, collect applications, run online tasks, organise assessment days, arrange interviews and keep candidates informed. We check degrees and eligibility for national programmes, and help with permits for graduates who need them.
+You can hand over the entire intake or only parts of it. We can write role descriptions in clear language, contact universities and colleges, collect applications, run online tasks, organise assessment days, arrange interviews and keep candidates informed. We check degrees and eligibility, and tell you which papers a graduate from abroad will need for the permit you apply for.
 
 You keep the final choice, because the graduates will live with your managers and not with us. We'll be frank if your programme promises more than it can deliver, or if two good permanent hires would solve your problem better. Related reading: [skills assessments](/services/hr-workforce-solutions/skills-assessments) and [middle management recruitment](/services/corporate-recruitment/middle-management-recruitment) for the managers who'll guide them.
 

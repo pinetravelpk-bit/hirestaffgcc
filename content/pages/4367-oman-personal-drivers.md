@@ -4,7 +4,7 @@ keyword: private driver oman
 title: Private Driver Oman | Family Driver or Omani Chauffeur?
 description: Hire a private driver in Oman: why families may sponsor one and companies mostly may not, plus long-road rules, licences, borders and a fair trip log.
 h1: Private Driver in Oman: Family Driver Rules and Hiring Steps
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Family yes, company usually no
@@ -113,7 +113,7 @@ A rule of thumb from daily practice: if you need fewer than ten trips a week, a 
 
 ## What HireStaff GCC does here
 
-We separate family posts from business posts on day one, look for Omani and resident candidates before anyone boards a plane, and check licence and references. Household recruitment from abroad runs through licensed offices. Businesses that need vehicles moved legally should read about [transport and fleet employers](/industries/transportation-fleet) and hire Omani drivers with proper training. For wider background see [personal drivers in the Gulf](/services/domestic-household-staffing/personal-drivers) and [working with us in Oman](/locations/oman). When you know your weekly trips, [ask for a staffing quote](/employers/get-a-staffing-quote).
+We separate family posts from business posts on day one, check that the title is open before anyone boards a plane, and check licence and references. Household recruitment from abroad runs through licensed offices. Businesses that need vehicles moved legally should read about [transport and fleet employers](/industries/transportation-fleet) and hire Omani drivers with proper training. For wider background see [personal drivers in the Gulf](/services/domestic-household-staffing/personal-drivers) and [working with us in Oman](/locations/oman). When you know your weekly trips, [ask for a staffing quote](/employers/get-a-staffing-quote).
 
 ## Frequently asked questions
 

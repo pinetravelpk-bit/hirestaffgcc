@@ -4,7 +4,7 @@ keyword: bulk recruitment oman
 title: Bulk Recruitment Oman | Hire 30 to 500 People in Waves
 description: Bulk recruitment in Oman explained with a worked permit budget, a wave plan for Duqm and Sohar, Omani cohort hiring, arrival days and the 2027 calendar.
 h1: Bulk Recruitment in Oman, Planned in Waves
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Start with arithmetic, not adverts
@@ -143,7 +143,7 @@ Sometimes a smaller team over a longer season is cheaper than a big one. Sometim
 
 ## Bring us the list while it is still ugly
 
-A rough spreadsheet with question marks is the best moment to talk. HireStaff GCC sorts the three columns with you, plans selection days and coordinates licensed offices for arrivals from abroad. How we handle large groups in general is on the [bulk recruitment page](/services/corporate-recruitment/bulk-recruitment). For the rest of the sultanate, see [Oman](/locations/oman). When you have titles, numbers and a location, use the [bulk manpower form](/employers/request-bulk-manpower).
+A rough spreadsheet with question marks is the best moment to talk. HireStaff GCC sorts the three columns with you, plans selection days in the source country and prepares people for the visas and tickets you provide. How we handle large groups in general is on the [bulk recruitment page](/services/corporate-recruitment/bulk-recruitment). For the rest of the sultanate, see [Oman](/locations/oman). When you have titles, numbers and a location, use the [bulk manpower form](/employers/request-bulk-manpower).
 
 ## Frequently asked questions
 

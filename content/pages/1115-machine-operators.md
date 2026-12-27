@@ -4,7 +4,7 @@ keyword: machine operators recruitment gcc
 title: Machine Operators Recruitment GCC: CNC to Packing
 description: How to hire machine operators in the GCC by machine type, with test pieces, interview prompts, guarding and lockout checks, shift cover and cost factors.
 h1: Machine Operators Recruitment in the GCC by Machine Type
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Name the machine before you name the job
@@ -127,7 +127,7 @@ A strong brief fits on one page. Include:
 - One recent quality problem you want solved
 - Housing, transport and contract length
 
-HireStaff GCC then looks for matching people in the region and abroad, checks experience, arranges the practical test and supports the permit steps through properly authorised channels. Permanent roles are often handled with our [permanent recruitment](/services/corporate-recruitment/permanent-recruitment) approach, while peaks suit supplied staff.
+HireStaff GCC then looks for matching people in Pakistan and abroad, checks experience, arranges the practical test and prepares the papers you need for the permit. Permanent roles are often handled with our [permanent recruitment](/services/corporate-recruitment/permanent-recruitment) approach, while peaks suit supplied staff.
 
 Think about who will keep the equipment healthy too. A small team of [maintenance technicians](/services/manpower-contract-staffing/maintenance-technicians) gives operators someone to call before a small vibration becomes a broken spindle. If you are building a complete line, our [factory workers](/services/manpower-contract-staffing/factory-workers) page covers feeders, packers and general hands. You can [submit your job requirements](/employers/submit-job-requirements) in one form for all three.
 

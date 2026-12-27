@@ -4,7 +4,7 @@ keyword: remote staffing kuwait
 title: Remote Staffing Kuwait: Home, Branch or Abroad?
 description: Remote staffing in Kuwait: who may work from home, how people abroad can be engaged, which tasks travel well, and how hours, exit permits and data fit in.
 h1: Remote Staffing in Kuwait: Working From Home, From Jahra or From Abroad
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Where will the person sit?
@@ -131,7 +131,7 @@ For office tasks that need presence, a local [administrative assistant in Kuwait
 
 ## What we can set up with you
 
-We define the tasks that can travel, search in Kuwait or abroad, test candidates with real work and arrange the engagement with a suitable partner. You decide who joins.
+We define the tasks that can travel, search abroad, test candidates with real work and arrange the engagement with a suitable partner. You decide who joins.
 
 More on methods and roles is on the [remote staffing service page](/services/manpower-contract-staffing/remote-staffing). Online shops might like [e-commerce staffing](/industries/e-commerce), and employers new to the country should start at the [Kuwait page](/locations/kuwait). To talk about your case, [book a consultation](/employers/book-a-consultation).
 

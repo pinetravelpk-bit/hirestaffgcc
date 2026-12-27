@@ -4,7 +4,7 @@ keyword: staffing agency muharraq
 title: Staffing Agency Muharraq: Airport, Heritage and Homes
 description: Recruit in Muharraq, Bahrain: aviation services, hospital and campus posts in Busaiteen, heritage cafes, sweet makers and family homes, with LMRA pointers.
 h1: Staffing Agency in Muharraq for Aviation, Healthcare, Heritage and Homes
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## An island that never fully sleeps
@@ -117,7 +117,7 @@ Read it aloud. If it takes longer than a minute, shorten it. Candidates decide q
 
 ## Where HireStaff GCC can help
 
-We recruit for aviation support, healthcare, education, hospitality, retail and homes across [Bahrain](/locations/bahrain). From Muharraq we usually need the pass or licence requirement first, as it decides who can apply. We then look at Bahrainis, at expatriates in the kingdom who can change employer under LMRA rules, and at overseas candidates when there is time.
+We recruit for aviation support, healthcare, education, hospitality, retail and homes across [Bahrain](/locations/bahrain). From Muharraq we usually need the pass or licence requirement first, as it decides who can apply. We then look at candidates in Pakistan and other countries, and tell you when a Bahraini, or an expatriate who can change employer under LMRA rules, would be the quicker answer.
 
 Manpower supply and domestic placements are completed by agencies with the proper LMRA licence. You stay in control of the choice. For companies that prefer to compare options first, the [recruitment packages](/employers/recruitment-packages) page explains different ways to work together, and our team can answer questions on roles with unusual hours.
 

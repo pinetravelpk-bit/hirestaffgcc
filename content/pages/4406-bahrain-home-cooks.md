@@ -4,7 +4,7 @@ keyword: home cook bahrain
 title: Home Cook Bahrain: Hire Someone for Family Meals
 description: Hire a home cook in Bahrain for everyday family food. Learn which permit title to ask for, how to run a cooking trial, and how to plan Ramadan kitchens.
 h1: Hire a Home Cook in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Lunch is the real test
@@ -121,7 +121,7 @@ Finally, taste together. Once a month, sit down with the cook over one dish that
 
 ## How we help, and where the limits are
 
-HireStaff GCC recruits cooks who become part of a household. We ask for a week of your meals, check past families, arrange trials and explain the household permit. LMRA-licensed offices complete the paperwork. We do not deliver meals, and we do not send cooks for single evenings.
+HireStaff GCC recruits cooks who become part of a household. We ask for a week of your meals, check past families, arrange cooking trials by video and explain the household permit. LMRA-licensed offices complete the paperwork. We do not deliver meals, and we do not send cooks for single evenings.
 
 Learn more about duties on the [home cooks service page](/services/domestic-household-staffing/home-cooks) and about the country on our [Bahrain page](/locations/bahrain). If your cook will feed staff or paying guests, see [catering and food services](/industries/catering-food-services), because business rules apply. Otherwise, [send us your seven usual dinners](/employers/request-staff) and we will take it from there.
 

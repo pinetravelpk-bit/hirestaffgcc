@@ -4,7 +4,7 @@ keyword: domestic and household staffing gcc
 title: Domestic and Household Staffing GCC | HireStaff GCC
 description: Domestic and household staffing in the GCC: housemaids, nannies, cooks, chefs and drivers matched to your family and hired through the correct legal channel.
 h1: Domestic and Household Staffing in the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Household help, hired the right way
@@ -144,7 +144,7 @@ An agency that answers all six clearly, in writing, is worth more than one that 
 1. **Tell us about your household** using the [request staff](/employers/request-staff) form.
 2. **Agree the job brief and route.** We confirm the role, salary range, legal channel and timeline.
 3. **Review a shortlist** of candidates who fit your household, with screening results.
-4. **Interview** by video or in person, and run a trial task if you wish.
+4. **Interview** by video, and set a practical task if you wish.
 5. **Sign the contract and complete processing** through the correct official channel.
 6. **Settle in.** We check in during the first weeks and apply the agreed replacement terms if needed.
 

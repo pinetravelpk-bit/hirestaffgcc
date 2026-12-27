@@ -4,7 +4,7 @@ keyword: truck drivers recruitment gcc
 title: Truck Drivers Recruitment GCC | Heavy Vehicle Hiring
 description: Truck drivers recruitment in the GCC: heavy licence rules, border runs, truck bans, a yard and road test, fatigue control, driver cards and what drives cost.
 h1: Truck Drivers Recruitment in the GCC for Heavy, Long and Cross-Border Loads
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Forty tonnes and a deadline
@@ -128,7 +128,7 @@ Hold an exit chat with every driver who resigns, and write down the real reason.
 
 Your brief should cover the trailer types, usual routes, countries crossed, average kilometres, cargo risks, site passes, overnight policy and housing. Say whether the vehicles are automatic or manual and how old they are.
 
-We look for drivers already licensed in your country, and abroad when time permits. Documents are examined, previous employers contacted, and yard assessments arranged with your assessor or a qualified partner. Permit work and any supply of labour are done through licensed entities. Employers with tenders to staff can use [bulk manpower requests](/employers/request-bulk-manpower), and those working in haulage may like the [transport and fleet industry page](/industries/transportation-fleet).
+We look for drivers in Pakistan and other countries, and put first those who have held a Gulf licence before. Documents are examined, previous employers contacted, and yard assessments arranged with your assessor or a qualified partner. Permit work and any supply of labour are done through licensed entities. Employers with tenders to staff can use [bulk manpower requests](/employers/request-bulk-manpower), and those working in haulage may like the [transport and fleet industry page](/industries/transportation-fleet).
 
 ## The first ten trips
 

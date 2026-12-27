@@ -4,7 +4,7 @@ keyword: nurse recruitment oman
 title: Nurse Recruitment Oman | Registered Nurses for Hospitals
 description: Nurse recruitment in Oman step by step: Omani nurses first, the licensing file for private hospitals, exam attempts, and how to staff clinics beyond Muscat.
 h1: Nurse Recruitment in Oman: Registered Nurses for Hospitals and Clinics
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The order in which a nurse becomes employable
@@ -124,7 +124,7 @@ Run an exit talk with each leaver and one "stay talk" with everyone in month nin
 
 ## What HireStaff GCC does for healthcare employers in Oman
 
-We build Omani and resident shortlists first, prepare complete files for verification, and run structured interviews with your head nurse. We do not issue licences or influence exams, and we never promise a date that depends on the ministry. You may want to read about [registered nurses across the Gulf](/services/healthcare-care-staffing/registered-nurses) and [hospital employers](/industries/hospitals), or go directly to [submitting your vacancy](/employers/submit-job-requirements). Tell us units, beds, shifts and the date your facility licence is due for renewal.
+We build a shortlist in Pakistan and other countries, prepare complete files for verification, and run structured interviews with your head nurse. We do not issue licences or influence exams, and we never promise a date that depends on the ministry. You may want to read about [registered nurses across the Gulf](/services/healthcare-care-staffing/registered-nurses) and [hospital employers](/industries/hospitals), or go directly to [submitting your vacancy](/employers/submit-job-requirements). Tell us units, beds, shifts and the date your facility licence is due for renewal.
 
 ## Frequently asked questions
 

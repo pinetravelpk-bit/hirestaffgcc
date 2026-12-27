@@ -4,7 +4,7 @@ keyword: babysitter bahrain
 title: Babysitter Bahrain: Legal Ways to Get Evening Childcare
 description: Need a babysitter in Bahrain for an evening, a wedding or school holidays? See who may legally sit, what to avoid, and how to set up reliable cover.
 h1: Babysitter in Bahrain: What Is Legal and What Works
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Can you simply book a sitter here?
@@ -116,7 +116,7 @@ Many families choose the camp for mornings and a sitter from one to five. That w
 
 Guests from Saudi Arabia, Kuwait and other countries travel with children, and a dependable children's room is a reason to choose your property. Do not ask housekeeping staff to "watch the kids" for a tip. Appoint people with childcare experience, set a ratio by age, keep a sign-in sheet with parents' phone numbers and check with the ministry in charge of childhood services which licence applies to a permanent playroom.
 
-If you want your own team, we can recruit supervisors and attendants for you, including Bahraini graduates in early years education. Look at [hotels and resorts](/industries/hotels-resorts) to see how we work with properties.
+If you want your own team, we can recruit supervisors and attendants for you from Pakistan and other countries. Look at [hotels and resorts](/industries/hotels-resorts) to see how we work with properties.
 
 ## After the evening: three minutes that pay off
 

@@ -4,7 +4,7 @@ keyword: manpower and contract staffing gcc
 title: Manpower and Contract Staffing GCC | HireStaff GCC
 description: Manpower and contract staffing in the GCC: temporary, contract, outsourced and remote staff plus skilled trades, warehouse, cleaning and security teams.
 h1: Manpower and Contract Staffing in the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Flexible workforce capacity across the Gulf
@@ -110,7 +110,7 @@ These principles protect workers, and they also protect clients from legal and r
 When a client needs a new team, for example forty workers for a new warehouse or a construction package starting next month, the mobilisation usually follows these steps:
 
 1. **Requirement and site visit.** We confirm roles, numbers, shift patterns, site rules, start date and how long the team is needed.
-2. **Workforce plan.** We propose a mix of workers already in the country and, if needed, workers recruited from abroad, with a timeline for each group.
+2. **Workforce plan.** We plan the group recruited from Pakistan and other source countries, and mark the posts you may prefer to fill with people already in the country, with a timeline for each.
 3. **Recruitment and trade testing.** Candidates are interviewed and, for skilled trades, tested on practical tasks before selection.
 4. **Documentation.** Permits, medicals, identity cards and site passes are arranged for each worker through the correct channel.
 5. **Induction.** Workers receive site safety, client rules and role-specific briefings before their first shift.

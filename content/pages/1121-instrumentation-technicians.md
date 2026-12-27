@@ -4,7 +4,7 @@ keyword: instrumentation technicians recruitment gcc
 title: Instrumentation Technicians Recruitment GCC
 description: Find instrumentation technicians in the GCC who can calibrate, loop check and trace faults. Covers test rigs, CompEx, project phases, retention and cost.
 h1: Instrumentation Technicians Recruitment in the GCC: Loops, Valves and Calibration
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Four milliamps to twenty: the job in one signal
@@ -124,7 +124,7 @@ Make the handover visible. Let your permanent technicians sign as witnesses on a
 
 Tell us the phase, number of loops or tags, control system brand, special instruments, hazardous-area classification, client approvals and camp or city living. Say how calibration records are kept, on paper or in software.
 
-We look for technicians inside and outside the region, review certificates, coordinate the rig test and organise the permit steps with authorised partners in the relevant country. For the electrical side of an E&I team, pair this request with [electrical technicians](/services/manpower-contract-staffing/electrical-technicians). Readers planning an energy project can also visit [petrochemicals](/industries/petrochemicals) or the page for [Mesaieed](/locations/qatar/mesaieed).
+We look for technicians in Pakistan and other countries, review certificates, coordinate the rig test and prepare the documents for the permit you apply for. For the electrical side of an E&I team, pair this request with [electrical technicians](/services/manpower-contract-staffing/electrical-technicians). Readers planning an energy project can also visit [petrochemicals](/industries/petrochemicals) or the page for [Mesaieed](/locations/qatar/mesaieed).
 
 ## First month milestones
 

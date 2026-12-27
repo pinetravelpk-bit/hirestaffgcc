@@ -4,7 +4,7 @@ keyword: staffing agency jabriya
 title: Staffing Agency Jabriya for Clinics, Schools and Homes
 description: Recruit nurses, clinic reception, teachers, office and home staff in Jabriya, Kuwait. Learn the Ministry of Health licence order and how to test candidates.
 h1: Staffing Agency in Jabriya for Healthcare, Education and Household Roles
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Kuwait's medical neighbourhood
@@ -108,7 +108,7 @@ At the end of the month, sit down together. Ask what slows them down, which supp
 
 If you are comparing a staffing company in Jabriya with a general job board, ask these questions. How do you check that a nursing registration is genuine? Who calls past employers? Do you tell candidates about split shifts? What do you do if the licence is refused? Do you keep candidates' documents private?
 
-And here is what helps us to help you: the clinic's licence category, opening hours, number of rooms, equipment list, languages needed and the name of the person who will supervise the new employee. With that, HireStaff GCC can search among licensed staff in [Kuwait](/locations/kuwait) first, then abroad when the local pool is too small. Work that needs a licensed channel, such as domestic placement or labour supply, goes through one.
+And here is what helps us to help you: the clinic's licence category, opening hours, number of rooms, equipment list, languages needed and the name of the person who will supervise the new employee. With that, HireStaff GCC can search among nurses, technicians and other clinical staff abroad whose papers can pass the licence check in [Kuwait](/locations/kuwait). Work that needs a licensed channel, such as domestic placement or labour supply, goes through one.
 
 A short call is often the quickest start. [Book a consultation](/employers/book-a-consultation) and bring your roster, even a rough one on paper.
 

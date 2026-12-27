@@ -4,7 +4,7 @@ keyword: private chef saudi arabia
 title: Private Chef in Saudi Arabia for Homes and Estates
 description: Hire a private chef in Saudi Arabia for a villa, palace kitchen, yacht or farm. Contract routes, tasting menus, sourcing, guest scale and confidentiality.
 h1: Private Chef in Saudi Arabia: Recruiting for a Home Kitchen
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Dinner for two on Monday, sixty on Friday
@@ -132,7 +132,7 @@ If Ramadan falls in this period, as it will in February 2027, start him earlier 
 
 ## Starting the search with us
 
-Send your guest calendar for a normal month, the dishes you cannot live without, the properties, and the chef's housing. Say if the employer is a person or a company. We help with the profile, long list, references and tasting plan, and licensed channels handle the visa route. Read more on the [private chef role](/services/domestic-household-staffing/private-chefs), on [household employers](/industries/households-private-families), and on [hiring in Saudi Arabia](/locations/saudi-arabia). For a confidential start, [book a consultation](/employers/book-a-consultation). Restaurants should go to [restaurant chefs in Saudi Arabia](/locations/saudi-arabia/services/restaurant-chefs) instead.
+Send your guest calendar for a normal month, the dishes you cannot live without, the properties, and the chef's housing. Say if the employer is a person or a company. We help with the profile, long list, references and a filmed cooking test, and you handle the visa through the licensed channel. Read more on the [private chef role](/services/domestic-household-staffing/private-chefs), on [household employers](/industries/households-private-families), and on [hiring in Saudi Arabia](/locations/saudi-arabia). For a confidential start, [book a consultation](/employers/book-a-consultation). Restaurants should go to [restaurant chefs in Saudi Arabia](/locations/saudi-arabia/services/restaurant-chefs) instead.
 
 ## Frequently asked questions
 

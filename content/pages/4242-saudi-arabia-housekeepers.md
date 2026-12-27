@@ -4,7 +4,7 @@ keyword: housekeeper saudi arabia
 title: Housekeeper in Saudi Arabia: Run a Large Home Well
 description: Find a housekeeper in Saudi Arabia for a villa, farm or second home. Job titles on Musaned, estate routines, team roles, handover tests and hiring routes.
 h1: Hiring a Housekeeper in Saudi Arabia for a Large Home
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## When a Saudi home needs someone in charge
@@ -135,7 +135,7 @@ At the end, ask the maids and the driver, separately, if work is clearer than be
 
 ## How we work with you
 
-HireStaff GCC recruits household staff and can help you to define the post, compare people and prepare the interview. The visa and contract are made through licensed domestic channels, not by us alone. We do not send cleaning teams. If a one-off deep clean is all you need, a cleaning company will do it faster.
+HireStaff GCC recruits household staff and can help you to define the post, compare people and prepare the interview. The visa and contract are made by you through licensed domestic channels, not by us. We do not send cleaning teams. If a one-off deep clean is all you need, a cleaning company will do it faster.
 
 Tell us the property type, the team you already have and your guest season on the [staffing quote form](/employers/get-a-staffing-quote). Our notes on the [housekeeper role](/services/domestic-household-staffing/housekeepers) explain general skills, and [Saudi Arabia staffing](/locations/saudi-arabia) covers the country rules for families and firms.
 

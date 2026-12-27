@@ -4,7 +4,7 @@ keyword: administrative assistant qatar
 title: Administrative Assistant Qatar: Hire the Right Admin
 description: Hire an administrative assistant in Qatar who can handle Arabic letters, government portals and site paperwork. Role types, tests, status checks and FAQs.
 h1: Hiring an Administrative Assistant in Qatar
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Four jobs hiding in one title
@@ -142,7 +142,7 @@ For senior support to one leader, the role is different and so is the search. Lo
 
 ## How we help with office hires
 
-HireStaff GCC clarifies the version of the job, searches among nationals and residents, tests with your own documents and checks sponsorship status before you meet anyone. We do not run a typing pool or send temps by the hour.
+HireStaff GCC clarifies the version of the job, searches in Pakistan and other countries, tests with your own documents and checks papers before you meet anyone. We do not run a typing pool or send temps by the hour.
 
 The trade itself is described on the [administrative assistants page](/services/corporate-recruitment/administrative-assistants). If you also need desk-side technology help, read about [IT support staff in Qatar](/locations/qatar/services/it-support-staff); for the national hiring frame, see [Qatar](/locations/qatar). Contractors may find [construction industry staffing](/industries/construction) useful. When you know which of the four jobs you have, [submit the requirement](/employers/submit-job-requirements).
 

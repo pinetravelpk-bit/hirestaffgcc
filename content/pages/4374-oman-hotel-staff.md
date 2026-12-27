@@ -4,7 +4,7 @@ keyword: hotel staff oman
 title: Hotel Staff Oman | Recruitment From Front Desk to Camp
 description: Recruit hotel staff in Oman: posts reserved for Omanis, the night reception exemption to June 2027, seasonal rosters and teams for mountains and desert.
 h1: Hotel Staff in Oman: Recruitment for City Hotels, Resorts and Camps
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Split your staffing plan down the middle
@@ -139,7 +139,7 @@ Provide transport for shifts that end after eleven, and never let a tired waiter
 
 For banquets, stewarding and window cleaning, service companies can help at short notice with their own people. For rooms, reception and restaurants, direct employment gives better service and a better national ratio. Short khareef contracts for Omani students are a third way, well suited to breakfast service, children's clubs and guest guidance.
 
-HireStaff GCC recruits both Omani and permitted expatriate staff for hotels across the country. We begin with your organisation chart and mark each line as closed, open or in doubt. After that come the search, selection days and paperwork through licensed channels. Look at [hotel staffing in the Gulf](/services/hospitality-retail-staffing/hotel-staff), [resorts as employers](/industries/hotels-resorts), and our sister page on [restaurant chefs in Oman](/locations/oman/services/restaurant-chefs). For an opening or a season, [send us your manning plan](/employers/request-staff).
+HireStaff GCC recruits expatriate staff from Pakistan and other countries for hotels across the country, wherever the title is open. We begin with your organisation chart and mark each line as closed, open or in doubt. After that come the search, selection days and paperwork through licensed channels. Look at [hotel staffing in the Gulf](/services/hospitality-retail-staffing/hotel-staff), [resorts as employers](/industries/hotels-resorts), and our sister page on [restaurant chefs in Oman](/locations/oman/services/restaurant-chefs). For an opening or a season, [send us your manning plan](/employers/request-staff).
 
 ## Frequently asked questions
 

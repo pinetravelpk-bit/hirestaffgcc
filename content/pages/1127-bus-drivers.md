@@ -4,7 +4,7 @@ keyword: bus drivers recruitment gcc
 title: Bus Drivers Recruitment GCC: School, Staff, Tour
 description: Bus drivers recruitment in the GCC for schools, staff transport and tours: permits, child safety checks, passenger-focused road tests, split shifts and cost.
 h1: Bus Drivers Recruitment in the GCC for Schools, Staff and Visitors
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Fifty passengers, one pair of hands
@@ -126,7 +126,7 @@ Write each complaint down with the date and the route, tell the driver what was 
 
 Send us the bus sizes, number of routes, first and last trip of the day, passenger type, required permits, languages, depot location and starting date. Add the relief plan or ask us to suggest one.
 
-HireStaff GCC looks for locally licensed candidates first and then considers overseas recruitment if your timetable allows. We screen, contact referees, arrange the passenger drive and support permit paperwork through authorised channels. If you want figures for a fleet, use the [quote request](/employers/get-a-staffing-quote). Tour operators can also view the [travel and tourism page](/industries/travel-tourism).
+HireStaff GCC looks for experienced bus drivers in Pakistan and other countries, so your timetable must leave room for the local licence. We screen, contact referees, arrange a filmed drive and prepare the papers for your permit application. If you want figures for a fleet, use the [quote request](/employers/get-a-staffing-quote). Tour operators can also view the [travel and tourism page](/industries/travel-tourism).
 
 ## Frequently asked questions
 

@@ -4,7 +4,7 @@ keyword: home nurse qatar
 title: Home Nurse in Qatar: Licence, Sponsorship and Care Plan
 description: How to get a home nurse in Qatar: the ministry's home nurse licence, what a family sponsor takes on, provider or own nurse, and how to plan until care ends.
 h1: Home Nurse in Qatar: What Families Need to Know
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The answer for a family in a hurry
@@ -145,7 +145,7 @@ Ask the doctor to mark each task on the plan with N for nurse, C for carer or F 
 
 ## Our role, stated plainly
 
-HireStaff GCC recruits. We are not a nursing provider, we do not deliver treatment and we do not hold patients' records. For families, we help find and check candidates and work with licensed partners on permits and licences. For licensed companies, we recruit nurses and care staff.
+HireStaff GCC recruits. We are not a nursing provider, we do not deliver treatment and we do not hold patients' records. For families, we help find and check candidates, while you handle permits and licences through a licensed partner in Qatar. For licensed companies, we recruit nurses and care staff.
 
 You can read about nursing tasks on the general [home nurse service page](/services/healthcare-care-staffing/home-nurses). Hospitals and clinics should look at [registered nurse recruitment in Qatar](/locations/qatar/services/registered-nurses). If you have a doctor's report, [tell us what is needed](/employers/submit-job-requirements) without including the patient's name in the first message.
 

@@ -4,7 +4,7 @@ keyword: nanny oman
 title: Nanny Oman | Hire a Nanny With the Right Permit
 description: Looking for a nanny in Oman? Compare home care with a licensed nursery, learn why a nanny is not a maid on paper, and plan safe days in heat and wadis.
 h1: Finding a Nanny in Oman for Your Children
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Nanny, nursery or grandmother?
@@ -127,7 +127,7 @@ If she is moving to another family in Oman, the settlement is due within five da
 
 ## Ask HireStaff GCC to search
 
-Our work begins with the ages of your children, your hours and your wilayat, because these decide who is suitable. We look for candidates with proven child care experience, check references and coordinate with licensed offices for the permit. More background is on the [regional nanny page](/services/domestic-household-staffing/nannies), and [Oman hiring in general](/locations/oman) is explained separately. When you have a draft timetable, [send it with your request](/employers/request-staff).
+Our work begins with the ages of your children, your hours and your wilayat, because these decide who is suitable. We look for candidates with proven child care experience and check references, and you apply for the permit through a licensed office. More background is on the [regional nanny page](/services/domestic-household-staffing/nannies), and [Oman hiring in general](/locations/oman) is explained separately. When you have a draft timetable, [send it with your request](/employers/request-staff).
 
 ## Frequently asked questions
 

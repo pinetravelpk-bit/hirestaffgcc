@@ -4,7 +4,7 @@ keyword: family drivers recruitment gcc
 title: Family Drivers Recruitment GCC | One Car, Many Errands
 description: Hire a family driver in the GCC who can plan a day of school, office and shopping trips. Licence rules, road test, car log, waiting time and cost factors.
 h1: Family Drivers Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## One driver, five passengers, eleven trips
@@ -96,7 +96,7 @@ Use a fuel card or chip where available. Decide on fines before the first one ar
 
 **What to avoid.** A driver "with own visa" who wants cash. A car lift with a stranger. Using your household driver to deliver goods for your shop. All three can end with fines, an impounded car or an uninsured accident.
 
-HireStaff GCC checks licence status early and uses licensed partners for the permit. The [visa and work permit guides](/resources/visa-and-work-permit-guides) describe the general steps by country.
+HireStaff GCC checks licence status early, and the household applies for the permit through its licensed channel. The [visa and work permit guides](/resources/visa-and-work-permit-guides) describe the general steps by country.
 
 ## Insurance questions to ask before day one
 

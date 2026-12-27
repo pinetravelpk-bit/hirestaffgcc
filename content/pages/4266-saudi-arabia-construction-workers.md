@@ -4,7 +4,7 @@ keyword: construction workers saudi arabia
 title: Construction Workers Saudi Arabia: Hire Crews by Region
 description: Hire construction workers in Saudi Arabia: which regions are building, official trade tests abroad, technician quotas for 2027, camp rules and moving crews.
 h1: Hiring Construction Workers in Saudi Arabia
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The work has moved, so the workers must move too
@@ -131,7 +131,7 @@ Late payment by a client is no reason to pay workers late. Wage files are checke
 
 ## A useful first message
 
-Tell us the region, type of building, contract dates, monthly table by trade, housing plan, client approval steps, your visa balance and the trade you worry about most. HireStaff GCC helps with the workforce plan, finds and tests people inside the kingdom or abroad, and coordinates licensed supply. We are a recruitment service, not a building contractor, so we do not take on works or labour-only subcontracts.
+Tell us the region, type of building, contract dates, monthly table by trade, housing plan, client approval steps, your visa balance and the trade you worry about most. HireStaff GCC helps with the workforce plan, and finds and tests people in Pakistan and other countries for your own visas. We are a recruitment service, not a building contractor, so we do not take on works or labour-only subcontracts.
 
 The craft-by-craft description is on our [construction workers](/services/manpower-contract-staffing/construction-workers) page. For volume planning see [bulk recruitment in Saudi Arabia](/locations/saudi-arabia/services/bulk-recruitment), and for engineers and managers the [construction industry](/industries/construction) page. Then [request bulk manpower](/employers/request-bulk-manpower).
 

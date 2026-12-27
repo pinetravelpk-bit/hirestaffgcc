@@ -4,7 +4,7 @@ keyword: construction workers uae
 title: Construction Workers UAE: Hire Crews in Every Emirate
 description: Hire construction workers in the UAE with a national plan. Compare emirates, contractor rules, camp standards, trade mix, summer output and crew transfers.
 h1: Hiring Construction Workers in the UAE: A National Plan for Contractors
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## For contractors whose next job is in another emirate
@@ -133,7 +133,7 @@ Permits and contracts of all on site, including subcontractors. Wage transfer pr
 
 ## Send the programme, not only a number
 
-We need the location, stage of works, programme, trades, camp status and who supervises. Then we suggest the split between own, supplied and subcontracted people, search in the country and abroad, organise tests, and work with licensed channels for permits and supply.
+We need the location, stage of works, programme, trades, camp status and who supervises. Then we suggest the split between own, supplied and subcontracted people, search in Pakistan and other countries for your own hires, and organise tests. Permits stay with you or your licensed supplier.
 
 Further reading: [construction workers across the Gulf](/services/manpower-contract-staffing/construction-workers), the [construction industry page](/industries/construction), and the [UAE overview](/locations/uae). For electricians, utilities have special rules, described at [electricians in the UAE](/locations/uae/services/electricians). When ready, [request staff](/employers/request-staff).
 

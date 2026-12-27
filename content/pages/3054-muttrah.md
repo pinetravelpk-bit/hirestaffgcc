@@ -4,12 +4,12 @@ keyword: staffing agency muttrah
 title: Staffing Agency Muttrah: Port, Souq, Ruwi and Offices
 description: Staff for Muttrah hotels, souq shops, Ruwi offices, Wadi Kabir workshops and older homes. Cruise-day rosters, Omanisation checks and interview tips.
 h1: Staffing Agency in Muttrah: Corniche Tourism, Ruwi Offices and Trade
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Old harbour, working city
 
-> **Quick answer:** A staffing agency in Muttrah recruits for three connected markets: visitors on the corniche and in the souq, offices and banks in Ruwi, and workshops and traders in Wadi Kabir and Darsait. Many front-line jobs are reserved for Omanis, so the occupation must be checked before the search begins. HireStaff GCC finds local and expatriate candidates and works through licensed channels.
+> **Quick answer:** A staffing agency in Muttrah recruits for three connected markets: visitors on the corniche and in the souq, offices and banks in Ruwi, and workshops and traders in Wadi Kabir and Darsait. Many front-line jobs are reserved for Omanis, so the occupation must be checked before the search begins. HireStaff GCC finds expatriate candidates in Pakistan and other countries, and the employer completes the visa through licensed channels.
 
 Muttrah was the commercial heart of Oman long before the towers of modern Muscat. Its harbour, Port Sultan Qaboos, once handled the country's imports. Commercial cargo has since moved to Sohar, and the port now serves cruise ships, ferries, yachts and fishing. The blue-domed corniche, the fish market and the covered souq bring visitors almost every day of the cool season.
 

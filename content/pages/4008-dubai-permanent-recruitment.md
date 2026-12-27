@@ -4,7 +4,7 @@ keyword: recruitment agency dubai
 title: Recruitment Agency Dubai: Permanent Hiring for Companies
 description: Choosing a recruitment agency in Dubai for permanent staff? See how searches differ by district, free zone and season, and how to close offers that stick.
 h1: Recruitment Agency in Dubai for Permanent Hires
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## What you are really buying
@@ -40,13 +40,13 @@ It also matters where the person will physically work. Free zone companies that 
 
 ## A search from brief to start date
 
-1. **Brief on site if possible.** We want to see the office, the desk and the person the hire will report to. Ten minutes in the reception area explains staff turnover better than a slide.
+1. **Brief by video, with a tour.** We are based in Pakistan, so walk us through the office, the desk and the team on a call, and let us meet the person the hire will report to. Ten minutes in the reception area explains staff turnover better than a slide.
 2. **Reality check.** We compare your salary, title and requirements with what is on the market now. If you ask for a bilingual CPA who knows your ERP system at a junior wage, we say so on day one.
 3. **Mapping.** We list the companies in Dubai where the right people work today, including competitors, suppliers and the regional offices that are shrinking.
 4. **Approach.** Direct calls and messages, referrals, and a focused advertisement. Not one generic post on six boards.
 5. **Screening.** A conversation about motive, visa status, notice, family situation where the candidate raises it, and total current package. Then a skills check that suits the role.
 6. **Shortlist.** A few people, with notes on doubts as well as strengths.
-7. **Offer and resignation.** The riskiest fortnight. We stay in contact until the visa is transferred and the person is at the desk.
+7. **Offer and resignation.** The riskiest fortnight. We stay in contact until you have issued the visa and the person is at the desk.
 
 The [permanent recruitment service page](/services/corporate-recruitment/permanent-recruitment) covers guarantee terms and fee structures for the Gulf as a whole.
 

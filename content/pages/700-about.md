@@ -4,12 +4,12 @@ keyword: about hirestaffgcc
 title: About HireStaff GCC | Recruitment Company for the Gulf
 description: About HireStaff GCC, a recruitment company connecting employers and families across the six GCC countries with screened, ethically recruited staff.
 h1: About HireStaff GCC
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## A recruitment company built for the Gulf
 
-> **Quick answer:** HireStaff GCC is a recruitment and staffing company focused on the six Gulf Cooperation Council countries: the UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain. We help employers hire professionals, skilled workers and frontline teams, help families find domestic staff through licensed channels, and help job seekers find genuine work in the Gulf. Our approach combines local regulatory knowledge, careful screening and ethical recruitment, so every placement is compliant and every candidate is treated fairly.
+> **Quick answer:** HireStaff GCC is a recruitment and staffing company focused on the six Gulf Cooperation Council countries: the UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain. We help employers hire professionals, skilled workers and frontline teams, help families find domestic staff through licensed channels, and help job seekers find genuine work in the Gulf. Our approach combines knowledge of Gulf rules, careful screening and ethical recruitment. We are based only in Pakistan and recruit from Pakistan and other countries; the employer provides the contract, visa and air ticket.
 
 The Gulf is one of the world's most dynamic labour markets. Its economies depend on people from every part of the world working alongside national talent, in industries from hospitality and healthcare to construction, energy, logistics and technology. Yet hiring in the region is complex: six countries, six regulators, different nationalisation policies, work permit systems and domestic worker laws. HireStaff GCC exists to make hiring in this market simpler, faster and fairer for everyone involved.
 
@@ -42,13 +42,27 @@ Our mission is to connect Gulf employers and families with the right people, thr
 
 **Partnership.** We build long-term relationships with clients, candidates and recruitment partners, based on trust and results.
 
+## Where we are based and who does what
+
+HireStaff GCC is based only in Pakistan. We have no office or branch in the Gulf, and we work with employers and families there by phone, WhatsApp and video. Our candidates come from Pakistan and from other countries.
+
+| HireStaff GCC | The employer or family |
+|---|---|
+| Finds candidates in Pakistan and other countries | Tells us the role, duties and salary |
+| Screens experience, documents and skills | Interviews by video and chooses |
+| Arranges video interviews | Gives the official contract |
+| Prepares the candidate and the papers for travel | Applies and pays for the visa |
+| Follows up after the start date | Provides the air ticket, housing and medical cover |
+
+Workers never pay for a job, a visa or a ticket.
+
 ## How we are different
 
 Many agencies specialise in one country or one type of role. HireStaff GCC covers the whole Gulf and the full range of roles, from domestic workers to executives, so employers and families can work with one partner as their needs grow. Our recruiters understand the differences between MOHRE and Qiwa, between Emiratisation and Omanisation, between Tadbeer centres and LMRA-licensed agencies, and they apply that knowledge to every hire. Read more in [why HireStaff GCC](/about/why-hirestaffgcc).
 
 ## How we work
 
-Every assignment follows a clear process: understanding the need, advising on the market and compliance, sourcing through licensed channels, screening and verifying, presenting a shortlist, supporting selection and offers, coordinating permits and onboarding, and following up after placement. See [how we work](/about/how-we-work) and [quality screening](/about/quality-screening).
+Every assignment follows a clear process: understanding the need, advising on the market and compliance, sourcing through licensed channels, screening and verifying, presenting a shortlist, supporting selection and offers, preparing the candidate while the employer arranges the visa and ticket, and following up after placement. See [how we work](/about/how-we-work) and [quality screening](/about/quality-screening).
 
 ## Our commitment to ethical recruitment
 
@@ -143,6 +157,14 @@ A recruitment and staffing company focused on the six GCC countries, serving emp
 ### Which countries does HireStaff GCC cover?
 
 The UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain.
+
+### Where is HireStaff GCC based?
+
+In Pakistan only. We recruit from Pakistan and other countries for employers in the six GCC states, and we have no office in the Gulf.
+
+### Who pays for the visa and the air ticket?
+
+The employer. The visa is issued in the employer's name through the official channel of that country, and the employer sends the ticket. The worker does not pay for either.
 
 ### What services does HireStaff GCC offer?
 

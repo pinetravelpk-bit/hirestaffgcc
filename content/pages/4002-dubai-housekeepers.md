@@ -4,7 +4,7 @@ keyword: housekeeper dubai
 title: Housekeeper Dubai: Hire Someone to Run Your Home
 description: Need a housekeeper in Dubai? See what the role covers in villas and penthouses, how to test hotel-trained candidates, and how pay and visas are arranged.
 h1: Hire a Housekeeper in Dubai for a Villa, Penthouse or Family Home
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## What a housekeeper takes off your hands
@@ -106,7 +106,7 @@ By week three the ordering should have moved over, with a card or petty cash lim
 
 ## Hiring through HireStaff GCC
 
-Tell us the community or tower, the size of the home, the other staff, the travel pattern and the evenings you entertain. We shortlist people who have done that kind of job, arrange interviews and home assessments, and pass the contract and visa stage to licensed domestic worker channels. If the role is really broader, with budgets, several properties and a team, look at [house managers](/services/domestic-household-staffing/house-managers). If you need two people, a [domestic couple](/services/domestic-household-staffing/domestic-couples) can cover house and grounds together, and a [home cook](/locations/uae/dubai/services/home-cooks) takes the kitchen off the list.
+Tell us the community or tower, the size of the home, the other staff, the travel pattern and the evenings you entertain. We shortlist people who have done that kind of job, arrange video interviews and practical tasks, and leave the contract and visa stage to you and your licensed domestic worker channel. If the role is really broader, with budgets, several properties and a team, look at [house managers](/services/domestic-household-staffing/house-managers). If you need two people, a [domestic couple](/services/domestic-household-staffing/domestic-couples) can cover house and grounds together, and a [home cook](/locations/uae/dubai/services/home-cooks) takes the kitchen off the list.
 
 You can [ask for a written quote](/employers/get-a-staffing-quote) with the brief in whatever form you have it. More on how the city's job market works is on our [Dubai page](/locations/uae/dubai).
 

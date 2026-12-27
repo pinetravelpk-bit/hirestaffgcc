@@ -4,7 +4,7 @@ keyword: housekeeper bahrain
 title: Housekeeper Bahrain: Hire Someone to Run Your Home
 description: Hire a housekeeper in Bahrain who can run a villa, a team and a budget. Learn how LMRA job titles work, who fits which home, and how to test skills.
 h1: Hire a Housekeeper in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The title that does not exist on the form
@@ -116,7 +116,7 @@ If she manages other staff, tell them on day one who gives instructions. In Bahr
 
 ## What we do, and what we leave to others
 
-HireStaff GCC recruits for households. We are not a cleaning company and we do not send people by the hour. For Bahrain we turn your needs into a duty schedule, check work history with former employers, organise the test and pass the contract and permit work to offices licensed by the LMRA. You remain the employer.
+HireStaff GCC recruits for households. We are not a cleaning company and we do not send people by the hour. For Bahrain we turn your needs into a duty schedule, check work history with former employers and organise the test. The contract and permit work goes through your LMRA-licensed office. You remain the employer.
 
 Useful next pages are the regional [housekeepers service page](/services/domestic-household-staffing/housekeepers), our advice for [private families](/industries/households-private-families) and the [Bahrain overview](/locations/bahrain). To begin, [send us the size of the home and the team you already have](/employers/request-staff).
 

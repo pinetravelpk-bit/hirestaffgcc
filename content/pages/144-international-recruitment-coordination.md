@@ -4,7 +4,7 @@ keyword: international recruitment coordination gcc
 title: International Recruitment Coordination GCC | HireStaff GCC
 description: International recruitment coordination for GCC employers: overseas sourcing partners, interviews, trade tests, documents, medicals, visas, travel and arrivals.
 h1: International Recruitment Coordination for the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Bringing talent from abroad, step by step
@@ -13,7 +13,7 @@ updated: 2026-12-18
 
 Most Gulf employers recruit at least part of their workforce internationally. Hospitals hire nurses from India, the Philippines and beyond; hotels recruit housekeeping and food and beverage staff from Asia and Africa; contractors mobilise tradespeople from South Asia; families bring domestic workers from many countries; and companies relocate professionals from Europe, the Middle East and elsewhere. Each source country has its own laws, approval processes and documents, and each GCC country has its own visa and permit rules. Without coordination, international recruitment becomes slow, expensive and risky.
 
-HireStaff GCC's international recruitment coordination service manages the overseas hiring process for GCC employers, so that selected candidates arrive on time, with the right documents and the right expectations.
+HireStaff GCC's international recruitment coordination service manages the source-country side of overseas hiring for GCC employers, so that selected candidates are ready for the visa and ticket you provide, with the right documents and the right expectations.
 
 ## What international recruitment coordination includes
 
@@ -23,7 +23,7 @@ HireStaff GCC's international recruitment coordination service manages the overs
 
 **Campaign planning:** advertising, candidate pools, interview schedules and trade test arrangements in each country.
 
-**Interviews and assessments:** organising in-person or video interviews with employer managers, trade tests, language checks and practical assessments.
+**Interviews and assessments:** organising video interviews with employer managers, or selection days in the source country, trade tests, language checks and practical assessments.
 
 **Offers and contracts:** issuing offer letters and employment contracts in a language candidates understand, with clear terms on salary, hours, accommodation and benefits.
 
@@ -33,9 +33,9 @@ HireStaff GCC's international recruitment coordination service manages the overs
 
 **Emigration clearance:** supporting candidates through the source country's emigration or overseas employment registration where required, such as approvals from overseas employment authorities in several Asian countries.
 
-**Visas and permits:** coordinating work permits and entry visas with GCC authorities and ensuring that visa categories match the job.
+**Visas and permits:** the employer applies for work permits and entry visas in its own country; we supply the documents and check that the visa category matches the job.
 
-**Travel and arrival:** booking flights, briefing candidates before departure, arranging airport reception, accommodation and transport, and completing post-arrival medicals, identity cards and residence formalities.
+**Travel and arrival:** the employer provides the air ticket, airport reception, accommodation and transport, and completes post-arrival medicals, identity cards and residence. We brief candidates before departure and confirm the travel dates with both sides.
 
 **Tracking and reporting:** a single tracker showing every candidate's stage, with regular reports to the employer.
 

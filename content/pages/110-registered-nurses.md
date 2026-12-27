@@ -4,7 +4,7 @@ keyword: registered nurses recruitment gcc
 title: Registered Nurses Recruitment GCC | HireStaff GCC
 description: Registered nurse recruitment in the GCC for hospitals, clinics and home care: specialty RNs sourced, verified and prepared for local licensing.
 h1: Registered Nurses Recruitment in the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Licensing-ready nurses for Gulf healthcare employers
@@ -106,7 +106,7 @@ GCC countries are investing in training national nurses, and many healthcare emp
 
 ## International nurse recruitment campaigns
 
-When a hospital opens a new wing or a new facility, it may need dozens or hundreds of nurses within a few months. These campaigns work best when they are planned like a project. We agree the numbers by specialty and grade, select source countries where the required experience is available, schedule interview rounds with nurse managers (online or in person), and track every selected nurse through verification, examination, licensing, visa and travel. Arrivals are grouped so that orientation and preceptorship can be delivered properly, rather than nurses arriving one by one without support. Regular reports show how many nurses are at each stage, so the hospital can plan rosters and opening dates with confidence.
+When a hospital opens a new wing or a new facility, it may need dozens or hundreds of nurses within a few months. These campaigns work best when they are planned like a project. We agree the numbers by specialty and grade, select source countries where the required experience is available, schedule online interview rounds with nurse managers, and track every selected nurse through verification, examination and licensing while you process the visas and tickets. Arrivals are grouped so that orientation and preceptorship can be delivered properly, rather than nurses arriving one by one without support. Regular reports show how many nurses are at each stage, so the hospital can plan rosters and opening dates with confidence.
 
 ## Supporting nurses' relocation
 

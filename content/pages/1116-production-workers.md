@@ -4,7 +4,7 @@ keyword: production workers recruitment gcc
 title: Production Workers Recruitment GCC for Busy Lines
 description: Production workers recruitment in the GCC for food, pharma, plastics and assembly lines: batch discipline, ramp-up planning, line trials, audits and costs.
 h1: Production Workers Recruitment in the GCC for Lines With Targets
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## When output is measured every hour
@@ -135,7 +135,7 @@ Watch the shift leader as well. Early resignations can often be traced to one pe
 
 Useful information includes the product, hourly target, number of stations, shift hours, hygiene class, housing location and expected order growth. Photographs of the hall help candidates picture the job. Tell us which stations are causing trouble now.
 
-We then search, screen, organise the line trial and coordinate documents with approved local channels. Where the brief is still unclear, [book a consultation](/employers/book-a-consultation) and talk it through with us before spending money on adverts. If you make food at scale, the [catering and food services](/industries/catering-food-services) page may also help with kitchen and distribution roles.
+We then search, screen, organise the line trial and hand you a complete document file for the permit. Where the brief is still unclear, [book a consultation](/employers/book-a-consultation) and talk it through with us before spending money on adverts. If you make food at scale, the [catering and food services](/industries/catering-food-services) page may also help with kitchen and distribution roles.
 
 ## Frequently asked questions
 

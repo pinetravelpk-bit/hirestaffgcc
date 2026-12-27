@@ -4,7 +4,7 @@ keyword: cleaning services recruitment gcc
 title: Cleaning Services Recruitment GCC | Crews & Supervisors
 description: Cleaning services recruitment in the GCC for contract cleaners, facade, kitchen and healthcare crews. Work tests, chemicals, rosters and country rules.
 h1: Cleaning Services Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Price the floor, then hire the hands
@@ -139,7 +139,7 @@ Keep a list of people who can work part of the season, agreed through a licensed
 
 Send the city, building type, cleaning hours, estimated headcount, machine list, access equipment, language needs, housing and transport plan. Attach the scope of work if you have one. Tell us about any previous complaints as well, since they show which skill is missing.
 
-We look for cleaners, operators and supervisors, and arrange permits or labour supply through licensed channels where these are required. If you run a full building service, our [facilities management](/industries/facilities-management) page may be useful. When the scope is clear, [ask for a quote](/employers/get-a-staffing-quote).
+We look for cleaners, operators and supervisors, and prepare their papers so you can apply for permits through the licensed channel. If you run a full building service, our [facilities management](/industries/facilities-management) page may be useful. When the scope is clear, [ask for a quote](/employers/get-a-staffing-quote).
 
 ## Frequently asked questions
 

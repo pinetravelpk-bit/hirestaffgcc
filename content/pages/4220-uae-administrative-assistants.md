@@ -4,7 +4,7 @@ keyword: administrative assistant uae
 title: Administrative Assistant UAE: How to Hire a Good One
 description: Hire an administrative assistant in the UAE who can handle tenancy, telecoms, Arabic letters and visa papers. Tests, titles, pay factors and visa routes.
 h1: Hiring an Administrative Assistant in the UAE
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The job is bigger here than the title suggests
@@ -119,7 +119,7 @@ And split the powers. The assistant may prepare payments, while somebody else ap
 
 ## Tell us about your office
 
-Describe a normal Tuesday: who comes in, what is on the desk, what goes wrong. Add the emirate, licence type, languages, hours and budget. We search among people already in the country first, run the tests above or yours, and tell you about notice and residence status at the start.
+Describe a normal Tuesday: who comes in, what is on the desk, what goes wrong. Add the emirate, licence type, languages, hours and budget. We search in Pakistan and other countries, run the tests above or yours, and tell you about notice periods at the start.
 
 The Gulf-wide role is described under [administrative assistants](/services/corporate-recruitment/administrative-assistants). Law firms and consultancies may prefer the [professional services page](/industries/professional-services). National hiring rules are on the [UAE page](/locations/uae). To open a vacancy, use [request staff](/employers/request-staff).
 

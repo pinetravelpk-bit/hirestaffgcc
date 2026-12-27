@@ -4,7 +4,7 @@ keyword: become recruitment partner gcc
 title: Become a Recruitment Partner | GCC Agency Partnership
 description: Become a recruitment partner for GCC employers: how licensed agencies in source countries and the Gulf apply, the standards they meet and how it works.
 h1: Become a Recruitment Partner
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## Join an ethical Gulf recruitment network
@@ -243,7 +243,7 @@ Yes. Seasonal demand in hospitality, retail and events is planned with partners 
 
 ### Do partners attend employer interviews?
 
-Partners often help organise interview sessions, in person or by video, while employers and our team make selection decisions.
+Partners often help organise interview sessions, in the source country or by video, while employers and our team make selection decisions.
 
 ### Can partners suggest candidates for roles we have not advertised?
 

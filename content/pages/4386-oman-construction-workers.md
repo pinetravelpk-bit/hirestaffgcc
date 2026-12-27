@@ -4,7 +4,7 @@ keyword: construction workers oman
 title: Construction Workers Oman | Site Crews and Permits
 description: Hire construction workers in Oman: which site jobs are for Omanis, what the 2024 permit pause means now, crew plans by terrain, trade tests and summer hours.
 h1: Construction Workers in Oman: Building a Legal, Capable Crew
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## A site has two workforces
@@ -144,7 +144,7 @@ Put a trainee with your best craftsman and pay the craftsman for teaching. Count
 
 ## From drawing to crew list
 
-Send us the floor plans or the bill of quantities, the location and the start of excavation. HireStaff GCC turns them into trades, dates and titles, looks for crews already in Oman and coordinates licensed partners if approval for recruitment abroad is possible. The role across the Gulf is described under [construction workers](/services/manpower-contract-staffing/construction-workers), and employers' topics are on the [construction industry page](/industries/construction). For more than twenty people use the [bulk request form](/employers/request-bulk-manpower).
+Send us the floor plans or the bill of quantities, the location and the start of excavation. HireStaff GCC turns them into trades, dates and titles, tells you which need a crew already in Oman, and recruits abroad if approval is possible. The role across the Gulf is described under [construction workers](/services/manpower-contract-staffing/construction-workers), and employers' topics are on the [construction industry page](/industries/construction). For more than twenty people use the [bulk request form](/employers/request-bulk-manpower).
 
 ## Frequently asked questions
 

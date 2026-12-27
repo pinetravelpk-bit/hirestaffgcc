@@ -4,7 +4,7 @@ keyword: bulk recruitment gcc
 title: Bulk Recruitment GCC: Mass and Volume Hiring | HireStaff GCC
 description: Bulk recruitment in the GCC for openings, expansions and seasonal ramps: workforce planning, mass interviews, trade tests and staged mobilisation.
 h1: Bulk Recruitment in the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Hiring at scale without losing quality
@@ -97,7 +97,7 @@ Ask for a campaign proposal through [get a staffing quote](/employers/get-a-staf
 
 ## Reporting and control
 
-Large campaigns need transparency. Our reporting typically shows, for each role: candidates sourced, screened, assessed, selected, offered, accepted, medically cleared, visa issued, travelled and started, against the plan. Weekly reports, and daily reports in the final weeks before go-live, let managers spot bottlenecks early and adjust.
+Large campaigns need transparency. Our reporting typically shows, for each role: candidates sourced, screened, assessed, selected, offered and accepted, together with the medical, visa and travel dates you confirm to us, against the plan. Weekly reports, and daily reports in the final weeks before go-live, let managers spot bottlenecks early and adjust.
 
 ## Keeping volume hires after they start
 

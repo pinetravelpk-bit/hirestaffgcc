@@ -4,7 +4,7 @@ keyword: administrative assistant bahrain
 title: Administrative Assistant Bahrain: Hire Office Staff
 description: Hire an administrative assistant in Bahrain who can run your government portals, two languages and a busy inbox. Tests, contract points and first-month plan.
 h1: Hire an Administrative Assistant in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The person who holds your eKey
@@ -144,7 +144,7 @@ If the budget is tight, offer hours instead of money. A six-hour day finishing a
 
 ## Working with HireStaff GCC
 
-Tell us which of the five jobs you have, which portals the person will use and when your busy weeks are. We search locally, run the portal test and send you a few people with notes, including what each one does not like. You meet them at the real desk.
+Tell us which of the five jobs you have, which portals the person will use and when your busy weeks are. We search in Pakistan and other countries, run the portal test and send you a few people with notes, including what each one does not like. You meet them at the real desk.
 
 More about the role in general is on the [administrative assistants page](/services/corporate-recruitment/administrative-assistants). For several office posts at once, use the route described under [permanent recruitment in Bahrain](/locations/bahrain/services/permanent-recruitment). If you only need someone to take over personnel files and permits, [HR outsourcing in Bahrain](/locations/bahrain/services/hr-outsourcing) may be enough. Companies with a second office can compare [administrative assistants in Oman](/locations/oman/services/administrative-assistants). Law and permits are summed up on the [Bahrain page](/locations/bahrain). Then [request staff](/employers/request-staff).
 

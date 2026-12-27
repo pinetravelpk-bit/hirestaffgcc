@@ -4,7 +4,7 @@ keyword: nanny doha
 title: Nanny Doha | Hire a Nanny or Babysitter in Qatar
 description: Find a nanny in Doha who fits your child's age, school run and home. Practical advice on live-in and live-out care, trial days, pool safety and Qatar's rules.
 h1: Finding a Nanny in Doha
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Where to begin
@@ -113,7 +113,7 @@ Ramadan deserves its own talk. School hours shorten, dinner moves, and children 
 
 ## Getting help from HireStaff GCC
 
-Send us your children's ages, your roster, your district and whether there is a room. We shortlist people whose past work matches that picture, speak to former families and use licensed channels for permits. If the drive to school is the main problem, compare the option of [a family driver in Doha](/locations/qatar/doha/services/personal-drivers). Parents running a nursery or play centre should see [staff for nurseries and day care](/industries/nurseries-daycare) instead. To begin, [tell us about your family](/employers/request-staff).
+Send us your children's ages, your roster, your district and whether there is a room. We shortlist people whose past work matches that picture and speak to former families, and you apply for the permit through a licensed channel. If the drive to school is the main problem, compare the option of [a family driver in Doha](/locations/qatar/doha/services/personal-drivers). Parents running a nursery or play centre should see [staff for nurseries and day care](/industries/nurseries-daycare) instead. To begin, [tell us about your family](/employers/request-staff).
 
 ## Frequently asked questions
 

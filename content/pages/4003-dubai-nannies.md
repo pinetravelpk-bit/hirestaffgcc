@@ -4,7 +4,7 @@ keyword: nanny dubai
 title: Nanny Dubai: How to Hire a Nanny or Babysitter Safely
 description: Hire a nanny in Dubai with confidence: live-in or live-out by community, school-run planning, summer routines, water safety checks and the legal way to do it.
 h1: Nanny in Dubai: Finding the Right Person for Your Children
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Nanny, babysitter or nursery: what fits a Dubai family
@@ -103,7 +103,7 @@ Good nannies in Dubai get approached at playgrounds. Families keep them by payin
 
 ## Start your search
 
-Tell us your children's ages, community, school hours and whether you can offer a room. HireStaff GCC identifies and screens childcare candidates and works with licensed domestic worker channels for contract and visa. We are not an on-demand sitter app, so for a wedding this Saturday you will need a licensed babysitting company.
+Tell us your children's ages, community, school hours and whether you can offer a room. HireStaff GCC identifies and screens childcare candidates in Pakistan and other countries, and you complete the contract and visa through a licensed domestic worker channel. We are not an on-demand sitter app, so for a wedding this Saturday you will need a licensed babysitting company.
 
 Read more about [nanny recruitment](/services/domestic-household-staffing/nannies), or look at [newborn care assistants](/services/domestic-household-staffing/newborn-care-assistants) and [babysitters](/services/domestic-household-staffing/babysitters) if those are closer to what you need. Families with school runs across the city may also want a [personal driver in Dubai](/locations/uae/dubai/services/personal-drivers). The [Dubai overview](/locations/uae/dubai) lists our other services, and you can [request a nanny here](/employers/request-staff).
 

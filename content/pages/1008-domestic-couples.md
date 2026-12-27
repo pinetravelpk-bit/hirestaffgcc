@@ -4,7 +4,7 @@ keyword: domestic couples recruitment gcc
 title: Domestic Couples Recruitment GCC | Two Roles, One Home
 description: Thinking of hiring a married couple for your villa? See which role pairs work, how two contracts are handled, what housing they need and how to plan for risk.
 h1: Domestic Couples Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Two employees who already know how to work together
@@ -156,7 +156,7 @@ If you reached three or fewer, two separate workers will give you more flexibili
 
 The model needs space. Villas with annexes in [Riyadh](/locations/saudi-arabia/riyadh), farms around Al Ain and Al Kharj, beach homes in Fujairah and Barka, and large family houses in Kuwait's suburbs all have the room. In dense districts such as Salmiya or Dubai Marina, housing is the obstacle and most families choose single live-out staff.
 
-HireStaff GCC can search for a couple across borders or among people already in your country. We work with licensed partners for permits and contracts, and we tell you early if two suitable single candidates would serve you better.
+HireStaff GCC can search for a couple in Pakistan and in other source countries. You sponsor both people through the licensed channel in your country, and we tell you early if two suitable single candidates would serve you better.
 
 ## Frequently asked questions
 

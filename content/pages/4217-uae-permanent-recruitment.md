@@ -4,7 +4,7 @@ keyword: recruitment agency uae
 title: Recruitment Agency UAE: Permanent Hiring in All Emirates
 description: Using a recruitment agency in the UAE for permanent staff? Learn which licence it needs, how job titles, transfers and Emirati quotas shape every hire.
 h1: Recruitment Agency in the UAE for Permanent Staff
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## What the agency does, and what stays with you
@@ -133,7 +133,7 @@ Think about it at recruitment stage. A regional sales manager for all seven emir
 
 Send the reason for the vacancy, the entity name, the emirate, the reporting line, the job's three hardest tasks, the package, and the names of companies you admire or will not touch. Tell us who left the job and why.
 
-You then get a view on whether the package will find somebody in the country, a small group of people we have spoken with, notes on notice and visa status, and help to close. The general method is described under [permanent recruitment](/services/corporate-recruitment/permanent-recruitment), and the wider country background sits on the [UAE page](/locations/uae). For a leadership post, read about [executive search in the UAE](/locations/uae/services/executive-search). Ready to begin? [Send us the vacancy](/employers/submit-job-requirements).
+You then get a view on whether the package will attract somebody, a small group of people we have spoken with, notes on notice periods and documents, and help to close. The general method is described under [permanent recruitment](/services/corporate-recruitment/permanent-recruitment), and the wider country background sits on the [UAE page](/locations/uae). For a leadership post, read about [executive search in the UAE](/locations/uae/services/executive-search). Ready to begin? [Send us the vacancy](/employers/submit-job-requirements).
 
 ## Frequently asked questions
 

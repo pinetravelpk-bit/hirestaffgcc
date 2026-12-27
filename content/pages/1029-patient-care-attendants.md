@@ -4,7 +4,7 @@ keyword: patient care attendants recruitment gcc
 title: Patient Care Attendants Recruitment GCC: Ward and Home
 description: Patient care attendants for Gulf hospitals, long-term care units and homes. See duties, limits, a bedside skills test, shift cover and what moves the cost.
 h1: Patient Care Attendants Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Who does what at the bedside
@@ -112,7 +112,7 @@ The employer pays for recruitment, never the attendant. You can set out your num
 
 1. **Brief.** Tell us the setting, patients per attendant, shift pattern, languages used on the ward and start date.
 2. **Title check.** Confirm with the regulator or your licensing office how the post is classed.
-3. **Search.** We look at candidates already in the Gulf and, for larger groups, at trained aides overseas through licensed recruitment partners.
+3. **Search.** We look at experienced candidates in Pakistan and, for larger groups, at trained aides in other countries through licensed recruitment partners.
 4. **Screening call.** A conversation about real patients, not a script. We test the working language at the same time.
 5. **Practical test and references.** We ask former charge nurses about reliability and gentleness.
 6. **Your interview.** Include the nurse who will supervise the person.

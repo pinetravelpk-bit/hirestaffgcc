@@ -4,7 +4,7 @@ keyword: it support bahrain
 title: IT Support Bahrain: Hire Helpdesk and Field Staff
 description: IT support in Bahrain: decide between your own technician, a contractor or a service firm. See tests, on-call pay, data rules and how to find local talent.
 h1: Hire IT Support Staff in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Broken now, or breaking every week?
@@ -118,7 +118,7 @@ A simple ladder: first line, second line, responsible for one system, administra
 
 ## How to start with us
 
-Send the number of users, places, systems and the hours that must be covered. Add the last ten tickets, with names removed. They tell us more than a job description. We recruit locally, run the stations with your lead technician and check references with a question that always helps: "Would you give this person your password?"
+Send the number of users, places, systems and the hours that must be covered. Add the last ten tickets, with names removed. They tell us more than a job description. We recruit from Pakistan and other countries, run the stations by video with your lead technician and check references with a question that always helps: "Would you give this person your password?"
 
 The [IT support staff service page](/services/corporate-recruitment/it-support-staff) covers levels and certificates across the Gulf. Short projects fit [contract staffing in Bahrain](/locations/bahrain/services/contract-staffing), and work from home is treated under [remote staffing](/locations/bahrain/services/remote-staffing). For software teams, see [technology companies](/industries/technology-software). Offices in two countries may want to read [IT support staff in Saudi Arabia](/locations/saudi-arabia/services/it-support-staff). The [Bahrain overview](/locations/bahrain) explains permits. Then [ask for a quote](/employers/get-a-staffing-quote).
 

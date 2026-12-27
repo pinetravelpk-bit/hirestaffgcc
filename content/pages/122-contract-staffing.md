@@ -4,7 +4,7 @@ keyword: contract staffing gcc
 title: Contract Staffing GCC: Contract Staff Services | HireStaff
 description: Contract staffing in the GCC: skilled staff on the provider's payroll and visa for projects, outsourced roles and headcount limits, on clear monthly rates.
 h1: Contract Staffing in the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Skilled people without adding permanent headcount
@@ -13,7 +13,7 @@ updated: 2026-12-18
 
 Contract staffing, sometimes called payroll staffing or staff on contract, has become one of the most common ways of resourcing work in the Gulf. Government entities, oil and gas operators, telecoms companies, banks, hospitals, construction contractors and multinationals all use contract staff alongside their permanent employees. It gives them access to skilled people quickly, keeps fixed headcount under control, and transfers much of the employment administration to a specialist provider.
 
-HireStaff GCC's contract staffing services in the GCC cover the full cycle: recruitment, onboarding, visas, payroll, benefits, compliance, and support for contract staff throughout their assignments.
+HireStaff GCC's contract staffing services in the GCC cover the search, screening, interviews and paperwork for contract staff. The employment, visa and payroll sit with you or with a company licensed in your country, not with us.
 
 ## How does contract staffing work in the GCC?
 
@@ -150,7 +150,7 @@ It is usually a monthly rate per contractor, made up of salary and allowances, v
 
 ### Can you put a candidate we found on your payroll?
 
-Yes. Payrolling a candidate you have selected is a common service, with lower fees than full recruitment.
+Not on ours. HireStaff GCC is based in Pakistan and does not sponsor or pay workers in the Gulf. A company licensed in your country can payroll the person, and we can screen the candidate and prepare the papers.
 
 ### Who pays end-of-service gratuity for contract staff?
 

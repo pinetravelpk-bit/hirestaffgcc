@@ -4,7 +4,7 @@ keyword: chef recruitment qatar
 title: Chef Recruitment in Qatar for Restaurants and Cafés
 description: Chef recruitment in Qatar explained for owners: who to hire first, food handler licensing, a kitchen trial that works, Ramadan rosters and hiring from abroad.
 h1: Chef Recruitment in Qatar: Building a Restaurant Kitchen
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Hire for the menu you can sell on a Monday
@@ -138,7 +138,7 @@ Cool the kitchen, or at least the pass. Put the tip rule on paper. Let a commis 
 
 ## Working with HireStaff GCC
 
-We recruit head chefs, sous chefs, specialists and kitchen teams for restaurants, cafés, central kitchens and groups in Qatar. We begin with your menu, your costs and your worst night. Then we shortlist, arrange trials, check past kitchens and coordinate permits.
+We recruit head chefs, sous chefs, specialists and kitchen teams for restaurants, cafés, central kitchens and groups in Qatar. We begin with your menu, your costs and your worst night. Then we shortlist, arrange filmed cooking trials, check past kitchens and prepare papers for the permits you apply for.
 
 The [restaurant chefs service page](/services/hospitality-retail-staffing/restaurant-chefs) lists kitchen roles in detail. Look also at [commis chefs](/services/hospitality-retail-staffing/commis-chefs), at [restaurants and cafés as employers](/industries/restaurants-cafes) and, for hotel kitchens, at [hotel staff in Qatar](/locations/qatar/services/hotel-staff). More roles appear under [recruitment in Qatar](/locations/qatar). When the menu is on paper, [post the job](/employers/post-a-job).
 

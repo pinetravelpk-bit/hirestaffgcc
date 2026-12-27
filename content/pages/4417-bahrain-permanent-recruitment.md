@@ -4,7 +4,7 @@ keyword: recruitment agency bahrain
 title: Recruitment Agency Bahrain: Permanent Staff Hiring
 description: Choose a recruitment agency in Bahrain for permanent staff. See the LMRA transfer clock, the citizen-first search, Tamkeen tracks and full employer costs.
 h1: Recruitment Agency in Bahrain for Permanent Hiring
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Three doors into a permanent job
@@ -46,7 +46,7 @@ You can treat this month as a delay, or you can use it. Firms that use it write 
 
 The second one gets fewer clicks and better people. It also gives you a clear reason if you later explain why an applicant did not fit. Keep the applications and short notes about each decision, because an honest record helps with every later request.
 
-HireStaff GCC runs the local search in the same way as any other search: calls, interviews, tests. We do not post an advert only to tick a box.
+HireStaff GCC runs the overseas search in the same way every time: calls, interviews, tests. We do not post an advert only to tick a box.
 
 ## What Tamkeen can change in your offer
 

@@ -4,7 +4,7 @@ keyword: private chef kuwait
 title: Private Chef Kuwait: Villa, Diwaniya and Chalet Cooking
 description: Hire a private chef in Kuwait: household or company permit, tasting menus with Kuwaiti dishes, diwaniya nights, camp kitchens and what changes a chef's pay.
 h1: Hire a Private Chef in Kuwait
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## A chef for a house that entertains
@@ -104,7 +104,7 @@ If two branches of the family share the big kitchen, set times. Lunch for downst
 
 **Already in Kuwait.** The strongest pool. Hotel and restaurant chefs who want regular hours, and chefs from other homes. For the first group, the residence has to change category, which is only possible when the rules allow it. Get that answer from the authorities before anybody resigns. For the second, you need a release and a registered transfer.
 
-**From abroad.** A domestic recruit must come from one of the countries the Interior Ministry has approved. That may exclude the Lebanese, Moroccan or Turkish chef you had in mind for a household permit. If you want that cuisine, a chef employed through a company may be the lawful road.
+**From abroad.** A domestic recruit must come from one of the countries the Interior Ministry has approved. Pakistan is not on the reported list either. That may exclude the Lebanese, Moroccan or Turkish chef you had in mind for a household permit. If you want that cuisine, a chef employed through a company may be the lawful road.
 
 HireStaff GCC searches among cooks and chefs, arranges tastings and checks references. For household sponsorship we work with licensed domestic labour offices. We do not cater events ourselves.
 

@@ -4,7 +4,7 @@ keyword: airports and aviation support recruitment gcc
 title: Airports and Aviation Support Recruitment GCC | Ground Staff
 description: Airports and aviation support recruitment in the GCC: ramp, passenger service, cargo, cabin cleaning and maintenance staff, with airside pass planning.
 h1: Airports and Aviation Support Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Follow one aircraft for an hour
@@ -131,7 +131,7 @@ Finish with a question about rosters. Night work, rotating rest days and holiday
 
 Share the airport, handling activity, number of daily flights, shift pattern, equipment, courses you provide and the pass timeline you have been given. State which certificates must be valid on day one and which you will pay for.
 
-We search for candidates and prepare files, while permits and labour supply run through licensed partners where the law requires it. For a group intake, a [consultation](/employers/book-a-consultation) is the best first step. For a few posts, use the [request staff](/employers/request-staff) form.
+We search for candidates and prepare files, while you obtain the permits, or a licensed local supplier does so where the law requires it. For a group intake, a [consultation](/employers/book-a-consultation) is the best first step. For a few posts, use the [request staff](/employers/request-staff) form.
 
 ## Frequently asked questions
 

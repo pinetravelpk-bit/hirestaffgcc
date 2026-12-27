@@ -4,7 +4,7 @@ keyword: private chef bahrain
 title: Private Chef Bahrain: Hire for Your Home or Events
 description: Hire a private chef in Bahrain for daily dining, majlis nights or a yacht. Compare a household cook permit with caterers, and plan a proper tasting.
 h1: Hire a Private Chef in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## One dinner or every dinner?
@@ -110,7 +110,7 @@ One more habit helps in Bahrain, where guests are often announced by a phone cal
 
 ## Our part
 
-HireStaff GCC finds chefs for homes, estates and companies. We are not a catering firm and cannot send dinner tonight. We collect menus, call former employers, organise the two-service tasting and explain which permit fits. An LMRA-licensed office completes the household contract.
+HireStaff GCC finds chefs for homes, estates and companies. We are not a catering firm and cannot send dinner tonight. We collect menus, call former employers, organise a filmed two-service cooking test and explain which permit fits. An LMRA-licensed office completes the household contract.
 
 If your needs are simpler, [a home cook in Bahrain](/locations/bahrain/services/home-cooks) may suit you better and cost less. The [private chef service page](/services/domestic-household-staffing/private-chefs) covers the role itself, and [private households](/industries/households-private-families) shows how we support larger homes. General rules are on the [Bahrain page](/locations/bahrain). To start, [send us three menus you love](/employers/request-staff).
 

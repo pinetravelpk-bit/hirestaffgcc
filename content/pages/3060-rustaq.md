@@ -4,7 +4,7 @@ keyword: staffing agency rustaq
 title: Staffing Agency Rustaq: Care, Building and Tourism Staff
 description: Staffing advice for Rustaq, Oman: licensed clinic staff, building trades, fort and hot spring tourism, teachers, farm hands and home carers for villages.
 h1: Staffing Agency in Rustaq for Clinics, Contractors, Tourism and Homes
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## A regional town with city responsibilities
@@ -120,7 +120,7 @@ Rustaq is friendly, and people greet strangers. Newcomers who learn twenty words
 
 ## How to use HireStaff GCC from Rustaq
 
-We are happy with small requests. One pharmacist, two tilers or a carer for a grandfather is a complete assignment. We prepare the brief with you by phone, find suitable candidates in South Al Batinah and elsewhere in [Oman](/locations/oman), run tests by video or at your site, and explain the permit route. A licensed partner completes any part that needs a licence.
+We are happy with small requests. One pharmacist, two tilers or a carer for a grandfather is a complete assignment. We prepare the brief with you by phone, find suitable candidates in Pakistan and other countries, run tests by video, and explain the permit route you will follow in [Oman](/locations/oman). A licensed partner completes any part that needs a licence.
 
 If your work also takes you to the coast or to [Nizwa](/locations/oman/nizwa) on the other side of the mountains, tell us, since a shared team may cover both. Start by [sending the job details](/employers/submit-job-requirements): who left, what they did all day, and what you wish they had done.
 

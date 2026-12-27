@@ -4,12 +4,12 @@ keyword: request staff gcc
 title: Request Staff in the GCC | Hire Workers & Find Manpower
 description: Request staff in the GCC: submit a staff hiring request to hire workers, professionals or manpower in the UAE, Saudi Arabia, Qatar, Kuwait, Oman or Bahrain.
 h1: Request Staff
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## Tell us who you need, and we will find them
 
-> **Quick answer:** To request staff in the GCC, submit a staff hiring request with the job titles, number of people, country and city, working pattern, requirements, salary range and start date. We review the request, confirm the best service (permanent recruitment, contract or temporary staffing, or manpower supply), agree written terms, and begin sourcing and screening candidates. You interview and select, and we support permits and onboarding.
+> **Quick answer:** To request staff in the GCC, submit a staff hiring request with the job titles, number of people, country and city, working pattern, requirements, salary range and start date. We review the request, confirm the best service (permanent recruitment, contract or temporary staffing, or manpower supply), agree written terms, and begin sourcing and screening candidates. You interview and select, then provide the visa and air ticket, and we get the candidate ready to travel.
 
 Whether you need one receptionist for a clinic in Riyadh, fifty housekeeping staff for a hotel opening in Doha, a team of electricians for a maintenance contract in Abu Dhabi, or a nanny for a family in Kuwait, the process starts the same way: a clear request. This page explains what to include, what happens after you submit, and how to get the best results when you hire workers or find manpower in the Gulf.
 
@@ -35,12 +35,12 @@ If you are not sure about some details, such as the right salary for a role in a
 1. **Review.** A recruiter reviews your request and contacts you to clarify details.
 2. **Advice.** We confirm the best service, realistic timelines, market salaries and any compliance considerations, such as nationalisation or licensing.
 3. **Terms.** We send written terms covering fees, timelines, replacement guarantees and responsibilities.
-4. **Sourcing.** We search our candidate network, advertise where appropriate and approach suitable candidates, in the country or overseas through licensed partners.
+4. **Sourcing.** We search our candidate network in Pakistan, advertise where appropriate and approach suitable candidates in other countries through licensed partners.
 5. **Screening.** Candidates are interviewed, tested and verified according to the role.
 6. **Shortlist.** You receive a shortlist with profiles and our assessment.
 7. **Selection.** You interview, run any tests and choose.
-8. **Offer and permits.** We support offers, work permits, licensing and travel.
-9. **Onboarding.** We help prepare arrival and check in during the first weeks.
+8. **Offer and permits.** We support the offer and the candidate's papers. You apply for the work permit and visa and send the air ticket.
+9. **Onboarding.** We brief the candidate before the flight and check in during the first weeks.
 
 ## Types of staff you can request
 

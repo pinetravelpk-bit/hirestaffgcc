@@ -4,7 +4,7 @@ keyword: maid kuwait city
 title: Maid Kuwait City: Hire a Housemaid for Your Home
 description: Hiring a maid in Kuwait? Learn the licensed office route, the six-month guarantee, approved source countries and how to set duties in a Kuwait City home.
 h1: Hiring a Maid in Kuwait City
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Start here if you need help at home
@@ -19,7 +19,7 @@ If you want the basic comparison between live-in and live-out help, our [housema
 
 Two developments matter if you last hired a few years ago.
 
-**Source countries.** In June 2026 the Ministry of Interior limited new domestic recruitment to a list of approved countries, reported as ten. An office may still show you old files from places that are now closed. Ask which list it is using, on which date, and get the answer in the contract.
+**Source countries.** In June 2026 the Ministry of Interior limited new domestic recruitment to a list of approved countries, reported as ten. An office may still show you old files from places that are now closed. Ask which list it is using, on which date, and get the answer in the contract. We are based in Pakistan, which is not on the list as reported, so for Kuwait we look for maids in the approved countries through licensed partners.
 
 **Online sponsorship.** Domestic worker and driver services moved further into the Sahel app, with limits on how many people a household may sponsor. Reports describe different limits for married, divorced, widowed and single sponsors. Look at your own allowance in the app before you pay an office a deposit.
 

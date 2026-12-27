@@ -4,7 +4,7 @@ keyword: it support staff saudi arabia
 title: IT Support Staff Saudi Arabia: Hire Technicians in KSA
 description: Hire IT support staff in Saudi Arabia: the quota for technical jobs, Arabic help desks, remote branches, Ramadan cover and a practical bench test.
 h1: Hiring IT Support Staff in Saudi Arabia
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The nearest technician is a flight away
@@ -144,7 +144,7 @@ At the end, ask a branch manager and not the IT manager for feedback.
 
 ## Tell us about your network
 
-We need the number of users, the sites, main systems, languages, hours, present team with occupation codes, and the three faults that cost you most last quarter. From this we can define the roles, search among Saudi and resident candidates, run the bench test and organise interviews. Regional information about the role is on the [IT support staff](/services/corporate-recruitment/it-support-staff) page. Employers in software and [technology](/industries/technology-software) or [telecommunications](/industries/telecommunications) will find more on their sector pages. Ready? [Request staff](/employers/request-staff).
+We need the number of users, the sites, main systems, languages, hours, present team with occupation codes, and the three faults that cost you most last quarter. From this we can define the roles, search in Pakistan and other countries for the posts open to expatriates, run the bench test online and organise interviews. Regional information about the role is on the [IT support staff](/services/corporate-recruitment/it-support-staff) page. Employers in software and [technology](/industries/technology-software) or [telecommunications](/industries/telecommunications) will find more on their sector pages. Ready? [Request staff](/employers/request-staff).
 
 ## Frequently asked questions
 

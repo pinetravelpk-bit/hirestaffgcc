@@ -4,7 +4,7 @@ keyword: medical technicians recruitment gcc
 title: Medical Technicians Recruitment GCC | Theatre to Dialysis
 description: Hire anaesthesia, theatre, dialysis, ECG, sterilisation, eye and biomedical technicians in the GCC. Device lists, bench tests, licence titles and call rotas.
 h1: Medical Technicians Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The people beside the machine
@@ -148,7 +148,7 @@ A technician pays nothing to be placed. For a quotation, list each speciality se
 
 We begin with a call to the unit head and not only with HR. We ask what the last technician did well and what broke. From this we write a short brief with device names, shift pattern and must-have tasks.
 
-Candidates come from local licensed technicians, other Gulf hospitals and overseas institutes, with licensed partners in source countries where that's required. We screen by phone using speciality questions, collect logbooks and certificates, and arrange a bench test at your site or by video with a supervisor present.
+Candidates come from local licensed technicians, other Gulf hospitals and overseas institutes, with licensed partners in source countries where that's required. We screen by phone using speciality questions, collect logbooks and certificates, and arrange a bench test by video with your supervisor watching.
 
 You then receive a comparison of three things: what each person has done, what they'd need to learn, and what the licence would allow. [Tell us the unit and the machines](/employers/request-staff) to get started.
 

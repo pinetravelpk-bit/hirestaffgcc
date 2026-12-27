@@ -4,7 +4,7 @@ keyword: facility supervisors recruitment gcc
 title: Facility Supervisors Recruitment GCC: Hands-On Leaders
 description: Facility supervisors recruitment in the GCC: scope, building walk test, contractor control, summer readiness, safety duties, authority levels and pay factors.
 h1: Facility Supervisors Recruitment in the GCC for Offices, Towers and Campuses
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## One number to call when anything goes wrong
@@ -144,7 +144,7 @@ By then, the noise on the phone should be lower. Complaints that remain should b
 
 ## Starting the search
 
-Send HireStaff GCC the building type and age, floor area, systems, team size, service providers, working hours, on-call expectation and the authority you are willing to give. We will help you turn this into a clear role, screen supervisors, organise the building walk and cooperate with licensed partners on permits.
+Send HireStaff GCC the building type and age, floor area, systems, team size, service providers, working hours, on-call expectation and the authority you are willing to give. We will help you turn this into a clear role, screen supervisors, film a building walk as a test and prepare the papers you need for the permit.
 
 Many clients recruit the [security supervisor](/services/manpower-contract-staffing/security-supervisors) at the same time, because both posts share emergency duties. To set a date for a conversation, go to [book a consultation](/employers/book-a-consultation).
 

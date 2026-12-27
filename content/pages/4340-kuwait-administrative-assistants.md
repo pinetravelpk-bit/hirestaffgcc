@@ -4,7 +4,7 @@ keyword: administrative assistant kuwait
 title: Administrative Assistant Kuwait: Hire Office Staff
 description: Hire an administrative assistant in Kuwait who fits your office. Compare the admin roles, Arabic needs, permit titles, tests, hours and candidate sources.
 h1: Hiring an Administrative Assistant in Kuwait
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Behind every signature there is someone who prepared it
@@ -132,7 +132,7 @@ Your assistant is pregnant, travels for a month or has an exam. A free cousin at
 
 ## How we help with office hires
 
-HireStaff GCC looks for administrative assistants, coordinators, document controllers and reception staff for companies across Kuwait, citizens and foreign residents. You receive a few people with samples of their own letters. We check documents, and leave ministry steps to you or to licensed partners.
+HireStaff GCC looks for administrative assistants, coordinators, document controllers and reception staff in Pakistan and other countries for companies across Kuwait. You receive a few people with samples of their own letters. We check documents, and leave ministry steps to you or to licensed partners.
 
 More detail on the profession itself is on the [administrative assistants service page](/services/corporate-recruitment/administrative-assistants). For senior secretarial and management posts, see [permanent recruitment in Kuwait](/locations/kuwait/services/permanent-recruitment), and for districts and general rules the [Kuwait page](/locations/kuwait). Then [tell us about the desk you need to fill](/employers/request-staff).
 

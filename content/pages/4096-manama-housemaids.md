@@ -4,7 +4,7 @@ keyword: housemaid manama
 title: Housemaid Manama: Hire Household Help the Legal Way
 description: Hire a housemaid in Bahrain the lawful way: LMRA-licensed agency, three-party contract, permits for expats, and duties for Manama flats and villas.
 h1: Hire a Housemaid in Manama
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## What the process looks like
@@ -131,7 +131,7 @@ Then ask a question that nobody likes: "Tell me about a placement that failed." 
 
 ## Working with HireStaff GCC in Manama
 
-We listen first and sometimes advise against hiring. If full-time help makes sense, we write the profile, find candidates and work with LMRA-licensed agencies for the contract and permit. If school runs are half of the workload, look at [family drivers in Manama](/locations/bahrain/manama/services/personal-drivers). You may also want to see how we support [private families](/industries/households-private-families) or the [full range of services in Manama](/locations/bahrain/manama). When it suits you, [send us your household details](/employers/request-staff).
+We listen first and sometimes advise against hiring. If full-time help makes sense, we write the profile and find candidates, and you complete the contract and permit through an LMRA-licensed agency. If school runs are half of the workload, look at [family drivers in Manama](/locations/bahrain/manama/services/personal-drivers). You may also want to see how we support [private families](/industries/households-private-families) or the [full range of services in Manama](/locations/bahrain/manama). When it suits you, [send us your household details](/employers/request-staff).
 
 ## Frequently asked questions
 

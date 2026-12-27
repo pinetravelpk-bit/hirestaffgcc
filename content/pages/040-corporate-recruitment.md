@@ -4,7 +4,7 @@ keyword: corporate recruitment gcc
 title: Corporate Recruitment GCC for Growing Firms | HireStaff GCC
 description: Corporate recruitment in the GCC: permanent hiring, executive search, bulk recruitment, administrative and IT roles, with screening and local hiring guidance.
 h1: Corporate Recruitment in the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Corporate recruitment built for Gulf employers
@@ -31,7 +31,7 @@ We work with start-ups hiring their first team, mid-size companies scaling into 
 | 4. Screening | Structured interviews, skills checks, reference and qualification checks | A shortlist with a short report on each candidate |
 | 5. Interviews | We schedule interviews, brief candidates and collect feedback | Faster, better-prepared interviews |
 | 6. Offer | We test expectations, manage counter-offers and notice periods | An accepted offer on agreed terms |
-| 7. Onboarding | We coordinate permit and onboarding steps and stay in contact through probation | A smoother first 90 days |
+| 7. Onboarding | You arrange the work permit and ticket, we prepare the candidate's documents, and we stay in contact through probation | A smoother first 90 days |
 
 ## What makes corporate recruitment in the GCC different
 

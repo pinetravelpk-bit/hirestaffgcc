@@ -4,7 +4,7 @@ keyword: caregiver qatar
 title: Caregiver in Qatar for Elderly Parents: A Family Guide
 description: Find a caregiver in Qatar for an elderly parent. Learn what public home care offers, what a caregiver may do, how to share the week, and how to hire lawfully.
 h1: Hiring an Elderly Caregiver in Qatar
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Before you look for a person, look at the week
@@ -126,7 +126,7 @@ Grief is part of this work. When an elder dies, the caregiver has often been the
 
 ## What we do, and what we leave to doctors
 
-HireStaff GCC helps you describe the need, finds caregivers with real experience, checks references by phone and works with licensed offices on contracts and permits. We do not assess health, change medicines or provide a nursing service. Where the case sounds clinical, we say so and point you to a licensed provider.
+HireStaff GCC helps you describe the need, finds caregivers with real experience and checks references by phone. You complete the contract and permit through a licensed office. We do not assess health, change medicines or provide a nursing service. Where the case sounds clinical, we say so and point you to a licensed provider.
 
 Background on the role is on our [elderly caregiver service page](/services/healthcare-care-staffing/elderly-caregivers), with a separate page for [dementia caregivers](/services/healthcare-care-staffing/dementia-caregivers). Companies that provide care at home can read about [recruiting for home healthcare](/industries/home-healthcare). For everything else in the country, start at the [Qatar page](/locations/qatar). To talk it through, [arrange a consultation](/employers/book-a-consultation).
 

@@ -4,7 +4,7 @@ keyword: electrician oman
 title: Electrician Oman | Hiring Electricians by Trade Title
 description: Hire an electrician in Oman without a refused permit. Which electrical titles are for Omanis, who may sign wiring, and how to test for site and plant work.
 h1: How to Hire an Electrician in Oman: Titles, Licences and Tests
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## One trade, many permit titles
@@ -128,7 +128,7 @@ Budget for tools too. Insulated tools, a proper tester and arc-rated clothing ar
 
 ## How we recruit electricians for Oman
 
-HireStaff GCC first checks the title, then looks for Omani candidates, then for electricians already resident and free to transfer, and only then abroad. We organise bench tests with your engineer or a test centre. We do not carry out electrical works. Read more about [electricians in the Gulf](/services/manpower-contract-staffing/electricians), about [MEP and engineering employers](/industries/engineering-mep) and about [construction workers in Oman](/locations/oman/services/construction-workers) for mixed site crews. The wider rules are on the [Oman page](/locations/oman). For larger crews, use the [bulk manpower form](/employers/request-bulk-manpower) and attach drawings or a scope list.
+HireStaff GCC first checks the title. If it is open to new arrivals, we look for electricians abroad; if not, you will need an Omani or a resident who is free to transfer. We organise bench tests with your engineer or a test centre. We do not carry out electrical works. Read more about [electricians in the Gulf](/services/manpower-contract-staffing/electricians), about [MEP and engineering employers](/industries/engineering-mep) and about [construction workers in Oman](/locations/oman/services/construction-workers) for mixed site crews. The wider rules are on the [Oman page](/locations/oman). For larger crews, use the [bulk manpower form](/employers/request-bulk-manpower) and attach drawings or a scope list.
 
 ## Frequently asked questions
 

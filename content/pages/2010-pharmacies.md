@@ -4,7 +4,7 @@ keyword: pharmacies recruitment gcc
 title: Pharmacies Recruitment GCC: Pharmacists and Counter Teams
 description: Recruit pharmacists, pharmacy technicians, beauty advisers and stock staff for Gulf pharmacies. Includes a counter test, late-shift plans and licence rules.
 h1: Pharmacies Recruitment in the GCC for Chains and Independents
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Two businesses under one green cross
@@ -118,7 +118,7 @@ Encourage reporting of near misses without blame. A branch that reports none is 
 
 ## How to use HireStaff GCC for pharmacy vacancies
 
-Tell us your branch list, opening hours, licence status and the balance between prescriptions and retail. We search for pharmacists who already hold local licences and for those who qualify to apply, run the counter test, check references and arrange interviews. Support roles such as cashiers and riders can be recruited alongside. The work is delivered through properly licensed channels in each country, and applicants do not buy their way onto a shortlist.
+Tell us your branch list, opening hours, licence status and the balance between prescriptions and retail. We search for pharmacists in Pakistan and abroad who hold a Gulf licence or qualify to apply, run the counter test, check references and arrange interviews. Support roles such as cashiers and riders can be recruited alongside. The work is delivered through properly licensed channels in each country, and applicants do not buy their way onto a shortlist.
 
 More role detail is available for [pharmacists](/services/healthcare-care-staffing/pharmacists) and for [cashiers](/services/hospitality-retail-staffing/cashiers). If you are opening several branches at once, send the schedule by [requesting bulk manpower](/employers/request-bulk-manpower).
 

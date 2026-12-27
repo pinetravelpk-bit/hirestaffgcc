@@ -4,7 +4,7 @@ keyword: property management recruitment gcc
 title: Property Management Recruitment GCC | Tower and Villa Teams
 description: Staff towers, compounds, malls and villa communities in the Gulf. Roles, portfolio sizes, a complaints test, summer AC cover and owners association skills.
 h1: Property Management Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The lift stops at seven on a Thursday
@@ -118,7 +118,7 @@ Owners who allow this month are rewarded with fewer emergencies. Those who deman
 
 ## Support from HireStaff GCC
 
-We recruit complete property teams or single posts, from a building supervisor in Ajman to a community director in Riyadh. Send the number of units, building ages, current contracts and problems you want solved. We prepare a structure, screen people through the written complaint test and practical trade checks, and coordinate joining steps through licensed channels in the country concerned. Candidates pay nothing for this.
+We recruit complete property teams or single posts, from a building supervisor in Ajman to a community director in Riyadh. Send the number of units, building ages, current contracts and problems you want solved. We prepare a structure, screen people through the written complaint test and practical trade checks, and get their papers ready for the visa you arrange. Candidates pay nothing for this.
 
 You can compare options with a [staffing quote](/employers/get-a-staffing-quote) that separates permanent, contract and outsourced posts.
 

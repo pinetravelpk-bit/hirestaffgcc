@@ -4,7 +4,7 @@ keyword: contract staffing dubai
 title: Contract Staffing Dubai: Skilled People for Fixed Projects
 description: How contract staffing works in Dubai for IT, engineering and finance teams: visas, free zones, rate build-up, permits and a clean end to each assignment.
 h1: Contract Staffing in Dubai for Projects and Headcount Limits
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The problem it solves here
@@ -39,7 +39,7 @@ Contract staffing fails in Dubai over permissions more often than over people. S
 
 Dubai has made movement between the zones and the mainland easier in recent years, with a permit scheme that lets free zone firms carry out certain mainland activities. It has conditions, so ask how it applies to your case rather than assuming that it does.
 
-HireStaff GCC recruits and coordinates contract professionals, with employment and visas handled through licensed partners. We tell you which company will be the legal employer before you interview.
+HireStaff GCC recruits contract professionals, with employment and visas handled by you or by a company licensed in the UAE. We tell you which company will be the legal employer before you interview.
 
 ## Reading a rate properly
 

@@ -4,7 +4,7 @@ keyword: entertainment and leisure recruitment gcc
 title: Entertainment and Leisure Recruitment GCC | Park Crews
 description: How to staff theme parks, cinemas, arcades, water parks and seasonal attractions in the Gulf: roles, lifeguard tests, ride training and opening timelines.
 h1: Entertainment and Leisure Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Staffing a place where people come to have fun
@@ -125,7 +125,7 @@ If they cannot, do not move them to a second attraction. Extend the shadowing in
 
 Keep ride maintenance, aquatics leadership, safety and duty management on your own payroll. These people hold knowledge of your specific equipment. Guest hosts, stewards, parking crews and cleaners can be contracted more easily, provided the supervisor is stable. Performers are usually hired per production.
 
-HireStaff GCC works with operators on both sides of this split. We help write role profiles, screen applicants, arrange group assessments and coordinate mobilisation through licensed channels in the country where the venue sits. You can send a crew plan through [request bulk manpower](/employers/request-bulk-manpower), or ask for one manager through [request staff](/employers/request-staff). Applicants are not charged for being considered or placed.
+HireStaff GCC works with operators on both sides of this split. We help write role profiles, screen applicants, arrange online group assessments and prepare people to travel once the venue has issued visas and tickets. You can send a crew plan through [request bulk manpower](/employers/request-bulk-manpower), or ask for one manager through [request staff](/employers/request-staff). Applicants are not charged for being considered or placed.
 
 ## Frequently asked questions
 

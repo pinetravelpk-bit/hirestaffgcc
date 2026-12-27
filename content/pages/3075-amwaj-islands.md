@@ -4,12 +4,12 @@ keyword: staffing agency amwaj islands
 title: Staffing Agency Amwaj Islands | Resort and Home Staff
 description: Staff homes, hotels, the marina and managed buildings on Amwaj Islands, Bahrain. Learn what to outsource, how to vet pool and boat crew, and how to hire help.
 h1: Staffing Agency for Amwaj Islands Homes, Hotels, Marina and Buildings
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Living and working on made ground
 
-> **Quick answer:** A staffing agency for Amwaj Islands finds housekeepers, nannies, hotel and restaurant teams, marina hands, pool staff and building technicians for this waterfront community off Muharraq. Employers range from villa owners to owners' associations. HireStaff GCC defines each role, checks skills and permits, and works with LMRA-licensed agencies for domestic workers and supplied crews.
+> **Quick answer:** A staffing agency for Amwaj Islands finds housekeepers, nannies, hotel and restaurant teams, marina hands, pool staff and building technicians for this waterfront community off Muharraq. Employers range from villa owners to owners' associations. HireStaff GCC defines each role, checks skills and papers, and leaves permits to the employer and to LMRA-licensed agencies for domestic workers and supplied crews.
 
 Amwaj Islands is a group of man-made islands north-east of Muharraq. Bridges lead to villas with private moorings, apartment blocks around a lagoon, hotels, a marina, restaurants, a school and small shops. Bahrain International Airport is a short drive away, and the newer Dilmunia development lies nearby.
 

@@ -4,7 +4,7 @@ keyword: personal driver muscat
 title: Personal Driver Muscat | Hire a Private Driver in Oman
 description: Hire a personal driver in Muscat: who may drive for a household in Oman, police licence steps, mountain and wadi safety, school runs, housing and fair hours.
 h1: Hire a Personal Driver in Muscat, Oman
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Can a family employ a private driver in Oman?
@@ -128,7 +128,7 @@ If the inside of the house is the pressure point, start with [a maid agency in M
 
 ## How we can help you hire
 
-HireStaff GCC looks for Omani and resident candidates for private homes, checks licence and permit position before you meet anyone, and speaks with former employers. Permits run through licensed offices and the ministry's system. You will find more about [our work across Muscat](/locations/oman/muscat) and about [family employers](/industries/households-private-families). To begin, [send a request](/employers/request-staff) with your district, school times and cars.
+HireStaff GCC looks for candidates in Pakistan and other countries for private homes, checks whether the permit is open before you meet anyone, and speaks with former employers. Permits run through licensed offices and the ministry's system. You will find more about [our work across Muscat](/locations/oman/muscat) and about [family employers](/industries/households-private-families). To begin, [send a request](/employers/request-staff) with your district, school times and cars.
 
 ## Frequently asked questions
 

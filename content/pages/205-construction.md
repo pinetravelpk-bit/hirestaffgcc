@@ -4,7 +4,7 @@ keyword: construction recruitment gcc
 title: Construction Recruitment GCC: Engineers & Trades | HireStaff
 description: Construction recruitment across the GCC: project managers, engineers, quantity surveyors, HSE, supervisors and trades for contractors and developers.
 h1: Construction Recruitment in the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Building the teams behind the Gulf's skylines
@@ -118,7 +118,7 @@ By tracking their Saudization percentage, hiring Saudi nationals in eligible rol
 
 ### Do you support project demobilisation?
 
-Yes. We help plan final settlements, visa cancellations or transfers, and redeployment of experienced workers to new projects.
+Yes. We help you plan the end of a project, so that final settlements, visa cancellations and return tickets, which you handle as sponsor, are ready before the last shift.
 
 ### How long does it take to recruit a project manager in the GCC?
 

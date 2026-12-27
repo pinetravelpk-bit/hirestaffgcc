@@ -4,7 +4,7 @@ keyword: nanny qatar
 title: Nanny in Qatar: Permits, School Year and Family Life
 description: Hire a nanny in Qatar with fewer surprises. Compare local transfer and overseas hire, plan around the school year, holidays and travel, and check skills well.
 h1: Finding a Nanny in Qatar: A Guide for Parents
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## What parents in Qatar should settle first
@@ -119,7 +119,7 @@ Give a date. Let the child help choose a present and print photographs. Allow a 
 
 ## How we help parents in Qatar
 
-HireStaff GCC takes your brief, finds candidates, checks references and works with a licensed office for contracts and permits. We do not send hourly sitters, and we do not place anybody we would not want explained to a child.
+HireStaff GCC takes your brief, finds candidates and checks references, and a licensed office in Qatar completes your contract and permit. We do not send hourly sitters, and we do not place anybody we would not want explained to a child.
 
 The basics of the profession are on the [nanny service page](/services/domestic-household-staffing/nannies). If you need only an evening now and then, read about [babysitters in Qatar](/locations/qatar/services/babysitters) first. For full-time care, [send us the children's ages and your timetable](/employers/request-staff).
 

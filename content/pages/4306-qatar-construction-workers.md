@@ -4,7 +4,7 @@ keyword: construction workers qatar
 title: Construction Workers in Qatar: Hiring Crews by Trade
 description: Hire construction workers in Qatar by trade and region: gas expansion, roads and drainage, villas. Heat law, housing, trade tests and crew planning explained.
 h1: Construction Workers in Qatar: Building the Right Crew
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## After the stadiums: what Qatar builds now
@@ -149,7 +149,7 @@ The foreman should hold a one-page extract. The office should hold the full file
 
 ## How HireStaff GCC supports contractors
 
-We build the monthly labour plan with you, organise trade tests, recruit for your own payroll through licensed channels or bring in authorised suppliers, and check housing before arrival. For larger intakes, see [bulk recruitment in Qatar](/locations/qatar/services/bulk-recruitment). The trade overview is on the [construction workers page](/services/manpower-contract-staffing/construction-workers), the sector view under [construction](/industries/construction) and the country on [Qatar](/locations/qatar). Numbers ready? [Request bulk manpower](/employers/request-bulk-manpower).
+We build the monthly labour plan with you, organise trade tests in the source country, recruit people onto your own visas, and ask for housing details before arrival. For larger intakes, see [bulk recruitment in Qatar](/locations/qatar/services/bulk-recruitment). The trade overview is on the [construction workers page](/services/manpower-contract-staffing/construction-workers), the sector view under [construction](/industries/construction) and the country on [Qatar](/locations/qatar). Numbers ready? [Request bulk manpower](/employers/request-bulk-manpower).
 
 ## Frequently asked questions
 

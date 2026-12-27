@@ -4,7 +4,7 @@ keyword: bulk recruitment bahrain
 title: Bulk Recruitment Bahrain: Hiring Teams in Waves
 description: Bulk recruitment in Bahrain for plants, hotels, sites and shops. Work out quota, waves, medicals, beds and monthly fees before you hire twenty or two hundred.
 h1: Bulk Recruitment in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Start with arithmetic, not with adverts
@@ -126,7 +126,7 @@ A useful question: who will solve the problem on a Friday night when a worker is
 
 ## How we work on a group order
 
-We begin with the arithmetic sheet and tell you which part of the number is realistic. Then we write the test with your supervisors, run a citizen campaign, prepare overseas selection through licensed partners in the countries of origin, and keep one list that shows every person and the next step. You see drop-outs as well as successes. Workers do not pay for the job, and we ask each finalist whether anybody has demanded money.
+We begin with the arithmetic sheet and tell you which part of the number is realistic. Then we write the test with your supervisors, prepare selection in Pakistan and through licensed partners in other countries of origin, and keep one list that shows every person and the next step. You see drop-outs as well as successes. Workers do not pay for the job, and we ask each finalist whether anybody has demanded money.
 
 The [bulk recruitment service page](/services/corporate-recruitment/bulk-recruitment) explains the method across the Gulf. Trades for sites are treated on the page about [construction workers in Bahrain](/locations/bahrain/services/construction-workers), stores on [warehouse workers](/locations/bahrain/services/warehouse-workers), and factory context on [manufacturing](/industries/manufacturing). For groups on both sides of the causeway, compare [bulk recruitment in Saudi Arabia](/locations/saudi-arabia/services/bulk-recruitment). General rules are on the [Bahrain page](/locations/bahrain). Send your numbers through the [bulk manpower form](/employers/request-bulk-manpower).
 

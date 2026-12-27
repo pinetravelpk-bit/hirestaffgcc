@@ -4,7 +4,7 @@ keyword: disability support workers recruitment gcc
 title: Disability Support Workers Recruitment in the GCC
 description: Find disability support workers in the GCC for homes, schools and day centres. How to write the brief, test real skills, plan hours and avoid poor matches.
 h1: Disability Support Workers Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Support that starts with the person, not the diagnosis
@@ -140,7 +140,7 @@ Some do and some prefer their own staff. Schools can ask for qualifications, pol
 
 ### Is it better to hire locally or from abroad?
 
-Local candidates can meet the person, take part in trial sessions and often start sooner. Overseas recruitment widens the choice when you need rare skills or a certain language. For complex communication needs, an in-person trial is valuable enough that we usually search locally first.
+Local candidates can meet the person, take part in trial sessions and often start sooner. Overseas recruitment widens the choice when you need rare skills or a certain language. For complex communication needs, an in-person trial is so valuable that a person who already lives near you may suit you better than an overseas hire, and we will say so.
 
 ### Can one worker support two siblings with disabilities?
 

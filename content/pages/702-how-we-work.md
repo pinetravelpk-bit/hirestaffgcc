@@ -4,12 +4,12 @@ keyword: hirestaffgcc recruitment process
 title: How HireStaff GCC Works | Our Recruitment Process
 description: How HireStaff GCC works: our recruitment process from understanding your needs to sourcing, screening, compliance, placement, onboarding and follow-up.
 h1: How We Work
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## A clear, compliant process for every placement
 
-> **Quick answer:** The HireStaff GCC recruitment process has seven stages: (1) understand the need, (2) advise and agree terms, (3) source candidates through licensed channels, (4) screen and verify, (5) present a shortlist and support selection, (6) coordinate offers, permits and arrival, and (7) follow up after placement with replacements under agreed terms. The same principles apply to permanent recruitment, contract and temporary staffing, manpower supply and household staffing, adapted to each service and country.
+> **Quick answer:** The HireStaff GCC recruitment process has seven stages: (1) understand the need, (2) advise and agree terms, (3) source candidates through licensed channels, (4) screen and verify, (5) present a shortlist and support selection, (6) prepare the candidate while the employer provides the contract, visa and air ticket, and (7) follow up after placement with replacements under agreed terms. The same principles apply to permanent recruitment, contract and temporary staffing, manpower supply and household staffing, adapted to each service and country.
 
 How HireStaff GCC works is shaped by three commitments: understanding what our clients truly need, finding and screening people who match, and doing everything within the law and ethical standards of each GCC country. This page explains what happens at each stage, who is involved and what you can expect.
 
@@ -31,11 +31,11 @@ Candidates are assessed against the brief using methods matched to the role: str
 
 ## Stage 5: Present a shortlist and support selection
 
-You receive a shortlist of suitable candidates with profiles, assessment notes, salary expectations and availability. We arrange interviews, in person or by video, collect feedback and keep candidates informed. We advise on selection, but the decision is always yours.
+You receive a shortlist of suitable candidates with profiles, assessment notes, salary expectations and availability. We arrange interviews by video, collect feedback and keep candidates informed. We advise on selection, but the decision is always yours.
 
 ## Stage 6: Offers, permits and arrival
 
-We help prepare offers that comply with local labour law and match the agreed package, and present them to candidates. We then coordinate the steps that follow: document collection and attestation, work permit and visa applications through the relevant authority, medical tests, professional licensing, source-country procedures, travel and arrival. Employers remain the sponsor for permanent hires; for manpower supply, the licensed provider handles employment formalities.
+We help prepare offers that comply with local labour law and match the agreed package, and present them to candidates. The employer then applies for the work permit and visa and sends the air ticket. We look after the candidate's side: document collection and attestation, medical tests, licensing papers and home-country clearance. Employers remain the sponsor for permanent hires; for manpower supply, the licensed provider handles employment formalities.
 
 ## Stage 7: Follow up after placement
 
@@ -106,7 +106,7 @@ We judge our work by the results our clients and candidates care about: time to 
 
 ### How does HireStaff GCC work?
 
-We understand your need, advise and agree terms, source through licensed channels, screen and verify, present a shortlist, coordinate offers and permits, and follow up after placement.
+We understand your need, advise and agree terms, source through licensed channels, screen and verify, present a shortlist, prepare the candidate's papers while you arrange the visa and ticket, and follow up after placement.
 
 ### Who makes the final hiring decision?
 
@@ -130,7 +130,7 @@ No. Candidates and workers never pay recruitment fees at any stage.
 
 ### Who handles the work permit?
 
-For permanent hires, the employer is the sponsor and we help coordinate the steps. For manpower supply, the licensed provider handles employment formalities.
+For permanent hires, the employer is the sponsor, pays for the visa and air ticket, and applies through its own official account; we prepare the candidate's documents. For manpower supply, the licensed provider handles employment formalities.
 
 ### Can I interview candidates by video?
 
@@ -162,7 +162,7 @@ Against the agreed brief, using interviews, tests and verification results, and 
 
 ### Do you support onboarding?
 
-Yes. We coordinate arrival details, share onboarding checklists and check in during the first weeks.
+Yes. We confirm arrival details with you, brief the candidate and check in during the first weeks.
 
 ### What if the new hire does not work out?
 
@@ -186,7 +186,7 @@ We collect only the information needed for recruitment, share profiles only with
 
 ### Can I bring my own candidate into the process?
 
-Yes. We can screen, verify and support the permit and onboarding steps for a candidate you have already found, under agreed terms.
+Yes. We can screen, verify and prepare the papers of a candidate you have already found, under agreed terms.
 
 ### How do you work with source-country partners?
 
@@ -226,4 +226,4 @@ Yes. Terms, fees, guarantees and responsibilities are agreed in writing before r
 
 ### Can families visit for interviews?
 
-Yes, or interview by video.
+We are based in Pakistan, so families interview by video. An employer who wishes to travel to a selection day can ask us to plan one.

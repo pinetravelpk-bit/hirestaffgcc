@@ -4,7 +4,7 @@ keyword: permanent recruitment gcc
 title: Permanent Recruitment GCC: Permanent Hiring | HireStaff GCC
 description: Permanent recruitment in the GCC for professional, technical and managerial roles: market-tested briefs, screened shortlists, offers and guarantee periods.
 h1: Permanent Recruitment in the GCC
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 ## Hire people who stay and grow with your company
@@ -110,7 +110,7 @@ The offer stage is where many permanent hires are lost. Good candidates often re
 
 ## The notice period and onboarding
 
-Professionals in the GCC often have notice periods of one to three months, and longer for senior roles. During this time we keep the candidate engaged, help collect documents for the work permit, advise on attestation, and coordinate the start date. A structured first week, a clear 90-day plan and a named buddy all help new hires settle and perform sooner.
+Professionals in the GCC often have notice periods of one to three months, and longer for senior roles. During this time we keep the candidate engaged, collect the documents you need for the work permit, advise on attestation, and agree the start date with you. A structured first week, a clear 90-day plan and a named buddy all help new hires settle and perform sooner.
 
 ## Permanent recruitment and national workforce programmes
 

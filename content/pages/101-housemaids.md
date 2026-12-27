@@ -4,7 +4,7 @@ keyword: housemaids recruitment gcc
 title: Housemaids Recruitment GCC: Hire a Maid | HireStaff GCC
 description: Hire a housemaid in the GCC through a maid agency that screens candidates, explains every cost and uses the correct legal channel in your country.
 h1: Housemaids Recruitment in the GCC
-updated: 2026-12-19
+updated: 2026-12-28
 ---
 
 ## Hire a housemaid with confidence
@@ -47,7 +47,7 @@ Part-time cleaning services in the GCC should come from licensed companies whose
 2. **Set the salary and benefits.** Check typical salary levels for your country and the nationality of candidates you are considering, since some source countries set minimum wages for their domestic workers abroad.
 3. **Choose the legal route.** In the UAE, domestic workers are recruited through MOHRE-licensed Tadbeer centres and authorised recruitment offices. In Saudi Arabia, domestic work contracts and visas are processed through the Musaned platform. Qatar, Kuwait, Oman and Bahrain each have licensed domestic recruitment offices and official processes.
 4. **Shortlist candidates.** We present housemaids who match your brief, with screening results and, where possible, a short video introduction.
-5. **Interview.** Speak to candidates by video or in person, and ask practical questions about previous households and routines.
+5. **Interview.** Speak to candidates by video, and ask practical questions about previous households and routines.
 6. **Sign the contract.** Use the official domestic worker contract for your country, with salary, hours, rest days, leave and accommodation clearly stated.
 7. **Process the visa and medicals.** The entry permit, medical test, identity card and residence visa are completed through the official process.
 8. **Welcome and settle in.** Prepare the room, give a written routine and agree a weekly check-in during the first month.
@@ -121,7 +121,7 @@ Retention starts with respect. Families who keep good housemaids for years usual
 - **United Arab Emirates:** domestic workers are regulated by MOHRE. Families can hire directly through Tadbeer centres or authorised offices, or use packages where a licensed centre sponsors the worker. See [staffing in the UAE](/locations/uae).
 - **Saudi Arabia:** domestic labour contracts are processed through Musaned, with eligibility rules for household sponsors. See [staffing in Saudi Arabia](/locations/saudi-arabia).
 - **Qatar:** domestic workers are covered by a dedicated law on domestic workers, including rest days and working hours. See [staffing in Qatar](/locations/qatar).
-- **Kuwait:** domestic worker recruitment is regulated, with licensed offices, set contract terms and, since June 2026, a list of approved source countries. See [staffing in Kuwait](/locations/kuwait).
+- **Kuwait:** domestic worker recruitment is regulated, with licensed offices, set contract terms and, since June 2026, a list of approved source countries. Pakistan is not on the list as reported. See [staffing in Kuwait](/locations/kuwait).
 - **Oman and Bahrain:** domestic workers are hired through authorised channels and official permits. See [Oman](/locations/oman) and [Bahrain](/locations/bahrain).
 
 ## Warning signs when choosing a maid agency

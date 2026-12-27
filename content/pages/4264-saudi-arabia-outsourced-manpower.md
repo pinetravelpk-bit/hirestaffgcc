@@ -4,7 +4,7 @@ keyword: manpower company in saudi arabia
 title: Manpower Company in Saudi Arabia: How to Choose Safely
 description: Choose a manpower company in Saudi Arabia safely: licence types, Ajeer permits, what each side answers for, regional supply, fair rates and warning signs.
 h1: Choosing a Manpower Company in Saudi Arabia
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Three businesses hide behind one word
@@ -137,7 +137,7 @@ Name one person who checks the Ajeer list against the faces at the gate every we
 
 ## From enquiry to first shift
 
-Send us the city and site, tasks, number per trade, shift, start and end dates, housing situation and your last experience with outsourcing, good or bad. We then help you choose between labour, service and your own hires, look for licensed companies with real people near the site, and organise tests and housing visits. The names that pass the test go into the order.
+Send us the city and site, tasks, number per trade, shift, start and end dates, housing situation and your last experience with outsourcing, good or bad. We then help you choose between labour, service and your own hires, and recruit the own hires abroad. For supplied labour, you check the licence, the site team and the housing in person. The names that pass the test go into the order.
 
 For large direct hiring instead, see [bulk recruitment in Saudi Arabia](/locations/saudi-arabia/services/bulk-recruitment). For professionals by name, use [contract staffing in Saudi Arabia](/locations/saudi-arabia/services/contract-staffing). The regional explanation of the model is on the [outsourced manpower](/services/manpower-contract-staffing/outsourced-manpower) page. To start, use the form for [bulk manpower requests](/employers/request-bulk-manpower).
 

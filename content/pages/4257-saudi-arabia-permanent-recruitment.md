@@ -4,7 +4,7 @@ keyword: recruitment agency saudi arabia
 title: Recruitment Agency Saudi Arabia: Permanent Hiring Guide
 description: What a recruitment agency in Saudi Arabia does for permanent jobs: quota check, advert and interview rules, Saudi or expatriate contracts and fees.
 h1: Recruitment Agency in Saudi Arabia for Permanent Staff
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The order of work has changed
@@ -93,7 +93,7 @@ Put the possible locations in the contract if you know them. Update the workplac
 
 Under the Labour Law, recruiting workers, employing Saudis for others and supplying labour are licensed activities, each with its own permission. A nice website does not show which one a business has. Ask for the licence, the activity written on it, and the commercial registration.
 
-HireStaff GCC is a recruitment and staffing service. We run the search, the assessment and the offer stage, and we carry out regulated steps through licensed channels in the kingdom. We name that channel to you before the work begins.
+HireStaff GCC is a recruitment and staffing service. We run the search, the assessment and the offer stage from Pakistan, and you carry out the regulated steps through licensed channels in the kingdom. We name that channel to you before the work begins.
 
 Fees belong to the employer. The law also puts recruitment, iqama and work permit costs on you, not on the worker. If any supplier tells you that the candidate will share the cost, change the supplier.
 

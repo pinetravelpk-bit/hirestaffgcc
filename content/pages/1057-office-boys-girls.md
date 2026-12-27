@@ -4,7 +4,7 @@ keyword: office boys and girls recruitment gcc
 title: Office Boys and Girls Recruitment GCC | Pantry & Support
 description: Hire office boys and girls in the GCC for pantry, meeting room, mail and errand duties. See task lists, a one-hour trial, cost drivers and country rules.
 h1: Office Boys and Girls Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The person everyone notices on the day they are absent
@@ -135,7 +135,7 @@ At the end of the week, sit down for ten minutes. Ask what is missing from the c
 
 ## How we handle an office support request
 
-Send us four things: your timed task list, the address, the hours and whether housing is included. We then search among people already in your country and, where permits allow it, overseas. You receive a short list with notes on languages, previous workplaces and notice periods. Interviews can be done by video, though a practical trial on site is always better.
+Send us four things: your timed task list, the address, the hours and whether housing is included. We then search in Pakistan and, if the brief calls for it, in other countries. You receive a short list with notes on languages, previous workplaces and notice periods. Interviews can be done by video, though a practical trial on site is always better.
 
 Work that needs a recruitment licence is carried out through properly licensed channels in the country concerned. If you are hiring front desk staff at the same moment, look at our page on [receptionists](/services/corporate-recruitment/receptionists), since the two roles share a doorway and should be planned as a pair. When the details are ready, [send a staff request](/employers/request-staff) and tell us the date you want the first cup of coffee served.
 

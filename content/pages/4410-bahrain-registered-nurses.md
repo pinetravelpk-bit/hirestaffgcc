@@ -4,12 +4,12 @@ keyword: nurse recruitment bahrain
 title: Nurse Recruitment Bahrain: NHRA-Ready Staff
 description: Nurse recruitment in Bahrain for hospitals and clinics: NHRA licensing stages, Bahrainisation of nursing, sourcing routes, ward tests and retention advice.
 h1: Registered Nurse Recruitment in Bahrain
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The question on every nursing director's desk
 
-> **Quick answer:** Nurse recruitment in Bahrain means filling posts with registered nurses who can obtain a licence from the National Health Regulatory Authority (NHRA), and increasingly with Bahraini graduates first. Expatriate nurses also need a work permit from the LMRA. Plan for document verification, a possible Prometric examination and the rules on national hiring before you set an opening date. HireStaff GCC recruits both local and international nurses for licensed facilities.
+> **Quick answer:** Nurse recruitment in Bahrain means filling posts with registered nurses who can obtain a licence from the National Health Regulatory Authority (NHRA), and increasingly with Bahraini graduates first. Expatriate nurses also need a work permit from the LMRA. Plan for document verification, a possible Prometric examination and the rules on national hiring before you set an opening date. HireStaff GCC recruits nurses from Pakistan and other countries for licensed facilities.
 
 How many of your nurses will be Bahraini in three years? In late 2026 no private hospital in the kingdom can plan a ward without an answer.
 

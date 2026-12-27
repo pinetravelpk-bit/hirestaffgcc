@@ -4,7 +4,7 @@ keyword: driver manama
 title: Private Driver Manama | Hire a Family Driver
 description: Hire a private driver in Bahrain: licence conversion, household permit, causeway trips, school runs from Manama to Saar and Isa Town, and fair split shifts.
 h1: Hire a Private Driver for Your Manama Household
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Do you need a driver on an island this small?
@@ -125,7 +125,7 @@ Ask also about fines, phone use at the wheel, temper and time-keeping. For someo
 
 ## How HireStaff GCC supports you
 
-We test need before we search. If your week has nine trips, we will say that you do not need us. If you do, we look for people with a valid or convertible licence, call former employers and work with LMRA-licensed agencies on contract and permit. We can plan the driver together with [a housemaid](/locations/bahrain/manama/services/housemaids), so that shopping and laundry runs have an owner. See [our Manama page](/locations/bahrain/manama) or [how families use household staff](/industries/households-private-families), and [send your weekly trip list](/employers/request-staff) when ready.
+We test need before we search. If your week has nine trips, we will say that you do not need us. If you do, we look for people whose home licence can be converted, call former employers and prepare the papers your LMRA-licensed agency needs. We can plan the driver together with [a housemaid](/locations/bahrain/manama/services/housemaids), so that shopping and laundry runs have an owner. See [our Manama page](/locations/bahrain/manama) or [how families use household staff](/industries/households-private-families), and [send your weekly trip list](/employers/request-staff) when ready.
 
 ## Frequently asked questions
 

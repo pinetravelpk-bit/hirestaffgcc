@@ -4,7 +4,7 @@ keyword: staffing agency nizwa
 title: Staffing Agency Nizwa: Tourism, Trades, Campus and Farms
 description: Staffing in Nizwa and Al Dakhiliyah: heritage hotels, Jebel Akhdar resorts, university posts, factories, date farms and homes, with seasonal hiring tips.
 h1: Staffing Agency in Nizwa for Heritage Hotels, Industry and Oasis Farms
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Hiring in Oman's old capital
@@ -115,7 +115,7 @@ Nationals are required in many occupations anyway. In tourism, they are also sim
 
 ## Working with HireStaff GCC from the interior
 
-Distance should not mean weaker service. We interview by video, run practical tests on your site with your supervisor, and keep the short list small. For each expatriate role we first look at whether the occupation is open and whether the person can transfer inside [Oman](/locations/oman). Domestic and labour-supply cases go through licensed partners.
+Distance should not mean weaker service. We interview by video, run practical tests in the home country with your supervisor watching online, and keep the short list small. For each expatriate role we first look at whether the occupation is open to a new arrival in [Oman](/locations/oman). Domestic and labour-supply cases go through licensed partners.
 
 If you run a hotel, share your occupancy pattern. If you run a farm, share your harvest month. If you run a plant, share your machine list. A single page is enough for us to give an honest view, which you can request through [our staffing quote form](/employers/get-a-staffing-quote).
 

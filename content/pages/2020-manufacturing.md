@@ -4,7 +4,7 @@ keyword: manufacturing recruitment gcc
 title: Manufacturing Recruitment GCC: From Line Crew to Manager
 description: Fill factory jobs in food, metals, packaging, plastics and building materials across the Gulf, with line tests, crew sizing, shift models and induction steps.
 h1: Manufacturing Recruitment in the GCC for Busy Factories
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Hire for the bottleneck first
@@ -119,7 +119,7 @@ Quality managers and maintenance heads should follow soon after. If the producti
 
 ## How to engage HireStaff GCC
 
-Send a line layout, shift plan, current headcount and your biggest production headache. We translate this into a hiring list, run trade tests in your plant or at a suitable centre, and organise candidates into teams with supervisors. The people come through lawful, licensed recruitment or manpower channels, and any worker who is asked to pay for a job should report it.
+Send a line layout, shift plan, current headcount and your biggest production headache. We translate this into a hiring list, run trade tests at a suitable centre in the source country, and organise candidates into teams with supervisors. The people come through lawful, licensed recruitment or manpower channels, and any worker who is asked to pay for a job should report it.
 
 If machines are failing more often than people, our guide to [industrial maintenance](/industries/industrial-maintenance) may be the better starting point. For large numbers, [request bulk manpower](/employers/request-bulk-manpower) and add your production calendar.
 

@@ -4,7 +4,7 @@ keyword: cleaning staff oman
 title: Cleaning Staff Oman | Commercial Cleaners for Business
 description: Cleaning staff in Oman for offices, malls, plants and hotels. Compare own cleaners with a contract, check permit titles and score a bidder on site.
 h1: Cleaning Staff in Oman: Own Cleaners or a Cleaning Contract
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## The decision in one paragraph
@@ -135,7 +135,7 @@ Watch for these gaps in low offers: no relief staff, no transport cost, wages be
 
 ## Hiring your own team with us
 
-If own staff are right for you, we help with job descriptions, transfer candidates, practical tests and supervisors who can plan a shift. Where an Omani supervisor is possible, start there: the site gains a person who can speak to visitors and authorities, and your national hiring record improves.
+If own staff are right for you, we help with job descriptions, candidates from abroad, practical tests and supervisors who can plan a shift. Where an Omani supervisor is possible, start there: the site gains a person who can speak to visitors and authorities, and your national hiring record improves.
 
 If a contract is the better answer, we can still advise on staff numbers and on questions for bidders. Useful reading: [commercial cleaners in the Gulf](/services/manpower-contract-staffing/commercial-cleaners), [cleaning companies as employers](/industries/cleaning-services), [facilities management](/industries/facilities-management) and [general hiring rules in Oman](/locations/oman). Then [request a staffing quote](/employers/get-a-staffing-quote) with floor plan, opening hours and present complaints.
 

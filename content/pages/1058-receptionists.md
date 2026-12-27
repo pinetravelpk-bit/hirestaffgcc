@@ -4,7 +4,7 @@ keyword: receptionists recruitment gcc
 title: Receptionists Recruitment GCC | Front Desk Hiring Guide
 description: Receptionists recruitment in the GCC for offices, clinics, schools and towers. Learn what to test, how languages matter and where Saudi rules differ.
 h1: Receptionists Recruitment in the GCC for Busy Front Desks
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Start with the desk, not the CV
@@ -125,7 +125,7 @@ Check one reference by calling the former employer's main line rather than a mob
 
 ## From your brief to a filled desk
 
-Tell us the address, opening hours, languages, daily traffic and systems. We will say honestly if one person is not enough. We search among candidates in the country first, because front desk hiring depends on hearing and meeting people. Overseas recruitment is possible for some locations outside Saudi Arabia, although it rarely makes sense for a single post.
+Tell us the address, opening hours, languages, daily traffic and systems. We will say honestly if one person is not enough. We hold long video calls before we send a name, because front desk hiring depends on hearing and seeing people. Overseas recruitment is possible for some locations outside Saudi Arabia, although it rarely makes sense for a single post.
 
 You interview, you test, you decide. Contracts and permits are then processed by you or by a licensed partner. Use the [staff request form](/employers/request-staff) and include your desk count from the first section. It will save everyone a week.
 

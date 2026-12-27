@@ -4,7 +4,7 @@ keyword: driver kuwait city
 title: Family Driver Kuwait City: Licence, Routes and Hours
 description: Hire a driver in Kuwait with fewer surprises: household sponsorship, licence checks, ring road test routes, school hours, fines and a fair daily timetable.
 h1: Hire a Family Driver in Kuwait City
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## What to settle before the search
@@ -138,7 +138,7 @@ Yes, on a domestic residence permit under a family's sponsorship, with driver as
 
 ### How long does it take to hire a family driver in Kuwait City?
 
-A transfer inside Kuwait can be finished in a few weeks if the sponsor cooperates and the licence is valid. Someone from abroad needs several weeks for entry, then more time for learner stage and tests. Do not plan the school term around the second option.
+A transfer inside Kuwait can be finished in a few weeks if the sponsor cooperates and the licence is valid. Someone from abroad must come from an approved country, and Pakistan is not on the reported list. That person needs several weeks for entry, then more time for learner stage and tests. Do not plan the school term around the second option.
 
 ### May my driver work for my company on quiet days?
 

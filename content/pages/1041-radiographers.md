@@ -4,7 +4,7 @@ keyword: radiographers recruitment gcc
 title: Radiographers Recruitment GCC | X-ray, CT, MRI, Ultrasound
 description: Find radiographers in the GCC by modality and scanner. Image review tests, radiation safety duties, lone night cover, licences and new centre launches.
 h1: Radiographers Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Hire by modality, not by job title
@@ -143,9 +143,9 @@ Agency staff can protect a launch or cover long leave, provided the person is li
 
 You fill in a one-page sheet: modality, scanner, volumes, reporting set-up, shift pattern, languages, and what must be ready on day one. We talk with your lead radiographer or radiologist to agree the test images.
 
-Next we approach radiographers already licensed locally, then those in other Gulf states and in countries whose qualifications the regulator regularly accepts. Phone screening includes three clinical safety questions. Those who pass sit the image review with your team, in person or on a secure screen share.
+Next we approach radiographers in Pakistan and in other countries whose qualifications the regulator regularly accepts, starting with those who have worked in the Gulf before. Phone screening includes three clinical safety questions. Those who pass sit the image review with your team, in person or on a secure screen share.
 
-You choose from people whose licence position is already understood. After the offer we help keep verification, permits and travel moving, together with licensed partners where the source country requires them. [Start with the modality sheet](/employers/request-staff) or a phone call.
+You choose from people whose licence position is already understood. After the offer you apply for the permit and book the ticket, while we keep verification and home-country papers moving, together with licensed partners where the source country requires them. [Start with the modality sheet](/employers/request-staff)
 
 ## Frequently asked questions
 

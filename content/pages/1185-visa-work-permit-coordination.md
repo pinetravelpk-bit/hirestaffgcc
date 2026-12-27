@@ -4,7 +4,7 @@ keyword: visa and work permit coordination gcc
 title: Visa and Work Permit Coordination GCC | Step by Step
 description: The path from signed offer to residence card in all six Gulf states, who does what, which mistakes cause refusals, and how to track renewals.
 h1: Visa and Work Permit Coordination in the GCC, From Offer to Residence Card
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Three permissions, often called one "visa"
@@ -97,7 +97,7 @@ For each employee we keep one case page with status, next step, responsible pers
 - warn you when a case is late and say why;
 - hand over a complete file for [employee records](/services/hr-workforce-solutions/employee-records-management).
 
-Large intakes need batching. Sixty people who land together all need tests, fingerprints and beds in the same few days. We stage arrivals so that clinics and supervisors can cope, as explained under [employee mobilization](/services/hr-workforce-solutions/employee-mobilization).
+Large intakes need batching. Sixty people who land together all need tests, fingerprints and beds in the same few days. We agree staged arrival groups with you so that clinics and supervisors can cope, as explained under [employee mobilization](/services/hr-workforce-solutions/employee-mobilization).
 
 ### Keep the candidate informed
 

@@ -4,7 +4,7 @@ keyword: newborn care assistants recruitment gcc
 title: Newborn Care Assistants Recruitment GCC
 description: Hire a newborn care assistant in the GCC for the first weeks. Night routine, feeding support, medical limits, skills tests, booking time and hiring costs.
 h1: Newborn Care Assistants Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Practical help for the first hundred days
@@ -180,7 +180,7 @@ On a night shift they should be able to rest between feeds, close enough to hear
 
 ### What is a fair trial before the birth?
 
-Meet in person or by video, run the doll test and speak with two recent families. Some parents book a paid half day to organise the nursery together. It shows how the person works in your home, and you get a sterilising corner that is ready.
+Meet by video, run the doll test on camera and speak with two recent families. Some parents book a paid half day to organise the nursery together. It shows how the person works in your home, and you get a sterilising corner that is ready.
 
 ### Can one assistant care for twins?
 

@@ -4,7 +4,7 @@ keyword: dentists recruitment gcc
 title: Dentists Recruitment in the GCC | General and Specialist
 description: Hire general dentists, orthodontists, endodontists and implant surgeons in the GCC. Portfolio review, commission terms, licensing and nationalisation rules.
 h1: Dentists Recruitment in the GCC
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Start with the chair, not the CV
@@ -112,7 +112,7 @@ Visiting arrangements work well only when somebody owns the follow-up. If the im
 
 We take a brief that includes your diary data, price list, treatment mix, equipment and pay structure. If the numbers do not support a specialist yet, we say so and may suggest a visiting arrangement, where the regulator allows part-time practice.
 
-Then we search among dentists already licensed in your country, since they can start after a transfer and notice period, followed by those with a licence elsewhere in the Gulf and candidates abroad. Each dentist you meet has discussed pay structure, case mix and reasons for moving. We collect references from a former clinical lead and, when possible, from a nurse or practice manager.
+Then we search for dentists in Pakistan and other countries whose qualifications your regulator accepts, putting first those who already hold a Gulf licence or a data-verification report. Each dentist you meet has discussed pay structure, case mix and reasons for moving. We collect references from a former clinical lead and, when possible, from a nurse or practice manager.
 
 Once you choose, the file work begins: verification, exam if needed, registration, malpractice cover and permits. Dentists you hire through us are never charged for the placement.
 

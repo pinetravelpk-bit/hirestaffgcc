@@ -4,7 +4,7 @@ keyword: home cook kuwait
 title: Home Cook Kuwait: Daily Family Meals Done Well
 description: Hire a home cook in Kuwait for daily lunch, school boxes and Ramadan. Learn the permit rules, a three-meal cooking trial and kitchen habits to check.
 h1: Hire a Home Cook in Kuwait for Everyday Family Food
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 ## Lunch is the main event
@@ -58,7 +58,7 @@ A cook counts as a domestic worker. The June 2026 rules, according to press and 
 
 A maid who cooks is right for four people and simple food. She breaks at eight people, because lunch and cleaning both peak at noon. If you smell burnt onions and see an unmade bed in the same hour, you have passed that point.
 
-New recruits can only come from the countries approved by the Interior Ministry at that moment. This affects cooks more than cleaners, since families often want a particular cuisine and not just a pair of hands. Match the open list to the food you eat, and widen the search to people already in Kuwait if there is no match.
+New recruits can only come from the countries approved by the Interior Ministry at that moment. A Pakistani cook, for example, cannot come as a new domestic recruit while Pakistan is off the list. This affects cooks more than cleaners, since families often want a particular cuisine and not just a pair of hands. Match the open list to the food you eat, and widen the search to people already in Kuwait if there is no match.
 
 ## A cooking trial in three meals
 

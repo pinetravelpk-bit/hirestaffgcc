@@ -479,3 +479,14 @@ body:has(.jb-page) .mobile-actions{display:none!important}.jb-pills{scrollbar-wi
 .ar-page .copy-table table{width:calc(100% - 1px)}
 /* Cards slide in from the side; keep that from widening the page. */
 .why{overflow-x:clip}
+.cl-roles{background:#062a47;color:#fff;border-radius:22px;padding:26px 28px;margin:0 0 34px}
+.cl-roles h2{margin:0 0 16px;color:#fff;font-size:clamp(21px,2vw,28px)}
+.cl-roles-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cl-roles-grid>div{background:#0b3b5f;border-radius:16px;padding:18px 20px}
+.cl-roles-grid>div:first-child{background:#00677b}
+.cl-roles h3{margin:0 0 10px;color:#f5c75d;font-size:19px}
+.cl-roles ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cl-roles li{position:relative;padding-inline-start:26px;font-size:16px;line-height:1.45;color:#fff}
+.cl-roles li::before{content:"✓";position:absolute;inset-inline-start:0;color:#f5c75d;font-weight:700}
+.cl-roles p{margin:16px 0 0;color:#d7e8f3;font-size:15px;line-height:1.55}
+@media(max-width:640px){.cl-roles{padding:22px 18px}.cl-roles-grid{grid-template-columns:1fr}}
