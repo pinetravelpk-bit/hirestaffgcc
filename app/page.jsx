@@ -5,7 +5,8 @@ import {lookup,metadataFor} from '../lib/catalog.mjs';
 import {languages} from '../lib/arabic.mjs';
 import {finish} from '../lib/site-text.mjs';
 import {copyFor} from '../lib/page-copy.mjs';
-const withCopy=h=>{const c=copyFor('/');return c?h.replace(/<\/main>(?![\s\S]*<\/main>)/,`<section class="wrap sub-content home-copy">${c.html}</section></main>`):h;};
+import {videoSection} from '../lib/videos.mjs';
+const withCopy=h=>{const c=copyFor('/');return c?h.replace(/<\/main>(?![\s\S]*<\/main>)/,`<section class="wrap sub-content home-copy">${videoSection({url:'/'})}${c.html}</section></main>`):h;};
 const base=metadataFor(lookup('/'));
 export const metadata={...base,alternates:{...base.alternates,languages:languages('/')}};
 export default function HomePage(){return <Shell><script type="application/ld+json" dangerouslySetInnerHTML={{__html:jsonLD(lookup('/'))}}/><div dangerouslySetInnerHTML={{__html:finish(expandFooter(withCopy(enhanceHome(home()))),true)}}/></Shell>}
