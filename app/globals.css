@@ -505,3 +505,4 @@ body:has(.jb-page) .mobile-actions{display:none!important}.jb-pills{scrollbar-wi
 .cl-video summary{cursor:pointer;color:#00677b;font-weight:700}
 .cl-video details p{margin:10px 0 0;color:#33495a;font-size:16px;line-height:1.6}
 @media(max-width:900px){.cl-video{padding:14px}.cl-video-grid{grid-template-columns:1fr;gap:16px}.cl-video li button{padding:9px 8px}}
+.cl-video-more{margin:16px 0 0;border-top:1px solid #d9e6ee;padding-top:14px}.cl-video-more a{color:#00677b;font-weight:700}
